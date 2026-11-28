@@ -1,9 +1,156 @@
 schema_version: roles.v1
 profile_id: pooja
 profile_name: Pooja - product/scrum now, EM later
-generated_at: 2026-11-28T00:37:42.189Z
+generated_at: 2026-11-28T22:55:32.010Z
 buckets:
   pm_product:
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Associate Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/associate-product-manager
+      updated_at: 2026-08-05 06:02:31 UTC
+      description: OVERVIEW TransPerfect helps organizations navigate the global
+        marketplace. It remains founder-led – and has striven to maintain the
+        ethos and drive that led them to grow organically year-on-year for the
+        past 30 years. Starting in an NYU dorm room in the early 1990s,
+        TransPerfect is today recognized as the largest translation and language
+        services company in the world with thousands of employees located in
+        100+ offices around the world – and over $1 billion in revenue in 2023.
+        &nbsp; The TransPerfect TechOps team has been a vital part of the
+        company’s success since its formation 10 years ago – delivering
+        technology and services that have drastically simplified the lives of
+        our clients and colleagues – from workflow improvements for colleagues,
+        to core services that form the basis of the company’s GlobalLink
+        platform, to creating scalable client interfaces that allow novice users
+        to navigate complex ecosystems. DESCRIPTION
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Work closely with the Product
+        Manager to align on product strategy and roadmap
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support the product roadmap that
+        meets user needs and corporate goals
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write detailed user stories and
+        acceptance criteria ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Prioritize and
+        groom the product backlog ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support
+        the product lifecycle from planning to release
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Participate in daily/weekly
+        (agile/scrum) software development process meetings
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support delivery schedules and
+        coordinate across cross-functional teams comprised of product, design,
+        development and QA, to deliver functional solutions
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Communicate daily with the
+        cross-functional team to clarify any questions and remove roadblocks
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support and evaluate product
+        progress at each stage of the software development process
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perform any other special tasks
+        that are deemed appropriate for this role as assigned by the
+        manager/supervisor
+      score: 92
+      skill_hits: 5
+      bucket_id: pm_product
+      fetched_at: 2026-11-28T22:55:32.010Z
+      pulled_at: 2026-11-28T22:55:32.010Z
+      stale_days: 0
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Associate Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/associate-product-manager-1
+      updated_at: 2026-07-30 23:25:59 UTC
+      description: OVERVIEW
+        TransPerfect&nbsp;helps&nbsp;organizations&nbsp;navigate&nbsp;the&nbsp;global&nbsp;marketplace.&nbsp;It&nbsp;remains&nbsp;founder-led&nbsp;–&nbsp;and&nbsp;has&nbsp;striven&nbsp;to&nbsp;maintain&nbsp;the&nbsp;ethos&nbsp;and&nbsp;drive&nbsp;that&nbsp;led&nbsp;them&nbsp;to&nbsp;grow&nbsp;organically&nbsp;year-on-year&nbsp;for&nbsp;the&nbsp;past&nbsp;30&nbsp;years.&nbsp;Starting&nbsp;in&nbsp;an&nbsp;NYU&nbsp;dorm&nbsp;room&nbsp;in&nbsp;the&nbsp;early&nbsp;1990s,&nbsp;TransPerfect&nbsp;is&nbsp;today&nbsp;recognized&nbsp;as&nbsp;the&nbsp;largest&nbsp;translation&nbsp;and&nbsp;language&nbsp;services&nbsp;company&nbsp;in&nbsp;the&nbsp;world&nbsp;with&nbsp;thousands&nbsp;of&nbsp;employees&nbsp;located&nbsp;in&nbsp;100+&nbsp;offices&nbsp;around&nbsp;the&nbsp;world&nbsp;–&nbsp;and&nbsp;over&nbsp;$1&nbsp;billion&nbsp;in&nbsp;revenue&nbsp;in&nbsp;2023.
+        The&nbsp;TransPerfect&nbsp;TechOps&nbsp;team&nbsp;has&nbsp;been&nbsp;a&nbsp;vital&nbsp;part&nbsp;of&nbsp;the&nbsp;company’s&nbsp;success&nbsp;since&nbsp;its&nbsp;formation&nbsp;10&nbsp;years&nbsp;ago&nbsp;–&nbsp;delivering&nbsp;technology&nbsp;and&nbsp;services&nbsp;that&nbsp;have&nbsp;drastically&nbsp;simplified&nbsp;the&nbsp;lives&nbsp;of&nbsp;our&nbsp;clients&nbsp;and&nbsp;colleagues&nbsp;–&nbsp;from&nbsp;workflow&nbsp;improvements&nbsp;for&nbsp;colleagues,&nbsp;to&nbsp;core&nbsp;services&nbsp;that&nbsp;form&nbsp;the&nbsp;basis&nbsp;of&nbsp;the&nbsp;company’s&nbsp;GlobalLink&nbsp;platform,&nbsp;to&nbsp;creating&nbsp;scalable&nbsp;client&nbsp;interfaces&nbsp;that&nbsp;allow&nbsp;novice&nbsp;users&nbsp;to&nbsp;navigate&nbsp;complex&nbsp;ecosystems.
+        DESCRIPTION
+        Work&nbsp;closely&nbsp;with&nbsp;the&nbsp;Product&nbsp;Manager&nbsp;to&nbsp;align&nbsp;on&nbsp;product&nbsp;strategy&nbsp;and&nbsp;roadmap
+        Support&nbsp;the&nbsp;product&nbsp;roadmap&nbsp;that&nbsp;meets&nbsp;user&nbsp;needs&nbsp;and&nbsp;corporate&nbsp;goals
+        Write&nbsp;detailed&nbsp;user&nbsp;stories&nbsp;and&nbsp;acceptance&nbsp;criteria
+        Prioritize&nbsp;and&nbsp;groom&nbsp;the&nbsp;product&nbsp;backlog
+        Support&nbsp;the&nbsp;product&nbsp;lifecycle&nbsp;from&nbsp;planning&nbsp;to&nbsp;release
+        Participate&nbsp;in&nbsp;daily/weekly&nbsp;(agile/scrum)&nbsp;software&nbsp;development&nbsp;process&nbsp;meetings
+        Support&nbsp;delivery&nbsp;schedules&nbsp;and&nbsp;coordinate&nbsp;across&nbsp;cross-functional&nbsp;teams&nbsp;comprised&nbsp;of&nbsp;product,&nbsp;design,&nbsp;development&nbsp;and&nbsp;QA,&nbsp;to&nbsp;deliver&nbsp;functional&nbsp;solutions
+        Communicate&nbsp;daily&nbsp;with&nbsp;the&nbsp;cross-functional&nbsp;team&nbsp;to&nbsp;clarify&nbsp;any&nbsp;questions&nbsp;and&nbsp;remove&nbsp;roadblocks
+        Support&nbsp;and&nbsp;evaluate&nbsp;product&nbsp;progress&nbsp;at&nbsp;each&nbsp;stage&nbsp;of&nbsp;the&nbsp;software&nbsp;development&nbsp;process
+        Perform&nbsp;any&nbsp;other&nbsp;special&nbsp;tasks&nbsp;that&nbsp;are&nbsp;deemed&nbsp;appropriate&nbsp;for&nbsp;this&nbsp;role&nbsp;as&nbsp;assigned&nbsp;by&nbsp;the&nbsp;manager/supervisor
+        REQUIRED&nbsp;SKILLS
+        Minimum&nbsp;Bachelor’s&nbsp;degree&nbsp;or&nbsp;its&nbsp;equivalent
+        1-2&nbsp;years&nbsp;of&nbsp;related&nbsp;experience&nbsp;in&nbsp;working&nbsp;in&nbsp;an&nbsp;agile&nbsp;development&nbsp;environment
+        A&nbsp;solid&nbsp;working&nbsp;knowledge&nbsp;of&nbsp;the&nbsp;product&nbsp;management&nbsp;lifecycle&nbsp;and&nbsp;an&nbsp;understanding&nbsp;of&nbsp;the&nbsp;tenets&nbsp;of&nbsp;software&nbsp;development&nbsp;using&nbsp;Agile&nbsp;methodologies
+        Experience&nbsp;managing&nbsp;products&nbsp;or&nbsp;projects&nbsp;using&nbsp;project&nbsp;management&nbsp;tools&nbsp;such&nbsp;as&nbsp;Jira,&nbsp;Azure&nbsp;DevOps&nbsp;Server,&nbsp;Confluence,&nbsp;Trello,&nbsp;etc.&nbsp;
+        Expert&nbsp;communication&nbsp;skills:&nbsp;ability&nbsp;to&nbsp;manage&nbsp;stakeholders’&nbsp;expectations,&nbsp;be&nbsp;prepared&nbsp;to&nbsp;justify&nbsp;delays&nbsp;or&nbsp;scope&nbsp;changes,&nbsp;and&nbsp;communicate&nbsp;technical&nbsp;information&nbsp;to&nbsp;business&nbsp;stakeholders&nbsp;in&nbsp;an&nbsp;easy&nbsp;to&nbsp;understand&nbsp;way
+      score: 90
+      skill_hits: 5
+      bucket_id: pm_product
+      fetched_at: 2026-11-28T22:55:32.010Z
+      pulled_at: 2026-11-28T22:55:32.010Z
+      stale_days: 0
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Technical Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/technical-product-manager
+      updated_at: 2026-07-30 15:08:53 UTC
+      description: "OVERVIEW TransPerfect helps the world's leading brands thrive in
+        the global marketplace by offering a full range of solutions to ensure
+        the success of digital and mobile initiatives. Working in 170+
+        languages, our services include website and software localization, QA
+        and testing, international SEO/SEM, customer service and call center
+        solutions, multicultural marketing, multimedia services, and more.
+        RESPOSIBILITES: TransPerfect is seeking a Technical Product Manager to
+        manage and own the product lifecycle for integration frameworks for CMS
+        &amp; e-commerce systems. This position will work with internal
+        development and QA teams and vendor partners to build integrations into
+        GlobalLink - our flagship cloud-based translation management platform.
+        We are looking for forward-thinking professionals who are more
+        interested in how things could become and who can thrive in an evolving
+        and fast-paced environment. Manage the entire product life cycle which
+        includes: Manage professional services engagements and prepare SOWs for
+        all existing customers Explore product functionality and recommend best
+        strategy to integrate Evaluate APIs and GraphQL endpoints and devise an
+        integration approach Individually carry out product deliveries from
+        inception to product roll out Design/create detailed technical
+        specifications for functional requirements Closely monitor development
+        and QA progress for ontime deliverables Do active review of test
+        strategy Planning continuous upgrades for new features Collaborate with
+        multiple teams in multiple time zones including product managers,
+        engineers, solutions engineers, QA and customers for product strategy
+        &amp; roadmap. Participate in UI/UX design. Review Documentation updates
+        Analyze application logs and debug technical issues to identify root
+        causes in collaboration with engineering teams Perform competitor
+        analysis and benchmarks and ensure that your product is always ahead of
+        the curve"
+      score: 80
+      skill_hits: 2
+      bucket_id: pm_product
+      fetched_at: 2026-11-28T22:55:32.010Z
+      pulled_at: 2026-11-28T22:55:32.010Z
+      stale_days: 0
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: Consultport
+      title: (Senior) Product Manager, AI-first (m/w/d), Berlin on-site
+      location: Berlin, Berlin, Germany, Berlin, Germany
+      url: https://consultport.recruitee.com/o/senior-product-manager-ai-first-mwd-berlin-on-site
+      updated_at: 2026-11-18 09:28:53 UTC
+      description: "Consultport is the leading digital platform that connects some of
+        the world’s most iconic brands with world-class consultants and digital
+        experts. We’re scaling hard, and we are looking for a PM obsessed with
+        three things: building a beloved product, product-led growth, and acting
+        AI-first . This role is not about babysitting a roadmap but turning the
+        product itself into our best sales channel: removing friction, driving
+        activation, and making users fall in love before they even talk to
+        sales."
+      score: 74
+      skill_hits: 1
+      bucket_id: pm_product
+      fetched_at: 2026-11-28T22:55:32.010Z
+      pulled_at: 2026-11-28T22:55:32.010Z
+      stale_days: 0
+      is_stale: false
     - source: recruitee
       source_note: ""
       company: TransPerfect
@@ -604,7 +751,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-27T01:05:51.979Z
       pulled_at: 2026-11-27T01:05:51.979Z
-      stale_days: 0
+      stale_days: 1
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -638,7 +785,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-27T01:05:51.979Z
       pulled_at: 2026-11-27T01:05:51.979Z
-      stale_days: 0
+      stale_days: 1
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -681,7 +828,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-27T01:05:51.979Z
       pulled_at: 2026-11-27T01:05:51.979Z
-      stale_days: 0
+      stale_days: 1
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -703,7 +850,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-27T01:05:51.979Z
       pulled_at: 2026-11-27T01:05:51.979Z
-      stale_days: 0
+      stale_days: 1
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -751,7 +898,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -785,7 +932,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -893,7 +1040,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -936,7 +1083,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -958,7 +1105,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1006,7 +1153,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-25T01:31:17.290Z
       pulled_at: 2026-11-25T01:31:17.290Z
-      stale_days: 2
+      stale_days: 3
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1040,7 +1187,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-25T01:31:17.290Z
       pulled_at: 2026-11-25T01:31:17.290Z
-      stale_days: 2
+      stale_days: 3
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1083,7 +1230,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-25T01:31:17.290Z
       pulled_at: 2026-11-25T01:31:17.290Z
-      stale_days: 2
+      stale_days: 3
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1105,7 +1252,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-25T01:31:17.290Z
       pulled_at: 2026-11-25T01:31:17.290Z
-      stale_days: 2
+      stale_days: 3
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -1197,7 +1344,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-25T01:31:17.290Z
       pulled_at: 2026-11-25T01:31:17.290Z
-      stale_days: 2
+      stale_days: 3
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1245,7 +1392,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-24T03:25:54.823Z
       pulled_at: 2026-11-24T03:25:54.823Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1279,7 +1426,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-24T03:25:54.823Z
       pulled_at: 2026-11-24T03:25:54.823Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1322,7 +1469,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-24T03:25:54.823Z
       pulled_at: 2026-11-24T03:25:54.823Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: jobicy
       source_note: ""
@@ -1391,7 +1538,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-24T03:25:54.823Z
       pulled_at: 2026-11-24T03:25:54.823Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1413,7 +1560,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-24T03:25:54.823Z
       pulled_at: 2026-11-24T03:25:54.823Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1461,7 +1608,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1495,7 +1642,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1538,7 +1685,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -1680,7 +1827,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1702,7 +1849,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -1787,7 +1934,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -1874,7 +2021,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1922,7 +2069,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-21T22:17:33.568Z
       pulled_at: 2026-11-21T22:17:33.568Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1956,7 +2103,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-21T22:17:33.568Z
       pulled_at: 2026-11-21T22:17:33.568Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1999,7 +2146,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-21T22:17:33.568Z
       pulled_at: 2026-11-21T22:17:33.568Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2058,7 +2205,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-21T22:17:33.568Z
       pulled_at: 2026-11-21T22:17:33.568Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2080,7 +2227,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-21T22:17:33.568Z
       pulled_at: 2026-11-21T22:17:33.568Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2552,7 +2699,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-17T00:56:01.013Z
       pulled_at: 2026-11-17T00:56:01.013Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2586,7 +2733,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-17T00:56:01.013Z
       pulled_at: 2026-11-17T00:56:01.013Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2629,7 +2776,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-17T00:56:01.013Z
       pulled_at: 2026-11-17T00:56:01.013Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2650,7 +2797,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-17T00:56:01.013Z
       pulled_at: 2026-11-17T00:56:01.013Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -2812,7 +2959,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-15T22:01:14.767Z
       pulled_at: 2026-11-15T22:01:14.767Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -2958,7 +3105,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-15T22:01:14.767Z
       pulled_at: 2026-11-15T22:01:14.767Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3006,7 +3153,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-14T21:41:19.020Z
       pulled_at: 2026-11-14T21:41:19.020Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3040,7 +3187,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-14T21:41:19.020Z
       pulled_at: 2026-11-14T21:41:19.020Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3083,7 +3230,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-14T21:41:19.020Z
       pulled_at: 2026-11-14T21:41:19.020Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -3176,7 +3323,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-14T21:41:19.020Z
       pulled_at: 2026-11-14T21:41:19.020Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3197,7 +3344,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-14T21:41:19.020Z
       pulled_at: 2026-11-14T21:41:19.020Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -3321,7 +3468,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-13T22:49:46.346Z
       pulled_at: 2026-11-13T22:49:46.346Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -3512,7 +3659,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-10T22:31:46.334Z
       pulled_at: 2026-11-10T22:31:46.334Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3560,8 +3707,8 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-07T21:05:28.683Z
       pulled_at: 2026-11-07T21:05:28.683Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: recruitee
       source_note: ""
       company: TransPerfect
@@ -3594,8 +3741,8 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-07T21:05:28.683Z
       pulled_at: 2026-11-07T21:05:28.683Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: recruitee
       source_note: ""
       company: TransPerfect
@@ -3637,8 +3784,8 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-07T21:05:28.683Z
       pulled_at: 2026-11-07T21:05:28.683Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: recruitee
       source_note: ""
       company: Consultport
@@ -3658,8 +3805,8 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-07T21:05:28.683Z
       pulled_at: 2026-11-07T21:05:28.683Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: recruitee
       source_note: ""
       company: TransPerfect
@@ -3706,7 +3853,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-04T22:49:21.707Z
       pulled_at: 2026-11-04T22:49:21.707Z
-      stale_days: 23
+      stale_days: 24
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -3740,7 +3887,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-04T22:49:21.707Z
       pulled_at: 2026-11-04T22:49:21.707Z
-      stale_days: 23
+      stale_days: 24
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -3783,7 +3930,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-04T22:49:21.707Z
       pulled_at: 2026-11-04T22:49:21.707Z
-      stale_days: 23
+      stale_days: 24
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -3971,7 +4118,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-04T22:49:21.707Z
       pulled_at: 2026-11-04T22:49:21.707Z
-      stale_days: 23
+      stale_days: 24
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -3992,7 +4139,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-04T22:49:21.707Z
       pulled_at: 2026-11-04T22:49:21.707Z
-      stale_days: 23
+      stale_days: 24
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -4040,7 +4187,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-03T22:30:09.130Z
       pulled_at: 2026-11-03T22:30:09.130Z
-      stale_days: 24
+      stale_days: 25
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -4074,7 +4221,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-03T22:30:09.130Z
       pulled_at: 2026-11-03T22:30:09.130Z
-      stale_days: 24
+      stale_days: 25
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -4117,7 +4264,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-03T22:30:09.130Z
       pulled_at: 2026-11-03T22:30:09.130Z
-      stale_days: 24
+      stale_days: 25
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -4265,7 +4412,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-03T22:30:09.130Z
       pulled_at: 2026-11-03T22:30:09.130Z
-      stale_days: 24
+      stale_days: 25
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -4286,7 +4433,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-03T22:30:09.130Z
       pulled_at: 2026-11-03T22:30:09.130Z
-      stale_days: 24
+      stale_days: 25
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -4494,7 +4641,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-01T21:23:26.114Z
       pulled_at: 2026-11-01T21:23:26.114Z
-      stale_days: 26
+      stale_days: 27
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -4702,7 +4849,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-01T21:23:26.114Z
       pulled_at: 2026-11-01T21:23:26.114Z
-      stale_days: 26
+      stale_days: 27
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -4794,7 +4941,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-01T21:23:26.114Z
       pulled_at: 2026-11-01T21:23:26.114Z
-      stale_days: 26
+      stale_days: 27
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -4978,7 +5125,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-01T21:23:26.114Z
       pulled_at: 2026-11-01T21:23:26.114Z
-      stale_days: 26
+      stale_days: 27
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -5037,7 +5184,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-10-31T20:36:52.691Z
       pulled_at: 2026-10-31T20:36:52.691Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -5142,7 +5289,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-10-31T20:36:52.691Z
       pulled_at: 2026-10-31T20:36:52.691Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -5163,7 +5310,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-10-31T20:36:52.691Z
       pulled_at: 2026-10-31T20:36:52.691Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -5456,7 +5603,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-10-30T21:43:02.097Z
       pulled_at: 2026-10-30T21:43:02.097Z
-      stale_days: 28
+      stale_days: 29
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -5515,560 +5662,6 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-10-30T21:43:02.097Z
       pulled_at: 2026-10-30T21:43:02.097Z
-      stale_days: 28
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Associate Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/associate-product-manager
-      updated_at: 2026-08-05 06:02:31 UTC
-      description: OVERVIEW TransPerfect helps organizations navigate the global
-        marketplace. It remains founder-led – and has striven to maintain the
-        ethos and drive that led them to grow organically year-on-year for the
-        past 30 years. Starting in an NYU dorm room in the early 1990s,
-        TransPerfect is today recognized as the largest translation and language
-        services company in the world with thousands of employees located in
-        100+ offices around the world – and over $1 billion in revenue in 2023.
-        &nbsp; The TransPerfect TechOps team has been a vital part of the
-        company’s success since its formation 10 years ago – delivering
-        technology and services that have drastically simplified the lives of
-        our clients and colleagues – from workflow improvements for colleagues,
-        to core services that form the basis of the company’s GlobalLink
-        platform, to creating scalable client interfaces that allow novice users
-        to navigate complex ecosystems. DESCRIPTION
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Work closely with the Product
-        Manager to align on product strategy and roadmap
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support the product roadmap that
-        meets user needs and corporate goals
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write detailed user stories and
-        acceptance criteria ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Prioritize and
-        groom the product backlog ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support
-        the product lifecycle from planning to release
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Participate in daily/weekly
-        (agile/scrum) software development process meetings
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support delivery schedules and
-        coordinate across cross-functional teams comprised of product, design,
-        development and QA, to deliver functional solutions
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Communicate daily with the
-        cross-functional team to clarify any questions and remove roadblocks
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support and evaluate product
-        progress at each stage of the software development process
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perform any other special tasks
-        that are deemed appropriate for this role as assigned by the
-        manager/supervisor
-      score: 92
-      skill_hits: 5
-      bucket_id: pm_product
-      fetched_at: 2026-10-29T22:01:06.957Z
-      pulled_at: 2026-10-29T22:01:06.957Z
-      stale_days: 29
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Associate Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/associate-product-manager-1
-      updated_at: 2026-07-30 23:25:59 UTC
-      description: OVERVIEW
-        TransPerfect&nbsp;helps&nbsp;organizations&nbsp;navigate&nbsp;the&nbsp;global&nbsp;marketplace.&nbsp;It&nbsp;remains&nbsp;founder-led&nbsp;–&nbsp;and&nbsp;has&nbsp;striven&nbsp;to&nbsp;maintain&nbsp;the&nbsp;ethos&nbsp;and&nbsp;drive&nbsp;that&nbsp;led&nbsp;them&nbsp;to&nbsp;grow&nbsp;organically&nbsp;year-on-year&nbsp;for&nbsp;the&nbsp;past&nbsp;30&nbsp;years.&nbsp;Starting&nbsp;in&nbsp;an&nbsp;NYU&nbsp;dorm&nbsp;room&nbsp;in&nbsp;the&nbsp;early&nbsp;1990s,&nbsp;TransPerfect&nbsp;is&nbsp;today&nbsp;recognized&nbsp;as&nbsp;the&nbsp;largest&nbsp;translation&nbsp;and&nbsp;language&nbsp;services&nbsp;company&nbsp;in&nbsp;the&nbsp;world&nbsp;with&nbsp;thousands&nbsp;of&nbsp;employees&nbsp;located&nbsp;in&nbsp;100+&nbsp;offices&nbsp;around&nbsp;the&nbsp;world&nbsp;–&nbsp;and&nbsp;over&nbsp;$1&nbsp;billion&nbsp;in&nbsp;revenue&nbsp;in&nbsp;2023.
-        The&nbsp;TransPerfect&nbsp;TechOps&nbsp;team&nbsp;has&nbsp;been&nbsp;a&nbsp;vital&nbsp;part&nbsp;of&nbsp;the&nbsp;company’s&nbsp;success&nbsp;since&nbsp;its&nbsp;formation&nbsp;10&nbsp;years&nbsp;ago&nbsp;–&nbsp;delivering&nbsp;technology&nbsp;and&nbsp;services&nbsp;that&nbsp;have&nbsp;drastically&nbsp;simplified&nbsp;the&nbsp;lives&nbsp;of&nbsp;our&nbsp;clients&nbsp;and&nbsp;colleagues&nbsp;–&nbsp;from&nbsp;workflow&nbsp;improvements&nbsp;for&nbsp;colleagues,&nbsp;to&nbsp;core&nbsp;services&nbsp;that&nbsp;form&nbsp;the&nbsp;basis&nbsp;of&nbsp;the&nbsp;company’s&nbsp;GlobalLink&nbsp;platform,&nbsp;to&nbsp;creating&nbsp;scalable&nbsp;client&nbsp;interfaces&nbsp;that&nbsp;allow&nbsp;novice&nbsp;users&nbsp;to&nbsp;navigate&nbsp;complex&nbsp;ecosystems.
-        DESCRIPTION
-        Work&nbsp;closely&nbsp;with&nbsp;the&nbsp;Product&nbsp;Manager&nbsp;to&nbsp;align&nbsp;on&nbsp;product&nbsp;strategy&nbsp;and&nbsp;roadmap
-        Support&nbsp;the&nbsp;product&nbsp;roadmap&nbsp;that&nbsp;meets&nbsp;user&nbsp;needs&nbsp;and&nbsp;corporate&nbsp;goals
-        Write&nbsp;detailed&nbsp;user&nbsp;stories&nbsp;and&nbsp;acceptance&nbsp;criteria
-        Prioritize&nbsp;and&nbsp;groom&nbsp;the&nbsp;product&nbsp;backlog
-        Support&nbsp;the&nbsp;product&nbsp;lifecycle&nbsp;from&nbsp;planning&nbsp;to&nbsp;release
-        Participate&nbsp;in&nbsp;daily/weekly&nbsp;(agile/scrum)&nbsp;software&nbsp;development&nbsp;process&nbsp;meetings
-        Support&nbsp;delivery&nbsp;schedules&nbsp;and&nbsp;coordinate&nbsp;across&nbsp;cross-functional&nbsp;teams&nbsp;comprised&nbsp;of&nbsp;product,&nbsp;design,&nbsp;development&nbsp;and&nbsp;QA,&nbsp;to&nbsp;deliver&nbsp;functional&nbsp;solutions
-        Communicate&nbsp;daily&nbsp;with&nbsp;the&nbsp;cross-functional&nbsp;team&nbsp;to&nbsp;clarify&nbsp;any&nbsp;questions&nbsp;and&nbsp;remove&nbsp;roadblocks
-        Support&nbsp;and&nbsp;evaluate&nbsp;product&nbsp;progress&nbsp;at&nbsp;each&nbsp;stage&nbsp;of&nbsp;the&nbsp;software&nbsp;development&nbsp;process
-        Perform&nbsp;any&nbsp;other&nbsp;special&nbsp;tasks&nbsp;that&nbsp;are&nbsp;deemed&nbsp;appropriate&nbsp;for&nbsp;this&nbsp;role&nbsp;as&nbsp;assigned&nbsp;by&nbsp;the&nbsp;manager/supervisor
-        REQUIRED&nbsp;SKILLS
-        Minimum&nbsp;Bachelor’s&nbsp;degree&nbsp;or&nbsp;its&nbsp;equivalent
-        1-2&nbsp;years&nbsp;of&nbsp;related&nbsp;experience&nbsp;in&nbsp;working&nbsp;in&nbsp;an&nbsp;agile&nbsp;development&nbsp;environment
-        A&nbsp;solid&nbsp;working&nbsp;knowledge&nbsp;of&nbsp;the&nbsp;product&nbsp;management&nbsp;lifecycle&nbsp;and&nbsp;an&nbsp;understanding&nbsp;of&nbsp;the&nbsp;tenets&nbsp;of&nbsp;software&nbsp;development&nbsp;using&nbsp;Agile&nbsp;methodologies
-        Experience&nbsp;managing&nbsp;products&nbsp;or&nbsp;projects&nbsp;using&nbsp;project&nbsp;management&nbsp;tools&nbsp;such&nbsp;as&nbsp;Jira,&nbsp;Azure&nbsp;DevOps&nbsp;Server,&nbsp;Confluence,&nbsp;Trello,&nbsp;etc.&nbsp;
-        Expert&nbsp;communication&nbsp;skills:&nbsp;ability&nbsp;to&nbsp;manage&nbsp;stakeholders’&nbsp;expectations,&nbsp;be&nbsp;prepared&nbsp;to&nbsp;justify&nbsp;delays&nbsp;or&nbsp;scope&nbsp;changes,&nbsp;and&nbsp;communicate&nbsp;technical&nbsp;information&nbsp;to&nbsp;business&nbsp;stakeholders&nbsp;in&nbsp;an&nbsp;easy&nbsp;to&nbsp;understand&nbsp;way
-      score: 90
-      skill_hits: 5
-      bucket_id: pm_product
-      fetched_at: 2026-10-29T22:01:06.957Z
-      pulled_at: 2026-10-29T22:01:06.957Z
-      stale_days: 29
-      is_stale: true
-    - source: arbeitnow
-      source_note: ""
-      company: sumup
-      title: Senior Product Manager - SuperApp
-      location: Berlin
-      url: https://www.arbeitnow.com/jobs/companies/sumup/senior-product-manager-superapp-berlin-51564
-      updated_at: 1793300119
-      description: "&lt;p&gt;&lt;strong&gt;About the team:&lt;/strong&gt;&lt;/p&gt;
-        &lt;p class=&quot;p1&quot;&gt;The Engagement tribe sits at the heart of
-        SumUp&#39;s merchant experience, responsible for the product surfaces
-        that 4.3 million business owners interact with every day, from the
-        information they see about their business to the actions they take to
-        grow it. As our Senior Product Manager, you&#39;ll own the merchant
-        facing SuperApp end to end, a rare individual contributor role spanning
-        product strategy, UX quality, and squad delivery, on the single surface
-        the wider product organisation depends on to build and ship effectively.
-        If you&#39;re looking for a role where your product decisions have a
-        direct impact on how millions of businesses run and scale every day,
-        this is it.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;What you&#39;ll
-        do:&lt;/strong&gt;&lt;/p&gt; &lt;ul class=&quot;ul1&quot;&gt; &lt;li
-        class=&quot;li2&quot;&gt;Own the end to end product experience of our
-        SuperApp across iOS, Android and web dashboard, raising the bar on UX
-        quality, information architecture, and navigation for the surfaces
-        merchants rely on most&lt;/li&gt; &lt;li class=&quot;li2&quot;&gt;Spot
-        and execute activation, upsell, cross sell, and retention opportunities
-        that measurably grow engagement and long term value for
-        merchants&lt;/li&gt; &lt;li class=&quot;li2&quot;&gt;Shape the product
-        strategy that makes the SuperApp an essential, everyday tool for small
-        business owners running their business globally&lt;/li&gt; &lt;li
-        class=&quot;li2&quot;&gt;Act as the main point of contact for
-        stakeholders across the business who depend on the SuperApp to reach
-        merchants, partnering closely with design and data on
-        priorities&lt;/li&gt; &lt;li class=&quot;li2&quot;&gt;Build strong
-        working relationships across engineering, design, and commercial teams,
-        turning direct merchant insight into a clear, prioritised
-        roadmap&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;You&#39;ll be
-        great for this role if:&lt;/strong&gt;&lt;/p&gt; &lt;ul
-        class=&quot;ul1&quot;&gt; &lt;li class=&quot;li2&quot;&gt;Track record
-        leading a product squad end to end, from strategy through to shipped
-        outcomes in engagement, retention, or monetisation&lt;/li&gt; &lt;li
-        class=&quot;li2&quot;&gt;Strong technical or analytical foundation,
-        whether from an engineering background or hands on experience as a data
-        or business analyst, with the ability to think in systems and structure
-        ambiguous problems&lt;/li&gt; &lt;li class=&quot;li2&quot;&gt;Comfort
-        working fluently with both qualitative and quantitative data to inform
-        decisions, rather than relying on others to surface the
-        answer&lt;/li&gt; &lt;li class=&quot;li2&quot;&gt;Strong visual and UX
-        judgement, with experience partnering closely with design and giving
-        clear, constructive feedback&lt;/li&gt; &lt;li
-        class=&quot;li2&quot;&gt;Ability to build a well reasoned product
-        strategy independently, without needing a dedicated research or strategy
-        function to get there&lt;/li&gt; &lt;li
-        class=&quot;li2&quot;&gt;Experience advocating for merchants, with a
-        track record of translating their everyday problems into practical
-        product decisions&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Why you
-        should join SumUp:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;🌎 Opportunity to
-        work with SumUppers globally on large-scale fintech products used by
-        millions of businesses worldwide, from our Berlin office. This involves
-        an office-first setu&lt;/p&gt; &lt;p&gt;🌈 Commitment to Diversity and
-        Inclusion: be part of a workplace that values and promotes diversity,
-        fostering an inclusive environment where everyone&#39;s perspectives are
-        respected and embraced&amp;nbsp;&lt;/p&gt; &lt;p&gt;🚀 Enrolment onto
-        our Virtual Stock Option programme: you will own a stake in SumUp&#39;s
-        future success&lt;/p&gt; &lt;p&gt;📚 A dedicated annual L&amp;amp;D
-        budget of €2000 for your individual development, which can be used to
-        attend conferences and/or advance your career through further education
-        💶 A corporate pension scheme where we match up to 20% of your
-        contributions&lt;/p&gt; &lt;p&gt;🏖 Generous time off: enjoy 28 days of
-        paid leave plus public holidays and special leave days&lt;/p&gt;
-        &lt;p&gt;&amp;nbsp;🏙 Numerous other benefits such as Urban Sports Club
-        subsidy, Kita placement assistance, subsidised office lunches&lt;/p&gt;
-        &lt;p&gt;🌴 Break4me: 1-month sabbatical after 3 years of
-        service&lt;/p&gt; &lt;p&gt;🔗 Referral Bonus: earn additional rewards by
-        referring talented individuals to join the SumUp team&lt;/p&gt;
-        &lt;p&gt;&lt;strong&gt;About SumUp:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Be
-        empowered to do more that matters.&lt;/p&gt; &lt;p&gt;At SumUp,
-        we&#39;re on a mission to empower small businesses across the globe by
-        providing simple and affordable tools that allow them to thrive. Today,
-        over 4 million businesses in 37 markets rely on SumUp as their financial
-        partner to manage payments, finance and customer
-        relationships.&lt;/p&gt; &lt;p&gt;Our commitment to small businesses is
-        reflected in &lt;a class=&quot;text-primary underline
-        cursor-pointer&quot;
-        href=&quot;https://youtu.be/9DG64C3moeQ?si=YpcWuBNBTOQPzeLI&quot;
-        target=&quot;_blank&quot;&gt;our diverse team&lt;/a&gt; of over 3,000
-        SumUppers from over 90 nationalities, united by global collaboration and
-        an innovative mindset. &lt;a class=&quot;text-primary underline
-        cursor-pointer&quot;
-        href=&quot;https://www.sumup.com/careers/culture/&quot;
-        target=&quot;_blank&quot;&gt;Our core values&lt;/a&gt; lay the
-        foundation for who we are and what we stand for, shaping our work
-        culture and driving our success. We foster inclusivity and a continuous
-        learning culture, providing a safe space for personal and professional
-        growth. Our differences make us unique and strong as we strive to create
-        an environment where everyone belongs and feels supported, no matter how
-        they identify.&lt;/p&gt; &lt;p&gt;SumUp is proud to be an Equal
-        Employment Opportunity employer, actively seeking and embracing
-        diversity in our workforce. We don&#39;t make hiring or employment
-        decisions based on race, colour, religion or religious belief, ethnic or
-        national origin, nationality, sex, gender, gender identity, sexual
-        orientation, disability, age or any other basis protected by applicable
-        laws or prohibited by company policy. Our commitment extends beyond
-        recruitment to creating a safe and respectful workplace where harassment
-        of any form is strictly prohibited. Discover more about our culture and
-        opportunities on our &lt;a class=&quot;text-primary underline
-        cursor-pointer&quot; href=&quot;https://www.sumup.com/careers/&quot;
-        target=&quot;_blank&quot;&gt;careers website&lt;/a&gt;, and follow our
-        journey on &lt;a class=&quot;text-primary underline cursor-pointer&quot;
-        href=&quot;https://www.linkedin.com/company/sumup/&quot;
-        target=&quot;_blank&quot;&gt;LinkedIn&lt;/a&gt;, &lt;a
-        class=&quot;text-primary underline cursor-pointer&quot;
-        href=&quot;https://www.instagram.com/insidesumup/&quot;
-        target=&quot;_blank&quot;&gt;Instagram&lt;/a&gt;, and &lt;a
-        class=&quot;text-primary underline cursor-pointer&quot;
-        href=&quot;https://www.tiktok.com/@insidesumup&quot;
-        target=&quot;_blank&quot;&gt;TikTok&lt;/a&gt;.&lt;/p&gt;&lt;div
-        class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Job
-        Application Tip&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;span
-        style=&quot;font-weight: 400;&quot;&gt;We recognise that candidates feel
-        they need to meet 100% of the job criteria in order to apply for a job.
-        Please note that this is only a guide. If you don’t tick every box, it’s
-        ok too because it means you have room to learn and develop your career
-        at SumUp.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt; Find Jobs in Germany on
-        Arbeitnow"
-      job_types: []
-      remote: false
-      score: 84
-      skill_hits: 3
-      bucket_id: pm_product
-      fetched_at: 2026-10-29T22:01:06.957Z
-      pulled_at: 2026-10-29T22:01:06.957Z
-      stale_days: 29
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Technical Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/technical-product-manager
-      updated_at: 2026-07-30 15:08:53 UTC
-      description: "OVERVIEW TransPerfect helps the world's leading brands thrive in
-        the global marketplace by offering a full range of solutions to ensure
-        the success of digital and mobile initiatives. Working in 170+
-        languages, our services include website and software localization, QA
-        and testing, international SEO/SEM, customer service and call center
-        solutions, multicultural marketing, multimedia services, and more.
-        RESPOSIBILITES: TransPerfect is seeking a Technical Product Manager to
-        manage and own the product lifecycle for integration frameworks for CMS
-        &amp; e-commerce systems. This position will work with internal
-        development and QA teams and vendor partners to build integrations into
-        GlobalLink - our flagship cloud-based translation management platform.
-        We are looking for forward-thinking professionals who are more
-        interested in how things could become and who can thrive in an evolving
-        and fast-paced environment. Manage the entire product life cycle which
-        includes: Manage professional services engagements and prepare SOWs for
-        all existing customers Explore product functionality and recommend best
-        strategy to integrate Evaluate APIs and GraphQL endpoints and devise an
-        integration approach Individually carry out product deliveries from
-        inception to product roll out Design/create detailed technical
-        specifications for functional requirements Closely monitor development
-        and QA progress for ontime deliverables Do active review of test
-        strategy Planning continuous upgrades for new features Collaborate with
-        multiple teams in multiple time zones including product managers,
-        engineers, solutions engineers, QA and customers for product strategy
-        &amp; roadmap. Participate in UI/UX design. Review Documentation updates
-        Analyze application logs and debug technical issues to identify root
-        causes in collaboration with engineering teams Perform competitor
-        analysis and benchmarks and ensure that your product is always ahead of
-        the curve"
-      score: 80
-      skill_hits: 2
-      bucket_id: pm_product
-      fetched_at: 2026-10-29T22:01:06.957Z
-      pulled_at: 2026-10-29T22:01:06.957Z
-      stale_days: 29
-      is_stale: true
-    - source: arbeitnow
-      source_note: ""
-      company: leasingmarkt
-      title: Senior Product Manager - Consumer Experience (m/f/d)
-      location: ""
-      url: https://www.arbeitnow.com/jobs/companies/leasingmarkt/senior-product-manager-consumer-experience-220001
-      updated_at: 1793300117
-      description: "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;img
-        style=&quot;max-width: 100%;&quot;&gt;&lt;img style=&quot;max-width:
-        100%;&quot;&gt;&lt;img style=&quot;max-width:
-        100%;&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;none&quot;&gt;A career driven by you.
-        &lt;/span&gt;&lt;/strong&gt;&lt;span
-        data-contrast=&quot;none&quot;&gt;At LeasingMarkt.de, we bring customers
-        and dealers together to make car leasing more accessible, transparent,
-        and efficient. &lt;/span&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;335551550&amp;quot;:1,&amp;quot;3355516\
-        20&amp;quot;:1}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;We’re looking for a
-        &lt;/span&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;Senior Product
-        Manager&lt;/span&gt;&lt;/strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt; to lead product direction for
-        LeasingMarkt’s Attraction &amp;amp; Loyalty team. You’ll help us build
-        stronger relationships with consumers, from their first interaction
-        through returning visits and qualified enquiries.&lt;/span&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;This is a hands-on senior individual
-        contributor role. You’ll identify the right problems, set clear
-        priorities and work with your team to deliver measurable
-        improvements.&lt;/span&gt; &lt;span
-        data-contrast=&quot;auto&quot;&gt;Your focus will be on making
-        LeasingMarkt a more useful part of people’s car-shopping journey:
-        helping them discover relevant offers, giving them reasons to return and
-        creating better-qualified demand for our dealer
-        partners.&lt;/span&gt;&amp;nbsp;&lt;br&gt;&amp;nbsp;&lt;br&gt;&lt;stron\
-        g&gt;&lt;span data-contrast=&quot;auto&quot;&gt;What you’ll
-        do&lt;/span&gt;&lt;/strong&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
-        59739&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
-        &lt;ul&gt; &lt;li data-leveltext=&quot;&quot;
-        data-font=&quot;Symbol&quot; data-listid=&quot;3&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot;
-        data-aria-level=&quot;1&quot;&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;Own the product direction and roadmap
-        for Attraction &amp;amp; Loyalty, translating customer needs and
-        business priorities into a focused set of
-        opportunities.&lt;/span&gt;&lt;/li&gt; &lt;li
-        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;3&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot;
-        data-aria-level=&quot;1&quot;&gt;Improve activation and ongoing
-        engagement through experiences such as onboarding, accounts, saved
-        offers, personalised recommendations and useful reasons to
-        return.&lt;/li&gt; &lt;li data-leveltext=&quot;&quot;
-        data-font=&quot;Symbol&quot; data-listid=&quot;3&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Build
-        connected journeys across web, app and lifecycle touchpoints, working
-        closely with CRM, Marketing and the app team. Make communication and
-        product experiences reinforce each other.&lt;/li&gt; &lt;li
-        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;3&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Use
-        customer research, behavioural data and commercial context to understand
-        what prevents people from taking the next meaningful step.&lt;/li&gt;
-        &lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;3&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Size
-        opportunities and make explicit trade-offs. Explain why a problem
-        deserves investment, what success looks like and what you would
-        deprioritise to make room for it.&lt;/li&gt; &lt;li
-        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;3&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Lead
-        discovery and experimentation with Engineering, Design and Analytics.
-        Define hypotheses, measurement and guardrails before launch, then use
-        the results to improve, scale or stop an initiative.&lt;/li&gt; &lt;li
-        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;3&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Stay
-        accountable after delivery. Understand whether changes create
-        incremental engagement and qualified demand, rather than simply shifting
-        activity between channels or increasing notification volume.&lt;/li&gt;
-        &lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;3&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot;
-        data-aria-level=&quot;1&quot;&gt;Communicate direction, decisions and
-        risks clearly, bringing recommendations and resolving dependencies with
-        the people needed to move the work forward.&lt;span
-        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;
-        &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;br&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;What you’ll
-        bring&lt;/span&gt;&lt;/strong&gt;&lt;span
-        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
-        &lt;ul&gt; &lt;li data-leveltext=&quot;&quot;
-        data-font=&quot;Symbol&quot; data-listid=&quot;4&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot;
-        data-aria-level=&quot;1&quot;&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;Experience independently owning a
-        consumer digital product area and delivering measurable improvements for
-        both customers and the business.&lt;/span&gt;&lt;/li&gt; &lt;li
-        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;4&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Strong
-        product judgment: you can shape a strategy and roadmap, not just execute
-        a list of requested features.&lt;/li&gt; &lt;li
-        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;4&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot;
-        data-aria-level=&quot;1&quot;&gt;Analytical depth and curiosity. You can
-        investigate performance, challenge assumptions, interpret experiments
-        and recognise when the evidence is incomplete.&lt;/li&gt; &lt;li
-        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;4&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;A
-        practical understanding of activation, engagement or retention, and how
-        relevant experiences can build a lasting customer
-        relationship.&lt;/li&gt; &lt;li data-leveltext=&quot;&quot;
-        data-font=&quot;Symbol&quot; data-listid=&quot;4&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Strong
-        discovery skills and the ability to combine customer insight with
-        quantitative evidence when deciding what to build.&lt;/li&gt; &lt;li
-        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;4&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;A
-        hands-on approach to execution, including attention to experience
-        quality, technical dependencies and reliable measurement.&lt;/li&gt;
-        &lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;4&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Clear
-        communication and collaborative leadership. You can work through
-        competing priorities with engineers, designers, analysts and commercial
-        stakeholders, and explain your decisions to senior leaders.&lt;/li&gt;
-        &lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
-        data-listid=&quot;4&quot;
-        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
-        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
-        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
-        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
-        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
-        ot;:&amp;quot;multilevel&amp;quot;}&quot;
-        data-aria-posinset=&quot;1&quot;
-        data-aria-level=&quot;1&quot;&gt;Experience with marketplaces,
-        personalisation, recommendation systems or lifecycle products would be
-        valuable. Automotive or leasing experience is a plus, not a
-        prerequisite.&lt;span
-        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;
-        &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;none&quot;&gt;A culture of
-        growth&amp;nbsp;&lt;/span&gt;&lt;/strong&gt;&lt;span
-        data-contrast=&quot;none&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335557856&amp;quot;:16777215,&amp;quot\
-        ;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240}&quot;&gt;&a\
-        mp;nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;span
-        data-contrast=&quot;none&quot;&gt;With over 50 nationalities
-        represented, we’re proud to welcome people of all backgrounds to our
-        growing community, and we’re always finding new ways to help people feel
-        welcomed and included. Here, you’ll have the tools, training and support
-        you need to work in a way that suits you, learn new skills and reach
-        your potential.&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335557856&amp;quot;:16777215,&amp;quot\
-        ;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240}&quot;&gt;&a\
-        mp;nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;none&quot;&gt;For a career where you can drive our
-        business and shape your future, apply
-        now.&lt;/span&gt;&lt;/strong&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335557856&amp;quot;:16777215,&amp;quot\
-        ;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240}&quot;&gt;&a\
-        mp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;div
-        class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;a
-        href=&quot;https://www.leasingmarkt.de/karriere&quot;
-        target=&quot;_blank&quot;&gt;https://www.leasingmarkt.de/karriere&lt;/a\
-        &gt;&lt;/p&gt;&lt;/div&gt; Find Jobs in Germany on Arbeitnow"
-      job_types: []
-      remote: false
-      score: 78
-      skill_hits: 2
-      bucket_id: pm_product
-      fetched_at: 2026-10-29T22:01:06.957Z
-      pulled_at: 2026-10-29T22:01:06.957Z
-      stale_days: 29
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: Consultport
-      title: Product Manager (m/f/d)
-      location: Berlin, Berlin, Germany, Berlin, Germany
-      url: https://consultport.recruitee.com/o/product-manager-mfd
-      updated_at: 2026-09-15 08:12:42 UTC
-      description: Consultport is the leading digital platform that connects some of
-        the world's most iconic brands with world-class consultants. We're
-        scaling hard, and we need a PM obsessed with product-led growth (PLG).
-        This role is not about babysitting a roadmap but turning the product
-        itself into our best sales channel — removing friction, driving
-        activation, and making users fall in love before they ever talk to
-        sales.
-      score: 74
-      skill_hits: 1
-      bucket_id: pm_product
-      fetched_at: 2026-10-29T22:01:06.957Z
-      pulled_at: 2026-10-29T22:01:06.957Z
       stale_days: 29
       is_stale: true
   scrum_agile:
@@ -6085,7 +5678,7 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-11-27T01:05:51.979Z
       pulled_at: 2026-11-27T01:05:51.979Z
-      stale_days: 0
+      stale_days: 1
       is_stale: false
     - source: smartrecruiters
       source_note: ""
@@ -6100,7 +5693,7 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: jobicy
       source_note: ""
@@ -6494,7 +6087,7 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-10-31T20:36:52.691Z
       pulled_at: 2026-10-31T20:36:52.691Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
   program_management:
     - source: jobicy
@@ -6742,7 +6335,7 @@ buckets:
       bucket_id: program_management
       fetched_at: 2026-11-13T22:49:46.346Z
       pulled_at: 2026-11-13T22:49:46.346Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -6854,7 +6447,7 @@ buckets:
       bucket_id: program_management
       fetched_at: 2026-10-31T20:36:52.691Z
       pulled_at: 2026-10-31T20:36:52.691Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
 archive:
   pm_product:
@@ -6902,8 +6495,8 @@ archive:
       score: 92
       skill_hits: 5
       bucket_id: pm_product
-      fetched_at: 2026-10-28T21:52:48.367Z
-      pulled_at: 2026-10-28T21:52:48.367Z
+      fetched_at: 2026-10-29T22:01:06.957Z
+      pulled_at: 2026-10-29T22:01:06.957Z
       stale_days: 30
       is_stale: true
     - source: recruitee
@@ -6936,8 +6529,141 @@ archive:
       score: 90
       skill_hits: 5
       bucket_id: pm_product
-      fetched_at: 2026-10-28T21:52:48.367Z
-      pulled_at: 2026-10-28T21:52:48.367Z
+      fetched_at: 2026-10-29T22:01:06.957Z
+      pulled_at: 2026-10-29T22:01:06.957Z
+      stale_days: 30
+      is_stale: true
+    - source: arbeitnow
+      source_note: ""
+      company: sumup
+      title: Senior Product Manager - SuperApp
+      location: Berlin
+      url: https://www.arbeitnow.com/jobs/companies/sumup/senior-product-manager-superapp-berlin-51564
+      updated_at: 1793300119
+      description: "&lt;p&gt;&lt;strong&gt;About the team:&lt;/strong&gt;&lt;/p&gt;
+        &lt;p class=&quot;p1&quot;&gt;The Engagement tribe sits at the heart of
+        SumUp&#39;s merchant experience, responsible for the product surfaces
+        that 4.3 million business owners interact with every day, from the
+        information they see about their business to the actions they take to
+        grow it. As our Senior Product Manager, you&#39;ll own the merchant
+        facing SuperApp end to end, a rare individual contributor role spanning
+        product strategy, UX quality, and squad delivery, on the single surface
+        the wider product organisation depends on to build and ship effectively.
+        If you&#39;re looking for a role where your product decisions have a
+        direct impact on how millions of businesses run and scale every day,
+        this is it.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;What you&#39;ll
+        do:&lt;/strong&gt;&lt;/p&gt; &lt;ul class=&quot;ul1&quot;&gt; &lt;li
+        class=&quot;li2&quot;&gt;Own the end to end product experience of our
+        SuperApp across iOS, Android and web dashboard, raising the bar on UX
+        quality, information architecture, and navigation for the surfaces
+        merchants rely on most&lt;/li&gt; &lt;li class=&quot;li2&quot;&gt;Spot
+        and execute activation, upsell, cross sell, and retention opportunities
+        that measurably grow engagement and long term value for
+        merchants&lt;/li&gt; &lt;li class=&quot;li2&quot;&gt;Shape the product
+        strategy that makes the SuperApp an essential, everyday tool for small
+        business owners running their business globally&lt;/li&gt; &lt;li
+        class=&quot;li2&quot;&gt;Act as the main point of contact for
+        stakeholders across the business who depend on the SuperApp to reach
+        merchants, partnering closely with design and data on
+        priorities&lt;/li&gt; &lt;li class=&quot;li2&quot;&gt;Build strong
+        working relationships across engineering, design, and commercial teams,
+        turning direct merchant insight into a clear, prioritised
+        roadmap&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;You&#39;ll be
+        great for this role if:&lt;/strong&gt;&lt;/p&gt; &lt;ul
+        class=&quot;ul1&quot;&gt; &lt;li class=&quot;li2&quot;&gt;Track record
+        leading a product squad end to end, from strategy through to shipped
+        outcomes in engagement, retention, or monetisation&lt;/li&gt; &lt;li
+        class=&quot;li2&quot;&gt;Strong technical or analytical foundation,
+        whether from an engineering background or hands on experience as a data
+        or business analyst, with the ability to think in systems and structure
+        ambiguous problems&lt;/li&gt; &lt;li class=&quot;li2&quot;&gt;Comfort
+        working fluently with both qualitative and quantitative data to inform
+        decisions, rather than relying on others to surface the
+        answer&lt;/li&gt; &lt;li class=&quot;li2&quot;&gt;Strong visual and UX
+        judgement, with experience partnering closely with design and giving
+        clear, constructive feedback&lt;/li&gt; &lt;li
+        class=&quot;li2&quot;&gt;Ability to build a well reasoned product
+        strategy independently, without needing a dedicated research or strategy
+        function to get there&lt;/li&gt; &lt;li
+        class=&quot;li2&quot;&gt;Experience advocating for merchants, with a
+        track record of translating their everyday problems into practical
+        product decisions&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Why you
+        should join SumUp:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;🌎 Opportunity to
+        work with SumUppers globally on large-scale fintech products used by
+        millions of businesses worldwide, from our Berlin office. This involves
+        an office-first setu&lt;/p&gt; &lt;p&gt;🌈 Commitment to Diversity and
+        Inclusion: be part of a workplace that values and promotes diversity,
+        fostering an inclusive environment where everyone&#39;s perspectives are
+        respected and embraced&amp;nbsp;&lt;/p&gt; &lt;p&gt;🚀 Enrolment onto
+        our Virtual Stock Option programme: you will own a stake in SumUp&#39;s
+        future success&lt;/p&gt; &lt;p&gt;📚 A dedicated annual L&amp;amp;D
+        budget of €2000 for your individual development, which can be used to
+        attend conferences and/or advance your career through further education
+        💶 A corporate pension scheme where we match up to 20% of your
+        contributions&lt;/p&gt; &lt;p&gt;🏖 Generous time off: enjoy 28 days of
+        paid leave plus public holidays and special leave days&lt;/p&gt;
+        &lt;p&gt;&amp;nbsp;🏙 Numerous other benefits such as Urban Sports Club
+        subsidy, Kita placement assistance, subsidised office lunches&lt;/p&gt;
+        &lt;p&gt;🌴 Break4me: 1-month sabbatical after 3 years of
+        service&lt;/p&gt; &lt;p&gt;🔗 Referral Bonus: earn additional rewards by
+        referring talented individuals to join the SumUp team&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;About SumUp:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Be
+        empowered to do more that matters.&lt;/p&gt; &lt;p&gt;At SumUp,
+        we&#39;re on a mission to empower small businesses across the globe by
+        providing simple and affordable tools that allow them to thrive. Today,
+        over 4 million businesses in 37 markets rely on SumUp as their financial
+        partner to manage payments, finance and customer
+        relationships.&lt;/p&gt; &lt;p&gt;Our commitment to small businesses is
+        reflected in &lt;a class=&quot;text-primary underline
+        cursor-pointer&quot;
+        href=&quot;https://youtu.be/9DG64C3moeQ?si=YpcWuBNBTOQPzeLI&quot;
+        target=&quot;_blank&quot;&gt;our diverse team&lt;/a&gt; of over 3,000
+        SumUppers from over 90 nationalities, united by global collaboration and
+        an innovative mindset. &lt;a class=&quot;text-primary underline
+        cursor-pointer&quot;
+        href=&quot;https://www.sumup.com/careers/culture/&quot;
+        target=&quot;_blank&quot;&gt;Our core values&lt;/a&gt; lay the
+        foundation for who we are and what we stand for, shaping our work
+        culture and driving our success. We foster inclusivity and a continuous
+        learning culture, providing a safe space for personal and professional
+        growth. Our differences make us unique and strong as we strive to create
+        an environment where everyone belongs and feels supported, no matter how
+        they identify.&lt;/p&gt; &lt;p&gt;SumUp is proud to be an Equal
+        Employment Opportunity employer, actively seeking and embracing
+        diversity in our workforce. We don&#39;t make hiring or employment
+        decisions based on race, colour, religion or religious belief, ethnic or
+        national origin, nationality, sex, gender, gender identity, sexual
+        orientation, disability, age or any other basis protected by applicable
+        laws or prohibited by company policy. Our commitment extends beyond
+        recruitment to creating a safe and respectful workplace where harassment
+        of any form is strictly prohibited. Discover more about our culture and
+        opportunities on our &lt;a class=&quot;text-primary underline
+        cursor-pointer&quot; href=&quot;https://www.sumup.com/careers/&quot;
+        target=&quot;_blank&quot;&gt;careers website&lt;/a&gt;, and follow our
+        journey on &lt;a class=&quot;text-primary underline cursor-pointer&quot;
+        href=&quot;https://www.linkedin.com/company/sumup/&quot;
+        target=&quot;_blank&quot;&gt;LinkedIn&lt;/a&gt;, &lt;a
+        class=&quot;text-primary underline cursor-pointer&quot;
+        href=&quot;https://www.instagram.com/insidesumup/&quot;
+        target=&quot;_blank&quot;&gt;Instagram&lt;/a&gt;, and &lt;a
+        class=&quot;text-primary underline cursor-pointer&quot;
+        href=&quot;https://www.tiktok.com/@insidesumup&quot;
+        target=&quot;_blank&quot;&gt;TikTok&lt;/a&gt;.&lt;/p&gt;&lt;div
+        class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Job
+        Application Tip&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;span
+        style=&quot;font-weight: 400;&quot;&gt;We recognise that candidates feel
+        they need to meet 100% of the job criteria in order to apply for a job.
+        Please note that this is only a guide. If you don’t tick every box, it’s
+        ok too because it means you have room to learn and develop your career
+        at SumUp.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt; Find Jobs in Germany on
+        Arbeitnow"
+      job_types: []
+      remote: false
+      score: 84
+      skill_hits: 3
+      bucket_id: pm_product
+      fetched_at: 2026-10-29T22:01:06.957Z
+      pulled_at: 2026-10-29T22:01:06.957Z
       stale_days: 30
       is_stale: true
     - source: recruitee
@@ -6979,67 +6705,283 @@ archive:
       score: 80
       skill_hits: 2
       bucket_id: pm_product
-      fetched_at: 2026-10-28T21:52:48.367Z
-      pulled_at: 2026-10-28T21:52:48.367Z
+      fetched_at: 2026-10-29T22:01:06.957Z
+      pulled_at: 2026-10-29T22:01:06.957Z
       stale_days: 30
       is_stale: true
     - source: arbeitnow
       source_note: ""
-      company: Verwaltungssprung GmbH
-      title: Senior Product Manager – Agentic AI (f/m/d)
-      location: Berlin
-      url: https://www.arbeitnow.com/jobs/companies/verwaltungssprung-gmbh/senior-product-manager-agentic-ai-berlin-475635
-      updated_at: 1793206853
-      description: "Verwaltungssprung is a Berlin-based GovTech company developing
-        AI-powered software solutions to simplify and digitize administrative
-        processes. Our platform enables citizens and public institutions to
-        access secure, user-friendly, and fully digital public services. As we
-        expand our agentic AI platform with new use cases, we are looking for a
-        Senior Product Manager (f/m/d) who thrives on building new use cases
-        from scratch and enjoys bringing clarity and focus to evolving
-        environments. Tasks Drive the full product development cycle: ideation,
-        concept, development, release and continuous improvement Shape the
-        product architecture together with Engineering and AI, combining
-        knowledge bases, agentic workflows and conversational interfaces Conduct
-        user research and discovery with internal and external stakeholders,
-        validate assumptions early and feed learnings back into the product
-        lifecycle Set up priorities, rituals, documentation and decision-making
-        routines Define scope, success metrics and roadmap, and make clear
-        trade-offs between speed, quality and scope Manage progress and
-        expectations towards stakeholders at all levels Ensure quality,
-        usability and reliability of AI features, including evaluation of answer
-        quality and workflow outcomes What you bring to the role 5+ years of
-        experience in product management, building customer-facing digital
-        products An AI-native way of working: you use tools such as Claude and
-        Claude Code daily to prototype, analyze and accelerate your work, not
-        just experimenting with them A proven track record of building
-        commercially successful products from 0 to 1 Self-driven and resilient:
-        you feel comfortable in fast-moving settings where not everything is
-        defined yet Strong communication skills: you align business, technical
-        and non-technical people and hold your ground when needed Solid
-        experience with modern agile product development methods Experience in
-        startup, scale-up or consulting-like environments with high ownership
-        and fast decision-making Fluent English skills; German is a strong plus
-        Nice to have Previous experience shipping agentic AI or RAG-based
-        products Technical depth to discuss system design and LLM evaluation
-        with engineers as a peer Benefits Attractive compensation package
-        Centrally located offices with access to the unique ThinkTank Campus in
-        Berlin-Wannsee Free snacks and beverages in our offices Flat
-        hierarchies, fast decision-making, and room for your own ideas
-        International team spirit with recognition of both collective and
-        individual successes Early responsibility and strategic influence from
-        day one Structured onboarding with a buddy and experienced mentor
-        Continuous training programs and regular development discussions Find
-        Jobs in Germany on Arbeitnow"
-      job_types:
-        - Permanent employment (unbefristeter arbeitsvertrag)
-        - professional / experienced
+      company: leasingmarkt
+      title: Senior Product Manager - Consumer Experience (m/f/d)
+      location: ""
+      url: https://www.arbeitnow.com/jobs/companies/leasingmarkt/senior-product-manager-consumer-experience-220001
+      updated_at: 1793300117
+      description: "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;img
+        style=&quot;max-width: 100%;&quot;&gt;&lt;img style=&quot;max-width:
+        100%;&quot;&gt;&lt;img style=&quot;max-width:
+        100%;&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;none&quot;&gt;A career driven by you.
+        &lt;/span&gt;&lt;/strong&gt;&lt;span
+        data-contrast=&quot;none&quot;&gt;At LeasingMarkt.de, we bring customers
+        and dealers together to make car leasing more accessible, transparent,
+        and efficient. &lt;/span&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;335551550&amp;quot;:1,&amp;quot;3355516\
+        20&amp;quot;:1}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;We’re looking for a
+        &lt;/span&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;Senior Product
+        Manager&lt;/span&gt;&lt;/strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt; to lead product direction for
+        LeasingMarkt’s Attraction &amp;amp; Loyalty team. You’ll help us build
+        stronger relationships with consumers, from their first interaction
+        through returning visits and qualified enquiries.&lt;/span&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;This is a hands-on senior individual
+        contributor role. You’ll identify the right problems, set clear
+        priorities and work with your team to deliver measurable
+        improvements.&lt;/span&gt; &lt;span
+        data-contrast=&quot;auto&quot;&gt;Your focus will be on making
+        LeasingMarkt a more useful part of people’s car-shopping journey:
+        helping them discover relevant offers, giving them reasons to return and
+        creating better-qualified demand for our dealer
+        partners.&lt;/span&gt;&amp;nbsp;&lt;br&gt;&amp;nbsp;&lt;br&gt;&lt;stron\
+        g&gt;&lt;span data-contrast=&quot;auto&quot;&gt;What you’ll
+        do&lt;/span&gt;&lt;/strong&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
+        59739&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+        &lt;ul&gt; &lt;li data-leveltext=&quot;&quot;
+        data-font=&quot;Symbol&quot; data-listid=&quot;3&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot;
+        data-aria-level=&quot;1&quot;&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;Own the product direction and roadmap
+        for Attraction &amp;amp; Loyalty, translating customer needs and
+        business priorities into a focused set of
+        opportunities.&lt;/span&gt;&lt;/li&gt; &lt;li
+        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;3&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot;
+        data-aria-level=&quot;1&quot;&gt;Improve activation and ongoing
+        engagement through experiences such as onboarding, accounts, saved
+        offers, personalised recommendations and useful reasons to
+        return.&lt;/li&gt; &lt;li data-leveltext=&quot;&quot;
+        data-font=&quot;Symbol&quot; data-listid=&quot;3&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Build
+        connected journeys across web, app and lifecycle touchpoints, working
+        closely with CRM, Marketing and the app team. Make communication and
+        product experiences reinforce each other.&lt;/li&gt; &lt;li
+        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;3&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Use
+        customer research, behavioural data and commercial context to understand
+        what prevents people from taking the next meaningful step.&lt;/li&gt;
+        &lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;3&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Size
+        opportunities and make explicit trade-offs. Explain why a problem
+        deserves investment, what success looks like and what you would
+        deprioritise to make room for it.&lt;/li&gt; &lt;li
+        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;3&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Lead
+        discovery and experimentation with Engineering, Design and Analytics.
+        Define hypotheses, measurement and guardrails before launch, then use
+        the results to improve, scale or stop an initiative.&lt;/li&gt; &lt;li
+        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;3&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Stay
+        accountable after delivery. Understand whether changes create
+        incremental engagement and qualified demand, rather than simply shifting
+        activity between channels or increasing notification volume.&lt;/li&gt;
+        &lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;3&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot;
+        data-aria-level=&quot;1&quot;&gt;Communicate direction, decisions and
+        risks clearly, bringing recommendations and resolving dependencies with
+        the people needed to move the work forward.&lt;span
+        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;
+        &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;br&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;What you’ll
+        bring&lt;/span&gt;&lt;/strong&gt;&lt;span
+        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+        &lt;ul&gt; &lt;li data-leveltext=&quot;&quot;
+        data-font=&quot;Symbol&quot; data-listid=&quot;4&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot;
+        data-aria-level=&quot;1&quot;&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;Experience independently owning a
+        consumer digital product area and delivering measurable improvements for
+        both customers and the business.&lt;/span&gt;&lt;/li&gt; &lt;li
+        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;4&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Strong
+        product judgment: you can shape a strategy and roadmap, not just execute
+        a list of requested features.&lt;/li&gt; &lt;li
+        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;4&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot;
+        data-aria-level=&quot;1&quot;&gt;Analytical depth and curiosity. You can
+        investigate performance, challenge assumptions, interpret experiments
+        and recognise when the evidence is incomplete.&lt;/li&gt; &lt;li
+        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;4&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;A
+        practical understanding of activation, engagement or retention, and how
+        relevant experiences can build a lasting customer
+        relationship.&lt;/li&gt; &lt;li data-leveltext=&quot;&quot;
+        data-font=&quot;Symbol&quot; data-listid=&quot;4&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Strong
+        discovery skills and the ability to combine customer insight with
+        quantitative evidence when deciding what to build.&lt;/li&gt; &lt;li
+        data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;4&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;A
+        hands-on approach to execution, including attention to experience
+        quality, technical dependencies and reliable measurement.&lt;/li&gt;
+        &lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;4&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Clear
+        communication and collaborative leadership. You can work through
+        competing priorities with engineers, designers, analysts and commercial
+        stakeholders, and explain your decisions to senior leaders.&lt;/li&gt;
+        &lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot;
+        data-listid=&quot;4&quot;
+        data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;3\
+        35559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;4697\
+        69226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot\
+        ;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;qu\
+        ot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;qu\
+        ot;:&amp;quot;multilevel&amp;quot;}&quot;
+        data-aria-posinset=&quot;1&quot;
+        data-aria-level=&quot;1&quot;&gt;Experience with marketplaces,
+        personalisation, recommendation systems or lifecycle products would be
+        valuable. Automotive or leasing experience is a plus, not a
+        prerequisite.&lt;span
+        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;
+        &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;none&quot;&gt;A culture of
+        growth&amp;nbsp;&lt;/span&gt;&lt;/strong&gt;&lt;span
+        data-contrast=&quot;none&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335557856&amp;quot;:16777215,&amp;quot\
+        ;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240}&quot;&gt;&a\
+        mp;nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;span
+        data-contrast=&quot;none&quot;&gt;With over 50 nationalities
+        represented, we’re proud to welcome people of all backgrounds to our
+        growing community, and we’re always finding new ways to help people feel
+        welcomed and included. Here, you’ll have the tools, training and support
+        you need to work in a way that suits you, learn new skills and reach
+        your potential.&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335557856&amp;quot;:16777215,&amp;quot\
+        ;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240}&quot;&gt;&a\
+        mp;nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;none&quot;&gt;For a career where you can drive our
+        business and shape your future, apply
+        now.&lt;/span&gt;&lt;/strong&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335557856&amp;quot;:16777215,&amp;quot\
+        ;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240}&quot;&gt;&a\
+        mp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;div
+        class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;a
+        href=&quot;https://www.leasingmarkt.de/karriere&quot;
+        target=&quot;_blank&quot;&gt;https://www.leasingmarkt.de/karriere&lt;/a\
+        &gt;&lt;/p&gt;&lt;/div&gt; Find Jobs in Germany on Arbeitnow"
+      job_types: []
       remote: false
       score: 78
       skill_hits: 2
       bucket_id: pm_product
-      fetched_at: 2026-10-28T21:52:48.367Z
-      pulled_at: 2026-10-28T21:52:48.367Z
+      fetched_at: 2026-10-29T22:01:06.957Z
+      pulled_at: 2026-10-29T22:01:06.957Z
       stale_days: 30
       is_stale: true
     - source: recruitee
@@ -7059,352 +7001,12 @@ archive:
       score: 74
       skill_hits: 1
       bucket_id: pm_product
-      fetched_at: 2026-10-28T21:52:48.367Z
-      pulled_at: 2026-10-28T21:52:48.367Z
+      fetched_at: 2026-10-29T22:01:06.957Z
+      pulled_at: 2026-10-29T22:01:06.957Z
       stale_days: 30
       is_stale: true
-  scrum_agile:
-    - source: arbeitnow
-      source_note: ""
-      company: Axon
-      title: Senior Technical Program Manager I
-      location: ""
-      url: https://www.arbeitnow.com/jobs/companies/axon/senior-technical-program-manager-i-178890
-      updated_at: 1793213722
-      description: "&lt;div
-        class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and
-        be a Force for Good.&lt;/strong&gt;&lt;/h4&gt; &lt;p&gt;At Axon, we’re
-        on a mission to Protect Life. We’re explorers, pursuing society’s most
-        critical safety and justice issues with our ecosystem of devices and
-        cloud software. Like our products, we work better together. We connect
-        with candor and care, seeking out diverse perspectives from our
-        customers, communities and each other.&lt;br&gt;&lt;br&gt;Life at Axon
-        is fast-paced, challenging and meaningful. Here, you’ll take ownership
-        and drive real change. Constantly grow as you work hard for a mission
-        that matters at a company where you
-        matter.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Location: Amsterdam,
-        Netherlands OR Germany -
-        Remote&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;Travel: &lt;/strong&gt;up
-        to 40% within DACH, Benelux, Nordics (an other European countries as
-        needed)&lt;br&gt;&lt;strong&gt;Reports to:&lt;/strong&gt; Director,
-        Professional Services, EMEA&lt;br&gt;&amp;nbsp;&lt;/p&gt;
-        &lt;h2&gt;&lt;strong&gt;Your Impact&lt;/strong&gt;&lt;/h2&gt;
-        &lt;p&gt;As a Senior Technical Project Manager, you’ll lead
-        high-visibility projects, directly contributing to the development and
-        implementation of solutions that truly make a difference. In this role,
-        you’ll tackle complex challenges, working with some of the most advanced
-        technologies in the industry, including cloud and on-prem platforms, and
-        mission-critical systems. You’ll have the opportunity to collaborate
-        with brilliant minds across professional services, sales, engineering,
-        product, and customer teams to deliver solutions that save lives and
-        enhance public trust.&lt;br&gt;&lt;br&gt;At Axon, we’re driven by a
-        powerful mission: to protect life, capture truth, and accelerate
-        justice. We’re growing rapidly, and this is your chance to make a
-        lasting impact at a company where innovation meets purpose.&lt;/p&gt;
-        &lt;h2&gt;&lt;br&gt;&lt;strong&gt;What You’ll
-        Do&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;&lt;br&gt;&lt;strong&gt;Program
-        &amp;amp; Project Management&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt;
-        &lt;li&gt;Manage all aspects of complex enterprise-grade product
-        deployments&lt;/li&gt; &lt;li&gt;Oversee project milestones, resource
-        planning, scope, timeline, and risk management.&lt;/li&gt;
-        &lt;li&gt;Manage cross-functional stakeholders to ensure alignment,
-        transparency, and on-time delivery.&lt;/li&gt; &lt;li&gt;Ensures project
-        milestones and deadlines are met and associated documentation supports
-        customer acceptance for purposes of revenue recognition&lt;/li&gt;
-        &lt;li&gt;Support pre-sales scoping and post-sales implementation
-        handoff.&lt;/li&gt; &lt;li&gt;Operates with a sense of urgency,
-        accuracy, and detail-orientation, while maintaining consistent lines of
-        communication with all teams involved in each project&lt;/li&gt;
-        &lt;li&gt;Maintain customer confidence, especially in high-pressure
-        situations&lt;/li&gt; &lt;li&gt;Remain organized and focused on removing
-        obstacles through creativity and adaptation to rapidly changing
-        circumstances&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Partner
-        Management&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Own the
-        relationship with 3rd party integrator and the client throughout the
-        length of the contract&lt;/li&gt; &lt;/ul&gt;
-        &lt;p&gt;&lt;strong&gt;Stakeholder
-        Collaboration&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Work closely
-        with Professional Services, Product Managers, and Engineers to align
-        program execution with business goals.&lt;/li&gt; &lt;li&gt;Act as a
-        liaison between customers and internal teams to manage change requests,
-        solution feasibility, and roadmap alignment.&lt;/li&gt; &lt;/ul&gt;
-        &lt;p&gt;&lt;strong&gt;Process Improvement&lt;/strong&gt;&lt;/p&gt;
-        &lt;ul&gt; &lt;li&gt;Identify process inefficiencies and propose
-        improvements to increase deployment speed, quality, and customer
-        satisfaction.&lt;/li&gt; &lt;li&gt;Contribute to internal SOPs,
-        implementation playbooks, and best practices.&lt;/li&gt; &lt;/ul&gt;
-        &lt;h2&gt;&lt;strong&gt;What You Bring&lt;/strong&gt;&lt;/h2&gt;
-        &lt;ul&gt; &lt;li&gt;Fluency in both German and English&lt;/li&gt;
-        &lt;li&gt;European citizenship is required in order to work with
-        sensitive Government data, willing to undergo a security
-        check&lt;/li&gt; &lt;li&gt;5+ years of experience leading and delivering
-        highly complex programs, with demonstrated success in technical program
-        management.&lt;/li&gt; &lt;li&gt;Proven track record of managing
-        enterprise-level software deployments, infrastructure projects, or
-        large-scale enterprise application programs.&lt;/li&gt; &lt;li&gt;Deep
-        expertise in delivering complex projects involving cross-functional
-        teams, including sales, engineering, and product.&lt;/li&gt;
-        &lt;li&gt;Mastery of program/project management tools and methodologies
-        to track, report, and deliver on objectives. (PMP, PRINCE2,
-        SCRUM)&lt;/li&gt; &lt;li&gt;Experience gathering requirements,
-        optimizing workflows, and facilitating change management within
-        teams.&lt;/li&gt; &lt;li&gt;Familiarity with software configurations and
-        coding experience (particularly JSON) preferred.&lt;/li&gt;
-        &lt;li&gt;Advanced communication and presentation skills, with the
-        ability to distill technical concepts for diverse audiences.&lt;/li&gt;
-        &lt;li&gt;Proficiency in guiding client and internal teams through
-        ambiguity, driving alignment, and executing on shared goals.&lt;/li&gt;
-        &lt;/ul&gt;&lt;div
-        class=&quot;content-conclusion&quot;&gt;&lt;p&gt;Don’t meet every single
-        requirement? That&#39;s ok. At Axon, we Aim Far. We think big with a
-        long-term view because we want to reinvent the world to be a safer,
-        better place. We are also committed to building diverse teams that
-        reflect the communities we serve.&lt;/p&gt; &lt;p&gt;Studies have shown
-        that women and people of color are less likely to apply to jobs unless
-        they check every box in the job description. If you’re excited about
-        this role and our mission to Protect Life but your experience doesn’t
-        align perfectly with every qualification listed here, we encourage you
-        to apply anyways. You may be just the right candidate for this or other
-        roles.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Important
-        Notes&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;The above job
-        description is not intended as, nor should it be construed as,
-        exhaustive of all duties, responsibilities, skills, efforts, or working
-        conditions associated with this job. The job description may change or
-        be supplemented at any time in accordance with business needs and
-        conditions.&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;Some roles may also
-        require legal eligibility to work in a firearms
-        environment.&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;We collect personal
-        information from applicants to evaluate candidates for employment. You
-        may request access, deletion, or exercise other CCPA rights
-        at&amp;nbsp;&lt;strong data-stringify-type=&quot;bold&quot;&gt;&lt;a
-        class=&quot;c-link c-link--underline&quot; -----
-        target=&quot;_blank&quot; ----- ----- via our&amp;nbsp;&lt;a
-        class=&quot;c-link c-link--underline&quot;
-        href=&quot;https://privacyportal.onetrust.com/webform/0efc1702-9321-411\
-        9-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509&quot;
-        target=&quot;_blank&quot;
-        data-stringify-link=&quot;https://privacyportal.onetrust.com/webform/0e\
-        fc1702-9321-4119-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509\
-        &quot; data-sk=&quot;tooltip_parent&quot;&gt;Axon Privacy Web
-        Form&lt;/a&gt;. For more information, please see the Your California
-        Privacy Rights section of our&amp;nbsp;&lt;a class=&quot;c-link
-        c-link--underline&quot;
-        href=&quot;https://www.axon.com/candidateprivacypolicy&quot;
-        target=&quot;_blank&quot;
-        data-stringify-link=&quot;https://www.axon.com/candidateprivacypolicy&q\
-        uot; data-sk=&quot;tooltip_parent&quot;&gt;Applicant and Candidate
-        Privacy Notice.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;Axon’s
-        mission is to Protect Life and is committed to the well-being and safety
-        of its employees as well as Axon’s impact on the environment. All Axon
-        employees must be aware of and committed to the appropriate
-        environmental, health, and safety regulations, policies, and procedures.
-        Axon employees are empowered to report safety concerns as they arise and
-        activities potentially impacting the environment.&lt;/em&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;em&gt;We are an equal opportunity employer that promotes
-        justice, advances equity, values diversity and fosters inclusion. We’re
-        committed to hiring the best talent — regardless of race, creed, color,
-        ancestry, religion, sex (including pregnancy), national origin, sexual
-        orientation, age, citizenship status, marital status, disability, gender
-        identity, genetic information, veteran status, or any other
-        characteristic protected by applicable laws, regulations and ordinances
-        — and empowering all of our employees so they can do their best work. If
-        you have a disability or special need that requires assistance or
-        accommodation during the application or the recruiting process, please
-        email &lt;a ---------- &lt;/a&gt;&amp;nbsp;Please note that this email
-        address is for accommodation purposes only. Axon will not respond to
-        inquiries for other purposes.&lt;/em&gt;&lt;/p&gt; &lt;p&gt;Phishing
-        alert:&amp;nbsp; Axon will never ask you to pay for any part of the
-        hiring process, including training, equipment, or background checks. We
-        do not make job offers via text message, WhatsApp, or instant messaging
-        platforms without a formal interview process.&amp;nbsp; All legitimate
-        job openings are listed on our official careers page at &lt;a
-        href=&quot;https://www.axon.com/careers&quot;&gt;https://www.axon.com/c\
-        areers&lt;/a&gt;. &amp;nbsp;If you receive a suspicious offer or
-        outreach from an email address that is not ----- or if you are asked for
-        sensitive personal information (bank details, Social Security Number)
-        prematurely, please ignore the message and report it to &lt;a ----------
-        &lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt; Find more English Speaking
-        Jobs in Germany on Arbeitnow"
-      job_types: &a2 []
-      remote: false
-      score: 88
-      skill_hits: 4
-      bucket_id: scrum_agile
-      fetched_at: 2026-10-28T21:52:48.367Z
-      pulled_at: 2026-10-28T21:52:48.367Z
-      stale_days: 30
-      is_stale: true
-  program_management:
-    - source: arbeitnow
-      source_note: ""
-      company: Axon
-      title: Senior Technical Program Manager I
-      location: ""
-      url: https://www.arbeitnow.com/jobs/companies/axon/senior-technical-program-manager-i-178890
-      updated_at: 1793213722
-      description: "&lt;div
-        class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and
-        be a Force for Good.&lt;/strong&gt;&lt;/h4&gt; &lt;p&gt;At Axon, we’re
-        on a mission to Protect Life. We’re explorers, pursuing society’s most
-        critical safety and justice issues with our ecosystem of devices and
-        cloud software. Like our products, we work better together. We connect
-        with candor and care, seeking out diverse perspectives from our
-        customers, communities and each other.&lt;br&gt;&lt;br&gt;Life at Axon
-        is fast-paced, challenging and meaningful. Here, you’ll take ownership
-        and drive real change. Constantly grow as you work hard for a mission
-        that matters at a company where you
-        matter.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Location: Amsterdam,
-        Netherlands OR Germany -
-        Remote&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;Travel: &lt;/strong&gt;up
-        to 40% within DACH, Benelux, Nordics (an other European countries as
-        needed)&lt;br&gt;&lt;strong&gt;Reports to:&lt;/strong&gt; Director,
-        Professional Services, EMEA&lt;br&gt;&amp;nbsp;&lt;/p&gt;
-        &lt;h2&gt;&lt;strong&gt;Your Impact&lt;/strong&gt;&lt;/h2&gt;
-        &lt;p&gt;As a Senior Technical Project Manager, you’ll lead
-        high-visibility projects, directly contributing to the development and
-        implementation of solutions that truly make a difference. In this role,
-        you’ll tackle complex challenges, working with some of the most advanced
-        technologies in the industry, including cloud and on-prem platforms, and
-        mission-critical systems. You’ll have the opportunity to collaborate
-        with brilliant minds across professional services, sales, engineering,
-        product, and customer teams to deliver solutions that save lives and
-        enhance public trust.&lt;br&gt;&lt;br&gt;At Axon, we’re driven by a
-        powerful mission: to protect life, capture truth, and accelerate
-        justice. We’re growing rapidly, and this is your chance to make a
-        lasting impact at a company where innovation meets purpose.&lt;/p&gt;
-        &lt;h2&gt;&lt;br&gt;&lt;strong&gt;What You’ll
-        Do&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;&lt;br&gt;&lt;strong&gt;Program
-        &amp;amp; Project Management&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt;
-        &lt;li&gt;Manage all aspects of complex enterprise-grade product
-        deployments&lt;/li&gt; &lt;li&gt;Oversee project milestones, resource
-        planning, scope, timeline, and risk management.&lt;/li&gt;
-        &lt;li&gt;Manage cross-functional stakeholders to ensure alignment,
-        transparency, and on-time delivery.&lt;/li&gt; &lt;li&gt;Ensures project
-        milestones and deadlines are met and associated documentation supports
-        customer acceptance for purposes of revenue recognition&lt;/li&gt;
-        &lt;li&gt;Support pre-sales scoping and post-sales implementation
-        handoff.&lt;/li&gt; &lt;li&gt;Operates with a sense of urgency,
-        accuracy, and detail-orientation, while maintaining consistent lines of
-        communication with all teams involved in each project&lt;/li&gt;
-        &lt;li&gt;Maintain customer confidence, especially in high-pressure
-        situations&lt;/li&gt; &lt;li&gt;Remain organized and focused on removing
-        obstacles through creativity and adaptation to rapidly changing
-        circumstances&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Partner
-        Management&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Own the
-        relationship with 3rd party integrator and the client throughout the
-        length of the contract&lt;/li&gt; &lt;/ul&gt;
-        &lt;p&gt;&lt;strong&gt;Stakeholder
-        Collaboration&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Work closely
-        with Professional Services, Product Managers, and Engineers to align
-        program execution with business goals.&lt;/li&gt; &lt;li&gt;Act as a
-        liaison between customers and internal teams to manage change requests,
-        solution feasibility, and roadmap alignment.&lt;/li&gt; &lt;/ul&gt;
-        &lt;p&gt;&lt;strong&gt;Process Improvement&lt;/strong&gt;&lt;/p&gt;
-        &lt;ul&gt; &lt;li&gt;Identify process inefficiencies and propose
-        improvements to increase deployment speed, quality, and customer
-        satisfaction.&lt;/li&gt; &lt;li&gt;Contribute to internal SOPs,
-        implementation playbooks, and best practices.&lt;/li&gt; &lt;/ul&gt;
-        &lt;h2&gt;&lt;strong&gt;What You Bring&lt;/strong&gt;&lt;/h2&gt;
-        &lt;ul&gt; &lt;li&gt;Fluency in both German and English&lt;/li&gt;
-        &lt;li&gt;European citizenship is required in order to work with
-        sensitive Government data, willing to undergo a security
-        check&lt;/li&gt; &lt;li&gt;5+ years of experience leading and delivering
-        highly complex programs, with demonstrated success in technical program
-        management.&lt;/li&gt; &lt;li&gt;Proven track record of managing
-        enterprise-level software deployments, infrastructure projects, or
-        large-scale enterprise application programs.&lt;/li&gt; &lt;li&gt;Deep
-        expertise in delivering complex projects involving cross-functional
-        teams, including sales, engineering, and product.&lt;/li&gt;
-        &lt;li&gt;Mastery of program/project management tools and methodologies
-        to track, report, and deliver on objectives. (PMP, PRINCE2,
-        SCRUM)&lt;/li&gt; &lt;li&gt;Experience gathering requirements,
-        optimizing workflows, and facilitating change management within
-        teams.&lt;/li&gt; &lt;li&gt;Familiarity with software configurations and
-        coding experience (particularly JSON) preferred.&lt;/li&gt;
-        &lt;li&gt;Advanced communication and presentation skills, with the
-        ability to distill technical concepts for diverse audiences.&lt;/li&gt;
-        &lt;li&gt;Proficiency in guiding client and internal teams through
-        ambiguity, driving alignment, and executing on shared goals.&lt;/li&gt;
-        &lt;/ul&gt;&lt;div
-        class=&quot;content-conclusion&quot;&gt;&lt;p&gt;Don’t meet every single
-        requirement? That&#39;s ok. At Axon, we Aim Far. We think big with a
-        long-term view because we want to reinvent the world to be a safer,
-        better place. We are also committed to building diverse teams that
-        reflect the communities we serve.&lt;/p&gt; &lt;p&gt;Studies have shown
-        that women and people of color are less likely to apply to jobs unless
-        they check every box in the job description. If you’re excited about
-        this role and our mission to Protect Life but your experience doesn’t
-        align perfectly with every qualification listed here, we encourage you
-        to apply anyways. You may be just the right candidate for this or other
-        roles.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Important
-        Notes&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;The above job
-        description is not intended as, nor should it be construed as,
-        exhaustive of all duties, responsibilities, skills, efforts, or working
-        conditions associated with this job. The job description may change or
-        be supplemented at any time in accordance with business needs and
-        conditions.&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;Some roles may also
-        require legal eligibility to work in a firearms
-        environment.&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;We collect personal
-        information from applicants to evaluate candidates for employment. You
-        may request access, deletion, or exercise other CCPA rights
-        at&amp;nbsp;&lt;strong data-stringify-type=&quot;bold&quot;&gt;&lt;a
-        class=&quot;c-link c-link--underline&quot; -----
-        target=&quot;_blank&quot; ----- ----- via our&amp;nbsp;&lt;a
-        class=&quot;c-link c-link--underline&quot;
-        href=&quot;https://privacyportal.onetrust.com/webform/0efc1702-9321-411\
-        9-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509&quot;
-        target=&quot;_blank&quot;
-        data-stringify-link=&quot;https://privacyportal.onetrust.com/webform/0e\
-        fc1702-9321-4119-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509\
-        &quot; data-sk=&quot;tooltip_parent&quot;&gt;Axon Privacy Web
-        Form&lt;/a&gt;. For more information, please see the Your California
-        Privacy Rights section of our&amp;nbsp;&lt;a class=&quot;c-link
-        c-link--underline&quot;
-        href=&quot;https://www.axon.com/candidateprivacypolicy&quot;
-        target=&quot;_blank&quot;
-        data-stringify-link=&quot;https://www.axon.com/candidateprivacypolicy&q\
-        uot; data-sk=&quot;tooltip_parent&quot;&gt;Applicant and Candidate
-        Privacy Notice.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;Axon’s
-        mission is to Protect Life and is committed to the well-being and safety
-        of its employees as well as Axon’s impact on the environment. All Axon
-        employees must be aware of and committed to the appropriate
-        environmental, health, and safety regulations, policies, and procedures.
-        Axon employees are empowered to report safety concerns as they arise and
-        activities potentially impacting the environment.&lt;/em&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;em&gt;We are an equal opportunity employer that promotes
-        justice, advances equity, values diversity and fosters inclusion. We’re
-        committed to hiring the best talent — regardless of race, creed, color,
-        ancestry, religion, sex (including pregnancy), national origin, sexual
-        orientation, age, citizenship status, marital status, disability, gender
-        identity, genetic information, veteran status, or any other
-        characteristic protected by applicable laws, regulations and ordinances
-        — and empowering all of our employees so they can do their best work. If
-        you have a disability or special need that requires assistance or
-        accommodation during the application or the recruiting process, please
-        email &lt;a ---------- &lt;/a&gt;&amp;nbsp;Please note that this email
-        address is for accommodation purposes only. Axon will not respond to
-        inquiries for other purposes.&lt;/em&gt;&lt;/p&gt; &lt;p&gt;Phishing
-        alert:&amp;nbsp; Axon will never ask you to pay for any part of the
-        hiring process, including training, equipment, or background checks. We
-        do not make job offers via text message, WhatsApp, or instant messaging
-        platforms without a formal interview process.&amp;nbsp; All legitimate
-        job openings are listed on our official careers page at &lt;a
-        href=&quot;https://www.axon.com/careers&quot;&gt;https://www.axon.com/c\
-        areers&lt;/a&gt;. &amp;nbsp;If you receive a suspicious offer or
-        outreach from an email address that is not ----- or if you are asked for
-        sensitive personal information (bank details, Social Security Number)
-        prematurely, please ignore the message and report it to &lt;a ----------
-        &lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt; Find more English Speaking
-        Jobs in Germany on Arbeitnow"
-      job_types: *a2
-      remote: false
-      score: 88
-      skill_hits: 4
-      bucket_id: program_management
-      fetched_at: 2026-10-28T21:52:48.367Z
-      pulled_at: 2026-10-28T21:52:48.367Z
-      stale_days: 30
-      is_stale: true
+  scrum_agile: []
+  program_management: []
 meta:
   stale_after_days: 21
   inactive_after_days: 30
@@ -7416,7 +7018,7 @@ meta:
     smartrecruiters_companies: 44
     teamtailor_companies: 0
     recruitee_companies: 86
-    ashby_organizations: 561
+    ashby_organizations: 568
     stepstone_feeds: 0
     arbeitnow: 1
     remotive: 1
@@ -7429,13 +7031,13 @@ meta:
     official_career_pages: 20
     search_queries: 20
   stale_counts:
-    pm_product: 25
+    pm_product: 23
     scrum_agile: 1
     program_management: 1
   inactive_counts:
-    pm_product: 5
-    scrum_agile: 1
-    program_management: 1
+    pm_product: 6
+    scrum_agile: 0
+    program_management: 0
   timings_ms:
-    fetch: 23515
-    total: 47455
+    fetch: 40360
+    total: 67018
