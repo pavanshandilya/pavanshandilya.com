@@ -1,4 +1,4 @@
-generated_at: 2026-11-29T23:14:32.038Z
+generated_at: 2026-12-01T07:49:05.420Z
 explicit:
   company_names:
     - SAP
@@ -1203,6 +1203,11 @@ discovered:
     - bitstack
     - marsorobotics
     - deephealth
+    - netbird
+    - electric-twin
+    - vitesse
+    - zefir
+    - loki
   personio_xml_feeds:
     - https://parte-verwaltung-gmbh.jobs.personio.de/xml
     - https://parte-verwaltung-gmbh.jobs.personio.com/xml
@@ -2907,6 +2912,11 @@ discovered:
     - boltz
     - bitstack
     - marsorobotics
+    - netbird
+    - electric-twin
+    - vitesse
+    - zefir
+    - loki
   stepstone_feeds: []
   official_career_pages:
     - https://sap.com/careers

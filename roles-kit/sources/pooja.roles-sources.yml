@@ -1,4 +1,4 @@
-generated_at: 2026-11-29T23:15:21.652Z
+generated_at: 2026-12-01T07:50:00.221Z
 explicit:
   company_names:
     - SAP
@@ -1192,6 +1192,13 @@ discovered:
     - bitstack
     - marsorobotics
     - deephealth
+    - netbird
+    - electric-twin
+    - vitesse
+    - unaferm
+    - zefir
+    - loki
+    - neuralconcept
   personio_xml_feeds:
     - https://parte-verwaltung-gmbh.jobs.personio.de/xml
     - https://parte-verwaltung-gmbh.jobs.personio.com/xml
@@ -2313,6 +2320,7 @@ discovered:
     - joivy
     - pur
     - deephealth
+    - unaferm
   ashby_organizations:
     - telus-digital
     - a-team
@@ -2888,6 +2896,12 @@ discovered:
     - boltz
     - bitstack
     - marsorobotics
+    - netbird
+    - electric-twin
+    - vitesse
+    - zefir
+    - loki
+    - neuralconcept
   stepstone_feeds: []
   official_career_pages:
     - https://sap.com/careers
