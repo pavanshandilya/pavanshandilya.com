@@ -1,4 +1,4 @@
-generated_at: 2026-12-02T14:32:02.004Z
+generated_at: 2026-12-03T18:56:54.937Z
 explicit:
   company_names:
     - SAP
@@ -1200,6 +1200,11 @@ discovered:
     - loki
     - neuralconcept
     - dash0
+    - emagine
+    - icapitalnetwork
+    - spruce
+    - zable
+    - hargreaves-lansdown
   personio_xml_feeds:
     - https://parte-verwaltung-gmbh.jobs.personio.de/xml
     - https://parte-verwaltung-gmbh.jobs.personio.com/xml
@@ -2232,6 +2237,7 @@ discovered:
     - tipico
     - beamery
     - scaleops
+    - icapitalnetwork
   teamtailor_companies: []
   recruitee_companies:
     - sendcloud
@@ -2904,6 +2910,10 @@ discovered:
     - loki
     - neuralconcept
     - dash0
+    - emagine
+    - spruce
+    - zable
+    - hargreaves-lansdown
   stepstone_feeds: []
   official_career_pages:
     - https://sap.com/careers
