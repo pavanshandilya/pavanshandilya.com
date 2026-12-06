@@ -1,4 +1,4 @@
-generated_at: 2026-12-05T23:21:41.527Z
+generated_at: 2026-12-06T23:30:24.790Z
 explicit:
   company_names:
     - SAP
@@ -1218,6 +1218,12 @@ discovered:
     - rilla
     - netgear
     - arkane-cloud
+    - flipper
+    - alassio
+    - photoroom
+    - swisscom
+    - robin-radar
+    - lyric
   personio_xml_feeds:
     - https://parte-verwaltung-gmbh.jobs.personio.de/xml
     - https://parte-verwaltung-gmbh.jobs.personio.com/xml
@@ -2352,6 +2358,7 @@ discovered:
     - acturis
     - churchdesk
     - deephealth
+    - swisscom
   ashby_organizations:
     - telus-digital
     - a-team
@@ -2937,6 +2944,11 @@ discovered:
     - rilla
     - netgear
     - arkane-cloud
+    - flipper
+    - alassio
+    - photoroom
+    - robin-radar
+    - lyric
   stepstone_feeds: []
   official_career_pages:
     - https://sap.com/careers
