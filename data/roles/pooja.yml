@@ -1,9 +1,536 @@
 schema_version: roles.v1
 profile_id: pooja
 profile_name: Pooja - product/scrum now, EM later
-generated_at: 2026-12-08T05:45:31.115Z
+generated_at: 2026-12-09T02:50:23.392Z
 buckets:
   pm_product:
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Associate Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/associate-product-manager
+      updated_at: 2026-08-05 06:02:31 UTC
+      description: OVERVIEW TransPerfect helps organizations navigate the global
+        marketplace. It remains founder-led – and has striven to maintain the
+        ethos and drive that led them to grow organically year-on-year for the
+        past 30 years. Starting in an NYU dorm room in the early 1990s,
+        TransPerfect is today recognized as the largest translation and language
+        services company in the world with thousands of employees located in
+        100+ offices around the world – and over $1 billion in revenue in 2023.
+        &nbsp; The TransPerfect TechOps team has been a vital part of the
+        company’s success since its formation 10 years ago – delivering
+        technology and services that have drastically simplified the lives of
+        our clients and colleagues – from workflow improvements for colleagues,
+        to core services that form the basis of the company’s GlobalLink
+        platform, to creating scalable client interfaces that allow novice users
+        to navigate complex ecosystems. DESCRIPTION
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Work closely with the Product
+        Manager to align on product strategy and roadmap
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support the product roadmap that
+        meets user needs and corporate goals
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write detailed user stories and
+        acceptance criteria ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Prioritize and
+        groom the product backlog ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support
+        the product lifecycle from planning to release
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Participate in daily/weekly
+        (agile/scrum) software development process meetings
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support delivery schedules and
+        coordinate across cross-functional teams comprised of product, design,
+        development and QA, to deliver functional solutions
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Communicate daily with the
+        cross-functional team to clarify any questions and remove roadblocks
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support and evaluate product
+        progress at each stage of the software development process
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perform any other special tasks
+        that are deemed appropriate for this role as assigned by the
+        manager/supervisor
+      score: 92
+      skill_hits: 5
+      bucket_id: pm_product
+      fetched_at: 2026-12-09T02:50:23.392Z
+      pulled_at: 2026-12-09T02:50:23.392Z
+      stale_days: 0
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Associate Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/associate-product-manager-1
+      updated_at: 2026-07-30 23:25:59 UTC
+      description: OVERVIEW
+        TransPerfect&nbsp;helps&nbsp;organizations&nbsp;navigate&nbsp;the&nbsp;global&nbsp;marketplace.&nbsp;It&nbsp;remains&nbsp;founder-led&nbsp;–&nbsp;and&nbsp;has&nbsp;striven&nbsp;to&nbsp;maintain&nbsp;the&nbsp;ethos&nbsp;and&nbsp;drive&nbsp;that&nbsp;led&nbsp;them&nbsp;to&nbsp;grow&nbsp;organically&nbsp;year-on-year&nbsp;for&nbsp;the&nbsp;past&nbsp;30&nbsp;years.&nbsp;Starting&nbsp;in&nbsp;an&nbsp;NYU&nbsp;dorm&nbsp;room&nbsp;in&nbsp;the&nbsp;early&nbsp;1990s,&nbsp;TransPerfect&nbsp;is&nbsp;today&nbsp;recognized&nbsp;as&nbsp;the&nbsp;largest&nbsp;translation&nbsp;and&nbsp;language&nbsp;services&nbsp;company&nbsp;in&nbsp;the&nbsp;world&nbsp;with&nbsp;thousands&nbsp;of&nbsp;employees&nbsp;located&nbsp;in&nbsp;100+&nbsp;offices&nbsp;around&nbsp;the&nbsp;world&nbsp;–&nbsp;and&nbsp;over&nbsp;$1&nbsp;billion&nbsp;in&nbsp;revenue&nbsp;in&nbsp;2023.
+        The&nbsp;TransPerfect&nbsp;TechOps&nbsp;team&nbsp;has&nbsp;been&nbsp;a&nbsp;vital&nbsp;part&nbsp;of&nbsp;the&nbsp;company’s&nbsp;success&nbsp;since&nbsp;its&nbsp;formation&nbsp;10&nbsp;years&nbsp;ago&nbsp;–&nbsp;delivering&nbsp;technology&nbsp;and&nbsp;services&nbsp;that&nbsp;have&nbsp;drastically&nbsp;simplified&nbsp;the&nbsp;lives&nbsp;of&nbsp;our&nbsp;clients&nbsp;and&nbsp;colleagues&nbsp;–&nbsp;from&nbsp;workflow&nbsp;improvements&nbsp;for&nbsp;colleagues,&nbsp;to&nbsp;core&nbsp;services&nbsp;that&nbsp;form&nbsp;the&nbsp;basis&nbsp;of&nbsp;the&nbsp;company’s&nbsp;GlobalLink&nbsp;platform,&nbsp;to&nbsp;creating&nbsp;scalable&nbsp;client&nbsp;interfaces&nbsp;that&nbsp;allow&nbsp;novice&nbsp;users&nbsp;to&nbsp;navigate&nbsp;complex&nbsp;ecosystems.
+        DESCRIPTION
+        Work&nbsp;closely&nbsp;with&nbsp;the&nbsp;Product&nbsp;Manager&nbsp;to&nbsp;align&nbsp;on&nbsp;product&nbsp;strategy&nbsp;and&nbsp;roadmap
+        Support&nbsp;the&nbsp;product&nbsp;roadmap&nbsp;that&nbsp;meets&nbsp;user&nbsp;needs&nbsp;and&nbsp;corporate&nbsp;goals
+        Write&nbsp;detailed&nbsp;user&nbsp;stories&nbsp;and&nbsp;acceptance&nbsp;criteria
+        Prioritize&nbsp;and&nbsp;groom&nbsp;the&nbsp;product&nbsp;backlog
+        Support&nbsp;the&nbsp;product&nbsp;lifecycle&nbsp;from&nbsp;planning&nbsp;to&nbsp;release
+        Participate&nbsp;in&nbsp;daily/weekly&nbsp;(agile/scrum)&nbsp;software&nbsp;development&nbsp;process&nbsp;meetings
+        Support&nbsp;delivery&nbsp;schedules&nbsp;and&nbsp;coordinate&nbsp;across&nbsp;cross-functional&nbsp;teams&nbsp;comprised&nbsp;of&nbsp;product,&nbsp;design,&nbsp;development&nbsp;and&nbsp;QA,&nbsp;to&nbsp;deliver&nbsp;functional&nbsp;solutions
+        Communicate&nbsp;daily&nbsp;with&nbsp;the&nbsp;cross-functional&nbsp;team&nbsp;to&nbsp;clarify&nbsp;any&nbsp;questions&nbsp;and&nbsp;remove&nbsp;roadblocks
+        Support&nbsp;and&nbsp;evaluate&nbsp;product&nbsp;progress&nbsp;at&nbsp;each&nbsp;stage&nbsp;of&nbsp;the&nbsp;software&nbsp;development&nbsp;process
+        Perform&nbsp;any&nbsp;other&nbsp;special&nbsp;tasks&nbsp;that&nbsp;are&nbsp;deemed&nbsp;appropriate&nbsp;for&nbsp;this&nbsp;role&nbsp;as&nbsp;assigned&nbsp;by&nbsp;the&nbsp;manager/supervisor
+        REQUIRED&nbsp;SKILLS
+        Minimum&nbsp;Bachelor’s&nbsp;degree&nbsp;or&nbsp;its&nbsp;equivalent
+        1-2&nbsp;years&nbsp;of&nbsp;related&nbsp;experience&nbsp;in&nbsp;working&nbsp;in&nbsp;an&nbsp;agile&nbsp;development&nbsp;environment
+        A&nbsp;solid&nbsp;working&nbsp;knowledge&nbsp;of&nbsp;the&nbsp;product&nbsp;management&nbsp;lifecycle&nbsp;and&nbsp;an&nbsp;understanding&nbsp;of&nbsp;the&nbsp;tenets&nbsp;of&nbsp;software&nbsp;development&nbsp;using&nbsp;Agile&nbsp;methodologies
+        Experience&nbsp;managing&nbsp;products&nbsp;or&nbsp;projects&nbsp;using&nbsp;project&nbsp;management&nbsp;tools&nbsp;such&nbsp;as&nbsp;Jira,&nbsp;Azure&nbsp;DevOps&nbsp;Server,&nbsp;Confluence,&nbsp;Trello,&nbsp;etc.&nbsp;
+        Expert&nbsp;communication&nbsp;skills:&nbsp;ability&nbsp;to&nbsp;manage&nbsp;stakeholders’&nbsp;expectations,&nbsp;be&nbsp;prepared&nbsp;to&nbsp;justify&nbsp;delays&nbsp;or&nbsp;scope&nbsp;changes,&nbsp;and&nbsp;communicate&nbsp;technical&nbsp;information&nbsp;to&nbsp;business&nbsp;stakeholders&nbsp;in&nbsp;an&nbsp;easy&nbsp;to&nbsp;understand&nbsp;way
+      score: 90
+      skill_hits: 5
+      bucket_id: pm_product
+      fetched_at: 2026-12-09T02:50:23.392Z
+      pulled_at: 2026-12-09T02:50:23.392Z
+      stale_days: 0
+      is_stale: false
+    - source: arbeitnow
+      source_note: ""
+      company: Agilerobotsse
+      title: Product Manager - Robotics Solutions (m/f/d)
+      location: Munich, Bavaria
+      url: https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-manager-robotics-solutions-munich-bavaria-321605
+      updated_at: 1796766920
+      description: "&lt;p&gt;&lt;/p&gt; &lt;h4&gt;Responsibilities&lt;/h4&gt;
+        &lt;ul&gt; &lt;li&gt;Own product definition for our mobile robotics
+        programs: translate customer needs into specifications, features, and
+        acceptance criteria&lt;/li&gt; &lt;li&gt;Manage the specification
+        process end to end: requirement intake, feasibility alignment with
+        engineering, spec conformance tracking, change management, and trade-off
+        decisions between performance, cost, and schedule&lt;/li&gt;
+        &lt;li&gt;Act as the product interface to international customers:
+        requirement workshops, roadmap alignment, deployments, etc.&lt;/li&gt;
+        &lt;li&gt;Drive product planning across development phases (prototype,
+        EVT, DVT, PVT) together with program management: define what each phase
+        must deliver, prioritize features per phase, and prepare toll gate
+        decisions&lt;/li&gt; &lt;li&gt;Coordinate cross-functional alignment
+        between different teams to keep the product definition consistent and
+        executable&lt;/li&gt; &lt;li&gt;Monitor market, regulatory, and
+        competitor developments in service robotics and feed them back into the
+        product roadmap&lt;/li&gt; &lt;/ul&gt; &lt;h4&gt;Your Profile&lt;/h4&gt;
+        &lt;ul&gt; &lt;li&gt;Degree in engineering, robotics, computer science,
+        or comparable;&lt;/li&gt; &lt;li&gt;3+ years in product management or
+        system engineering of complex hardware-software products, robotics or
+        adjacent industries (automation, automotive, drones, IoT devices)
+        preferred&lt;/li&gt; &lt;li&gt;Strong systems thinking across mechanics,
+        software, and safety concepts, and able to make balanced product
+        decisions&amp;nbsp;&lt;/li&gt; &lt;li&gt;Confident in customer-facing
+        discussions with international B2B clients, comfortable with ambiguity
+        and iterative scope refinement&lt;/li&gt; &lt;li&gt;Proactive and
+        hands-on: you structure ambiguity and drive open points to
+        closure&lt;/li&gt; &lt;li&gt;Experience with phased hardware development
+        (EVT/DVT/PVT) and familiarity with product certification processes (CE,
+        FCC or similar) is a strong plus&lt;/li&gt; &lt;li&gt;Fluent English
+        required; Chinese and/or Japanese is a plus&lt;/li&gt;
+        &lt;li&gt;Willingness to travel internationally&amp;nbsp;&lt;/li&gt;
+        &lt;/ul&gt; &lt;p&gt;&lt;/p&gt;&lt;div
+        class=&quot;content-conclusion&quot;&gt;&lt;h3
+        class=&quot;TranslationField-module__fieldItemName___Q0F_7
+        TranslationField-module__aboutUsWrapper___WXJpq&quot;&gt;&lt;strong&gt;\
+        What we offer&lt;/strong&gt;&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;
+        &lt;div&gt;A dynamic high-tech company, combined with financial
+        soundness and world-class investors.&lt;/div&gt; &lt;/li&gt; &lt;li&gt;
+        &lt;div&gt;Join an interdisciplinary, international team with 60+
+        different nationalities in a collaborative work environment.&lt;/div&gt;
+        &lt;/li&gt; &lt;li&gt; &lt;div&gt;Lots of development opportunities as
+        we continue to grow.&lt;/div&gt; &lt;/li&gt; &lt;li&gt;
+        &lt;div&gt;Challenging tasks and impactful projects alongside experts
+        that enable professional and personal growth.&lt;/div&gt; &lt;/li&gt;
+        &lt;li&gt; &lt;div&gt;Corporate Benefits Program covering health,
+        mobility, and learning for 100€ net per month.&lt;/div&gt; &lt;/li&gt;
+        &lt;li&gt; &lt;div&gt;Modern office facilities with a rooftop terrace
+        overlooking Munich, free drinks &amp;amp; fruits, and regular company
+        events contribute to a good working environment&lt;/div&gt; &lt;/li&gt;
+        &lt;/ul&gt; &lt;h3&gt;&lt;strong&gt;About us&lt;/strong&gt;&lt;/h3&gt;
+        &lt;p&gt;&lt;strong&gt;Agile Robots&lt;/strong&gt; is a leading provider
+        of AI-powered robotics solutions. By combining artificial intelligence
+        and robotics, the company makes industries smarter, more flexible, and
+        more efficient.&amp;nbsp;&lt;/p&gt; &lt;p&gt;Founded in Munich in 2018
+        by renowned robotics researchers from the German Aerospace Center (DLR),
+        Agile Robots has experienced rapid global growth. Today, more than 3,500
+        highly skilled robotics and AI enthusiasts are employed worldwide. The
+        company has one of the largest research and development teams in the AI
+        and robotics industry.&amp;nbsp;&lt;/p&gt; &lt;p&gt;Agile Robots has
+        built a unique portfolio; together with the subsidiaries BÄR Automation,
+        Franka Robotics, idealworks, and Krause Automation, the company covers
+        all areas of AI-driven robotics.&lt;/p&gt; &lt;p&gt;Find out more at:
+        &lt;a id=&quot;menur58p&quot; class=&quot;fui-Link ___1q1shib f2hkw1w
+        f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6
+        f1s184ao f1mk8lai fnbmjn9 f1o700av f13mvf36 f1cmlufx f9n3di6 f1ids18y
+        f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a
+        f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn&quot;
+        href=&quot;https://www.agile-robots.com/en/&quot;
+        target=&quot;_blank&quot;&gt;https://www.agile-robots.com/en/&lt;/a&gt;\
+        &lt;/p&gt;&lt;/div&gt; Find Jobs in Germany on Arbeitnow"
+      job_types: []
+      remote: false
+      score: 84
+      skill_hits: 3
+      bucket_id: pm_product
+      fetched_at: 2026-12-09T02:50:23.392Z
+      pulled_at: 2026-12-09T02:50:23.392Z
+      stale_days: 0
+      is_stale: false
+    - source: arbeitnow
+      source_note: ""
+      company: atlantic.vc
+      title: Senior Product Manager (gn) @ Growth-Stage PropTech-Fintech Venture,
+        Berlin (hybrid)
+      location: Berlin, Berlin, Germany
+      url: https://www.arbeitnow.com/jobs/companies/atlanticvc/senior-product-manager-gn-at-growth-stage-proptech-fintech-venture-berlin-hybrid-269962
+      updated_at: 1796765515
+      description: "This is an Atlantic portfolio company. https://www.getmomo.de
+        About the Venture Getmomo is a Berlin fintech building AI-centric
+        banking infrastructure for property management. Our platform covers
+        deposit, rent and condominium accounts, virtual accounts across multiple
+        partner banks, an open connectivity layer (Public API and MCP), and
+        integrations with industry-leading ERPs and CRMs. Our domain is
+        regulated, B2B and two-sided: property managers are our customers, and
+        tenants and property owners are the end users. We're a Series A company
+        backed by Atlantic Labs, 13 Books and Visionaries. Your Mission We're
+        growing fast, with over 1,000 property managers on the platform, and our
+        development team is building even faster. As a result, we are growing
+        our Product team to make sure we keep shipping customer-centric features
+        and avoid a \"feature factory\" mentality. With new product lines
+        launching, we want to invest more time in new features, new ventures and
+        in building processes that let us scale. This is a new seat. This is a
+        true generalist role. You'll work across product management, design,
+        data and customer research, on our existing products and on new
+        ventures. You'll be our first Product Manager hire and second in command
+        to our CPO, Ross Kinmont, who you report to directly. You get real
+        independence to shape the product direction; in return, you take full
+        ownership of your domain. You'll draft product strategy together with
+        the CPO and hold decision rights on roadmap planning, discovery and
+        delivery. What You'll Own Evolve our existing product suite. Launch new
+        product lines and new ventures. Design how a bank-grade product scales
+        without scaling headcount. Turn regulatory requirements into product
+        advantages. Products in scope: the Getmomo Platform, the Getmomo
+        Owner-Portal, the Getmomo Public API, the Getmomo Backoffice and new
+        ventures. We're lean, so you'll own projects end to end: strategy,
+        customer interviews, prototypes, design review, launch, product
+        marketing and measurement. What You've Seen &amp; Done Experience: a
+        solid track record in product management, owning products end to end
+        from discovery to launch. Builder: you prototype with Claude or Codex
+        and query production data in SQL yourself. You know how to build, but
+        choose to focus on the question of \"what to build\" so our engineers
+        can do their best work solving the question of \"how to build it\".
+        Domain: you have experience in payments or accounting, ideally at a
+        fast-growing fintech. Language: you're fully proficient in English and
+        speak German at B2 level or higher. English is our day-to-day company
+        language, especially in Product and Engineering. German matters because
+        you'll run customer interviews with property managers, who often prefer
+        not to speak English. Nice to have: experience in property management or
+        proptech. Most candidates won't meet every requirement above. If you
+        meet 80% of them, please still apply. How You Work Self-starter: you
+        thrive in a high-velocity environment. Analytical: you are a structured
+        thinker, defining experiments during discovery, success metrics before
+        launch and leveraging usage data for prioritisation decisions. Design:
+        you have an eye for design and understand the principles of good user
+        experience design sufficiently to have constructive conversations with
+        our design team. You'll cover the full spectrum of product work, from
+        conception to launch, including product marketing. Design and
+        engineering will support you throughout the process. You will align
+        regularly with the CPO on strategy and collaborate with Growth/Sales,
+        Customer Support, Operations, Compliance and our partner banks. You'll
+        move between high-level strategy and usability details in the same day,
+        and back creative ideas with data when you prioritise. If you want to
+        stay in one lane, this isn't the role. Our tools: Claude (Anthropic),
+        Codex (OpenAI) and open-source AI models, Linear, Figma, Notion,
+        analytics directly in SQL, and Mailchimp for marketing emails. Why Join
+        Now You'll join a 9-person Product &amp; Engineering team with people
+        from across the world, working in English day to day, as our first
+        Product Manager. Part of our Engineering and Design team works remotely
+        from elsewhere in Germany, so we bring the whole team together in Berlin
+        for co-located office weeks three times a year. What we offer: €80k to
+        €100k gross per year, plus VSOP 28 vacation days Work from Anywhere for
+        up to 6 weeks per year Co-located office weeks with the whole team in
+        Berlin, three times a year €1,000 annual learning budget 25% off your
+        BVG ticket or Deutschlandticket Unlimited coffee, soft drinks and beer
+        in the office The details: Location: Berlin hybrid, 3 days a week in our
+        office at Oranienstraße 6, 10997 Berlin, in Kreuzberg. Contract:
+        permanent, full-time. Start date: Q1 2027 (we'll wait for the right
+        person). Visa: we can't offer visa sponsorship or relocation support for
+        this role. Hiring process: Screening interview with our CPO (30 min,
+        English) Product and technical interview with our CTO (30 min, English)
+        Case study interview with our CPO, on-site (1 hr, English): you'll
+        receive a short briefing to read beforehand; no slides or homework.
+        Bar-raiser interview (1 hr, discretionary) We aim to decide within 4
+        weeks. Find Jobs in Germany on Arbeitnow"
+      job_types:
+        - Experienced
+        - fulltime permanent
+      remote: false
+      score: 84
+      skill_hits: 3
+      bucket_id: pm_product
+      fetched_at: 2026-12-09T02:50:23.392Z
+      pulled_at: 2026-12-09T02:50:23.392Z
+      stale_days: 0
+      is_stale: false
+    - source: arbeitnow
+      source_note: ""
+      company: Agilerobotsse
+      title: Product Manager (m/f/d) Mobile Humanoid, Humanoid Robot & Physical AI
+      location: Munich, Bavaria
+      url: https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-manager-mobile-humanoid-humanoid-robot-physical-ai-munich-bavaria-497189
+      updated_at: 1796766920
+      description: "&lt;p&gt;&lt;span data-teams=&quot;true&quot;&gt;As Product
+        Manager (m/f/d) in our department Industrial Automation &amp;amp;
+        Robotic Applications, you are the link between the market and our
+        internal teams. You will collect customer and market feedback, translate
+        it into product parameters and product forms, and align engineering,
+        operations, sales and other internal teams behind them. This is not an
+        R&amp;amp;D role: you do not build the technology, you define what
+        should be built and why, and you coordinate the company&#39;s resources
+        to get it there. Your technical understanding, market sense and
+        exceptional communication skills will be pivotal in turning Physical AI
+        into products customers want.&lt;/span&gt;&lt;/p&gt; &lt;h3&gt;Your
+        Responsibilities:&lt;/h3&gt; &lt;p&gt;&lt;/p&gt; &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;Product Definition&lt;/strong&gt;: Define the
+        product form and key product parameters for our mobile humanoid and
+        humanoid robot products, based on target applications and customer
+        needs&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Market Feedback&lt;/strong&gt;:
+        Systematically collect, structure and analyze feedback on our products
+        from customers, pilot projects, partners, sales and service teams, and
+        turn it into prioritized product insights&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Market and Competitive Research&lt;/strong&gt;:
+        Develop a deep understanding of user needs, use cases, competitors and
+        technology trends in humanoid robotics and Physical AI to shape the
+        product positioning and portfolio&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Internal Coordination&lt;/strong&gt;: Coordinate
+        resources and interests across various departments and create alignment
+        on priorities&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Strategic
+        Planning&lt;/strong&gt;: Own the product roadmap and align it with the
+        overall company strategy together with your peers from product
+        management and business teams&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Requirements Definition&lt;/strong&gt;:
+        Translate market needs and product decisions into clear product
+        requirements and acceptance criteria for the engineering teams, and
+        track that the delivered product meets them&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Go-to-Market Support&lt;/strong&gt;: Support
+        pilots, product launches and customer presentations, and provide input
+        on pricing, positioning and product documentation&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Risk Management and Trade-offs&lt;/strong&gt;:
+        Identify product risks, dependencies and challenges early on. Make and
+        communicate trade-off decisions between features, cost, quality and
+        time-to-market&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;/p&gt;
+        &lt;h3&gt;Essential Skills:&lt;/h3&gt; &lt;p&gt;&lt;/p&gt; &lt;ul&gt;
+        &lt;li&gt;You bring a solid academic tech background in Robotics,
+        Automation, Mechatronics or AI&lt;/li&gt; &lt;li&gt;Proven experience in
+        product management or a comparable role, ideally for Hardware, Robotics
+        or other complex technical products, including product specification and
+        roadmap planning&lt;/li&gt; &lt;li&gt;Experience in gathering customer
+        feedback, analyzing needs and use cases, and turning them into product
+        requirements&lt;/li&gt; &lt;li&gt;Proven ability to align stakeholders
+        from R&amp;amp;D, Operations, Sales and Management, and to drive
+        decisions across teams&lt;/li&gt; &lt;li&gt;Acquainted with Jira and
+        Confluence&lt;/li&gt; &lt;li&gt;Exceptional verbal and written English
+        communication skills in the context of tech and non-tech
+        stakeholders&lt;/li&gt; &lt;li&gt;Proven ability to make smart trade-off
+        decisions between features, cost, quality and time-to-market&lt;/li&gt;
+        &lt;li&gt;You show ownership and accountability across teams in your
+        work&lt;/li&gt; &lt;li&gt;Availability to mainly work on-site with us in
+        Muc (our remote policy foresees max. 4 days remote work /
+        month)&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;/p&gt; &lt;h3&gt;Beneficial
+        Skills:&lt;/h3&gt; &lt;p&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Familiarity
+        with humanoid and mobile manipulation systems&amp;nbsp;&lt;/li&gt;
+        &lt;li&gt;Conceptual understanding of embodied AI, such as
+        vision-language-action (VLA) models, imitation and reinforcement
+        learning and sim-to-real transfer&lt;/li&gt; &lt;li&gt;Experience with
+        the hardware product lifecycle (prototype/ pilot to series
+        production)&lt;/li&gt; &lt;li&gt;Proficiency in Chinese and/or German is
+        a plus&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;/p&gt;&lt;div
+        class=&quot;content-conclusion&quot;&gt;&lt;h3
+        class=&quot;TranslationField-module__fieldItemName___Q0F_7
+        TranslationField-module__aboutUsWrapper___WXJpq&quot;&gt;&lt;strong&gt;\
+        What we offer&lt;/strong&gt;&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;
+        &lt;div&gt;A dynamic high-tech company, combined with financial
+        soundness and world-class investors.&lt;/div&gt; &lt;/li&gt; &lt;li&gt;
+        &lt;div&gt;Join an interdisciplinary, international team with 60+
+        different nationalities in a collaborative work environment.&lt;/div&gt;
+        &lt;/li&gt; &lt;li&gt; &lt;div&gt;Lots of development opportunities as
+        we continue to grow.&lt;/div&gt; &lt;/li&gt; &lt;li&gt;
+        &lt;div&gt;Challenging tasks and impactful projects alongside experts
+        that enable professional and personal growth.&lt;/div&gt; &lt;/li&gt;
+        &lt;li&gt; &lt;div&gt;Corporate Benefits Program covering health,
+        mobility, and learning for 100€ net per month.&lt;/div&gt; &lt;/li&gt;
+        &lt;li&gt; &lt;div&gt;Modern office facilities with a rooftop terrace
+        overlooking Munich, free drinks &amp;amp; fruits, and regular company
+        events contribute to a good working environment&lt;/div&gt; &lt;/li&gt;
+        &lt;/ul&gt; &lt;h3&gt;&lt;strong&gt;About us&lt;/strong&gt;&lt;/h3&gt;
+        &lt;p&gt;&lt;strong&gt;Agile Robots&lt;/strong&gt; is a leading provider
+        of AI-powered robotics solutions. By combining artificial intelligence
+        and robotics, the company makes industries smarter, more flexible, and
+        more efficient.&amp;nbsp;&lt;/p&gt; &lt;p&gt;Founded in Munich in 2018
+        by renowned robotics researchers from the German Aerospace Center (DLR),
+        Agile Robots has experienced rapid global growth. Today, more than 3,500
+        highly skilled robotics and AI enthusiasts are employed worldwide. The
+        company has one of the largest research and development teams in the AI
+        and robotics industry.&amp;nbsp;&lt;/p&gt; &lt;p&gt;Agile Robots has
+        built a unique portfolio; together with the subsidiaries BÄR Automation,
+        Franka Robotics, idealworks, and Krause Automation, the company covers
+        all areas of AI-driven robotics.&lt;/p&gt; &lt;p&gt;Find out more at:
+        &lt;a id=&quot;menur58p&quot; class=&quot;fui-Link ___1q1shib f2hkw1w
+        f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6
+        f1s184ao f1mk8lai fnbmjn9 f1o700av f13mvf36 f1cmlufx f9n3di6 f1ids18y
+        f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a
+        f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn&quot;
+        href=&quot;https://www.agile-robots.com/en/&quot;
+        target=&quot;_blank&quot;&gt;https://www.agile-robots.com/en/&lt;/a&gt;\
+        &lt;/p&gt;&lt;/div&gt; Find more English Speaking Jobs in Germany on
+        Arbeitnow"
+      job_types: []
+      remote: false
+      score: 82
+      skill_hits: 3
+      bucket_id: pm_product
+      fetched_at: 2026-12-09T02:50:23.392Z
+      pulled_at: 2026-12-09T02:50:23.392Z
+      stale_days: 0
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Technical Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/technical-product-manager
+      updated_at: 2026-07-30 15:08:53 UTC
+      description: "OVERVIEW TransPerfect helps the world's leading brands thrive in
+        the global marketplace by offering a full range of solutions to ensure
+        the success of digital and mobile initiatives. Working in 170+
+        languages, our services include website and software localization, QA
+        and testing, international SEO/SEM, customer service and call center
+        solutions, multicultural marketing, multimedia services, and more.
+        RESPOSIBILITES: TransPerfect is seeking a Technical Product Manager to
+        manage and own the product lifecycle for integration frameworks for CMS
+        &amp; e-commerce systems. This position will work with internal
+        development and QA teams and vendor partners to build integrations into
+        GlobalLink - our flagship cloud-based translation management platform.
+        We are looking for forward-thinking professionals who are more
+        interested in how things could become and who can thrive in an evolving
+        and fast-paced environment. Manage the entire product life cycle which
+        includes: Manage professional services engagements and prepare SOWs for
+        all existing customers Explore product functionality and recommend best
+        strategy to integrate Evaluate APIs and GraphQL endpoints and devise an
+        integration approach Individually carry out product deliveries from
+        inception to product roll out Design/create detailed technical
+        specifications for functional requirements Closely monitor development
+        and QA progress for ontime deliverables Do active review of test
+        strategy Planning continuous upgrades for new features Collaborate with
+        multiple teams in multiple time zones including product managers,
+        engineers, solutions engineers, QA and customers for product strategy
+        &amp; roadmap. Participate in UI/UX design. Review Documentation updates
+        Analyze application logs and debug technical issues to identify root
+        causes in collaboration with engineering teams Perform competitor
+        analysis and benchmarks and ensure that your product is always ahead of
+        the curve"
+      score: 80
+      skill_hits: 2
+      bucket_id: pm_product
+      fetched_at: 2026-12-09T02:50:23.392Z
+      pulled_at: 2026-12-09T02:50:23.392Z
+      stale_days: 0
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: Consultport
+      title: (Senior) Product Manager, AI-first (m/w/d), Berlin on-site
+      location: Berlin, Berlin, Germany, Berlin, Germany
+      url: https://consultport.recruitee.com/o/senior-product-manager-ai-first-mwd-berlin-on-site
+      updated_at: 2026-11-18 09:28:53 UTC
+      description: "Consultport is the leading digital platform that connects some of
+        the world’s most iconic brands with world-class consultants and digital
+        experts. We’re scaling hard, and we are looking for a PM obsessed with
+        three things: building a beloved product, product-led growth, and acting
+        AI-first . This role is not about babysitting a roadmap but turning the
+        product itself into our best sales channel: removing friction, driving
+        activation, and making users fall in love before they even talk to
+        sales."
+      score: 74
+      skill_hits: 1
+      bucket_id: pm_product
+      fetched_at: 2026-12-09T02:50:23.392Z
+      pulled_at: 2026-12-09T02:50:23.392Z
+      stale_days: 0
+      is_stale: false
+    - source: arbeitnow
+      source_note: ""
+      company: Quantumdiamonds
+      title: Product Manager (f/m/d)
+      location: Munich HQ
+      url: https://www.arbeitnow.com/jobs/companies/quantumdiamonds/product-manager-munich-443961
+      updated_at: 1796766009
+      description: "The role You’ll own the what and the why of our quantum sensing
+        measurement systems. You turn customer and market needs into clear,
+        solution-neutral product requirements that engineering can build
+        specifications from, and you own the roadmap for the QDm product line,
+        starting with QDm.1. You sit between our customers (foundries, IDMs,
+        OSATs and failure analysis labs) and every engineering discipline, and
+        you make sure we build the right product in the right order. Who we are
+        QuantumDiamonds (QD) is a novel equipment vendor from Germany which
+        builds novel magnetic field imaging systems based on quantum sensors. We
+        spun out of TU Munich in 2022. We use nitrogen-vacancy (NV) centers in
+        diamond to map electrical current with micrometer precision inside
+        advanced 2.5D and 3D chips. Nine of the world’s ten largest
+        semiconductor manufacturers work with us, and our systems run in Europe,
+        the US and Asia. We are investing €152 million in the world’s first
+        production facility for quantum-based semiconductor inspection, in
+        Munich, supported under the European Chips Act. Our international team
+        of 80+ physicists, engineers and data scientists works side by side.
+        What you’ll do Own the product requirements: gather needs from
+        customers, the field, the market and internal stakeholders
+        (serviceability, modularity and configuration, manufacturability, cost
+        targets) and turn them into clear, prioritized, solution-neutral
+        requirements. Establish our requirements engineering tooling and
+        workflow, from customer need through specification to verification,
+        including change control across releases. This is a foundational task in
+        your first months. Own and maintain the QDm.1 roadmap: propose what gets
+        built and in what order, make trade-offs explicit and align decisions
+        with the management team. Join customer interactions and evaluations
+        with fabs, IDMs, OSATs and failure analysis labs together with our
+        Applications team, and translate what you learn into requirements.
+        Define customer-facing acceptance criteria for each requirement and link
+        them to evaluation and qualification plans. Align with Product
+        Development on scope and timing: state the need and the why, and leave
+        the how to the engineering disciplines. Support go-to-market with input
+        on positioning, pricing, launch readiness and documentation scope. What
+        you bring Several years in product management for complex hardware or
+        capital equipment, ideally in semiconductor, metrology or a comparable
+        deep-tech environment. A track record of writing clear product
+        requirements that engineering can actually build from. The ability to
+        talk to both customers and engineers and translate between them. Enough
+        technical depth to hold a credible conversation across mechanics,
+        optics, electronics/RF and software. Structured prioritization: you make
+        trade-offs explicit and back them with reasoning. A technical or
+        scientific background is typical, but we hire for demonstrated skill,
+        not a specific degree. Our working language is English. Nice to have
+        Semiconductor industry knowledge (fabs, IDMs, OSATs, inspection,
+        metrology or failure analysis) SEMI standards and fab tool integration
+        (for example S2/S8, E10, SECS/GEM) Selecting or setting up a
+        requirements management tool such as Jama, Polarion or CodeBeamer A
+        working understanding of quantum sensing, optics or precision
+        instrumentation Why QD Your decisions ship. Our systems are installed at
+        customers today, not in ten years. You own your topics end to end from
+        day one, on a product nobody has built before. You work where quantum
+        physics meets semiconductor manufacturing, alongside people who love
+        solving problems that haven't been solved before. What we offer Equity
+        program, so you share in the value we create 30 vacation days plus
+        public holidays Annual learning budget for courses, conferences and
+        resources Company-sponsored Wellpass membership Regular off-sites and
+        team events Let’s make the invisible visible. Find more English Speaking
+        Jobs in Germany on Arbeitnow"
+      job_types:
+        - Full Time
+      remote: false
+      score: 74
+      skill_hits: 1
+      bucket_id: pm_product
+      fetched_at: 2026-12-09T02:50:23.392Z
+      pulled_at: 2026-12-09T02:50:23.392Z
+      stale_days: 0
+      is_stale: false
     - source: recruitee
       source_note: ""
       company: TransPerfect
@@ -343,7 +870,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-06T23:31:23.726Z
       pulled_at: 2026-12-06T23:31:23.726Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -377,7 +904,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-06T23:31:23.726Z
       pulled_at: 2026-12-06T23:31:23.726Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -420,7 +947,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-06T23:31:23.726Z
       pulled_at: 2026-12-06T23:31:23.726Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -468,7 +995,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-05T23:22:32.756Z
       pulled_at: 2026-12-05T23:22:32.756Z
-      stale_days: 2
+      stale_days: 3
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -502,7 +1029,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-05T23:22:32.756Z
       pulled_at: 2026-12-05T23:22:32.756Z
-      stale_days: 2
+      stale_days: 3
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -545,7 +1072,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-05T23:22:32.756Z
       pulled_at: 2026-12-05T23:22:32.756Z
-      stale_days: 2
+      stale_days: 3
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -593,7 +1120,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-05T00:02:32.035Z
       pulled_at: 2026-12-05T00:02:32.035Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -627,7 +1154,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-05T00:02:32.035Z
       pulled_at: 2026-12-05T00:02:32.035Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -848,7 +1375,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-05T00:02:32.035Z
       pulled_at: 2026-12-05T00:02:32.035Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -962,7 +1489,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-05T00:02:32.035Z
       pulled_at: 2026-12-05T00:02:32.035Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1005,7 +1532,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-05T00:02:32.035Z
       pulled_at: 2026-12-05T00:02:32.035Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1041,7 +1568,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-05T00:02:32.035Z
       pulled_at: 2026-12-05T00:02:32.035Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1063,7 +1590,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-05T00:02:32.035Z
       pulled_at: 2026-12-05T00:02:32.035Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1111,7 +1638,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1145,7 +1672,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1188,7 +1715,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -1259,7 +1786,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: jobicy
       source_note: ""
@@ -1411,7 +1938,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -1480,7 +2007,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1502,7 +2029,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -1604,7 +2131,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1652,7 +2179,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-02T14:32:02.004Z
       pulled_at: 2026-12-02T14:32:02.004Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1686,7 +2213,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-02T14:32:02.004Z
       pulled_at: 2026-12-02T14:32:02.004Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -1791,7 +2318,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-02T14:32:02.004Z
       pulled_at: 2026-12-02T14:32:02.004Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1834,7 +2361,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-02T14:32:02.004Z
       pulled_at: 2026-12-02T14:32:02.004Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1856,7 +2383,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-02T14:32:02.004Z
       pulled_at: 2026-12-02T14:32:02.004Z
-      stale_days: 5
+      stale_days: 6
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1904,7 +2431,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-01T07:50:00.221Z
       pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1938,7 +2465,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-01T07:50:00.221Z
       pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -2063,7 +2590,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-01T07:50:00.221Z
       pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -2180,7 +2707,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-01T07:50:00.221Z
       pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2223,7 +2750,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-01T07:50:00.221Z
       pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -2389,7 +2916,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-01T07:50:00.221Z
       pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -2502,7 +3029,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-01T07:50:00.221Z
       pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2524,7 +3051,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-01T07:50:00.221Z
       pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2572,7 +3099,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-29T23:15:21.652Z
       pulled_at: 2026-11-29T23:15:21.652Z
-      stale_days: 8
+      stale_days: 9
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2606,7 +3133,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-29T23:15:21.652Z
       pulled_at: 2026-11-29T23:15:21.652Z
-      stale_days: 8
+      stale_days: 9
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2649,7 +3176,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-29T23:15:21.652Z
       pulled_at: 2026-11-29T23:15:21.652Z
-      stale_days: 8
+      stale_days: 9
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2671,7 +3198,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-29T23:15:21.652Z
       pulled_at: 2026-11-29T23:15:21.652Z
-      stale_days: 8
+      stale_days: 9
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2719,7 +3246,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-28T22:55:32.010Z
       pulled_at: 2026-11-28T22:55:32.010Z
-      stale_days: 9
+      stale_days: 10
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2753,7 +3280,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-28T22:55:32.010Z
       pulled_at: 2026-11-28T22:55:32.010Z
-      stale_days: 9
+      stale_days: 10
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2796,7 +3323,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-28T22:55:32.010Z
       pulled_at: 2026-11-28T22:55:32.010Z
-      stale_days: 9
+      stale_days: 10
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2818,7 +3345,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-28T22:55:32.010Z
       pulled_at: 2026-11-28T22:55:32.010Z
-      stale_days: 9
+      stale_days: 10
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2866,7 +3393,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-28T00:37:42.189Z
       pulled_at: 2026-11-28T00:37:42.189Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2900,7 +3427,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-28T00:37:42.189Z
       pulled_at: 2026-11-28T00:37:42.189Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2943,7 +3470,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-28T00:37:42.189Z
       pulled_at: 2026-11-28T00:37:42.189Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -3046,7 +3573,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-28T00:37:42.189Z
       pulled_at: 2026-11-28T00:37:42.189Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -3229,7 +3756,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-28T00:37:42.189Z
       pulled_at: 2026-11-28T00:37:42.189Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -3372,7 +3899,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-28T00:37:42.189Z
       pulled_at: 2026-11-28T00:37:42.189Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3420,7 +3947,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-27T01:05:51.979Z
       pulled_at: 2026-11-27T01:05:51.979Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3454,7 +3981,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-27T01:05:51.979Z
       pulled_at: 2026-11-27T01:05:51.979Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3497,7 +4024,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-27T01:05:51.979Z
       pulled_at: 2026-11-27T01:05:51.979Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3519,7 +4046,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-27T01:05:51.979Z
       pulled_at: 2026-11-27T01:05:51.979Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3567,7 +4094,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3601,7 +4128,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -3709,7 +4236,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3752,7 +4279,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3774,7 +4301,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3822,7 +4349,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-25T01:31:17.290Z
       pulled_at: 2026-11-25T01:31:17.290Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3856,7 +4383,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-25T01:31:17.290Z
       pulled_at: 2026-11-25T01:31:17.290Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3899,7 +4426,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-25T01:31:17.290Z
       pulled_at: 2026-11-25T01:31:17.290Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3921,7 +4448,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-25T01:31:17.290Z
       pulled_at: 2026-11-25T01:31:17.290Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -4013,7 +4540,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-25T01:31:17.290Z
       pulled_at: 2026-11-25T01:31:17.290Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4277,7 +4804,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4311,7 +4838,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4354,7 +4881,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -4496,7 +5023,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4518,7 +5045,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -4603,7 +5130,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -4690,7 +5217,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-22T22:38:39.820Z
       pulled_at: 2026-11-22T22:38:39.820Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4738,7 +5265,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-21T22:17:33.568Z
       pulled_at: 2026-11-21T22:17:33.568Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4772,7 +5299,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-21T22:17:33.568Z
       pulled_at: 2026-11-21T22:17:33.568Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4815,7 +5342,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-21T22:17:33.568Z
       pulled_at: 2026-11-21T22:17:33.568Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4874,7 +5401,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-21T22:17:33.568Z
       pulled_at: 2026-11-21T22:17:33.568Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4896,7 +5423,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-21T22:17:33.568Z
       pulled_at: 2026-11-21T22:17:33.568Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4944,7 +5471,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-20T23:15:47.285Z
       pulled_at: 2026-11-20T23:15:47.285Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4978,7 +5505,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-20T23:15:47.285Z
       pulled_at: 2026-11-20T23:15:47.285Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5021,7 +5548,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-20T23:15:47.285Z
       pulled_at: 2026-11-20T23:15:47.285Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5080,7 +5607,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-20T23:15:47.285Z
       pulled_at: 2026-11-20T23:15:47.285Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5102,7 +5629,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-20T23:15:47.285Z
       pulled_at: 2026-11-20T23:15:47.285Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5161,7 +5688,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-19T23:41:17.999Z
       pulled_at: 2026-11-19T23:41:17.999Z
-      stale_days: 18
+      stale_days: 19
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -5261,7 +5788,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-19T23:41:17.999Z
       pulled_at: 2026-11-19T23:41:17.999Z
-      stale_days: 18
+      stale_days: 19
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5320,7 +5847,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-18T23:29:30.447Z
       pulled_at: 2026-11-18T23:29:30.447Z
-      stale_days: 19
+      stale_days: 20
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5368,7 +5895,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-17T00:56:01.013Z
       pulled_at: 2026-11-17T00:56:01.013Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -5402,7 +5929,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-17T00:56:01.013Z
       pulled_at: 2026-11-17T00:56:01.013Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -5445,7 +5972,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-17T00:56:01.013Z
       pulled_at: 2026-11-17T00:56:01.013Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -5466,7 +5993,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-17T00:56:01.013Z
       pulled_at: 2026-11-17T00:56:01.013Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -5628,7 +6155,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-15T22:01:14.767Z
       pulled_at: 2026-11-15T22:01:14.767Z
-      stale_days: 22
+      stale_days: 23
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -5774,7 +6301,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-15T22:01:14.767Z
       pulled_at: 2026-11-15T22:01:14.767Z
-      stale_days: 22
+      stale_days: 23
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -5822,7 +6349,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-14T21:41:19.020Z
       pulled_at: 2026-11-14T21:41:19.020Z
-      stale_days: 23
+      stale_days: 24
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -5856,7 +6383,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-14T21:41:19.020Z
       pulled_at: 2026-11-14T21:41:19.020Z
-      stale_days: 23
+      stale_days: 24
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -5899,7 +6426,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-14T21:41:19.020Z
       pulled_at: 2026-11-14T21:41:19.020Z
-      stale_days: 23
+      stale_days: 24
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -5992,7 +6519,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-14T21:41:19.020Z
       pulled_at: 2026-11-14T21:41:19.020Z
-      stale_days: 23
+      stale_days: 24
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -6013,7 +6540,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-14T21:41:19.020Z
       pulled_at: 2026-11-14T21:41:19.020Z
-      stale_days: 23
+      stale_days: 24
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -6137,7 +6664,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-13T22:49:46.346Z
       pulled_at: 2026-11-13T22:49:46.346Z
-      stale_days: 24
+      stale_days: 25
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -6257,7 +6784,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-11T23:38:08.449Z
       pulled_at: 2026-11-11T23:38:08.449Z
-      stale_days: 26
+      stale_days: 27
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -6328,9 +6855,123 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-11-10T22:31:46.334Z
       pulled_at: 2026-11-10T22:31:46.334Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
   scrum_agile:
+    - source: arbeitnow
+      source_note: ""
+      company: Tensordyne
+      title: Technical Program Manager - Software
+      location: Munich, Bavaria, Germany
+      url: https://www.arbeitnow.com/jobs/companies/tensordyne/technical-program-manager-software-munich-174375
+      updated_at: 1796766327
+      description: "Location: Munich, Hybrid: candidate living in a 25 mile radius of
+        Munich About Tensordyne Artificial intelligence (AI) is transforming our
+        world. It can perform cognitive functions that previously only humans
+        could do, such as perceiving interactions across different modalities
+        and environments - with the ability to quickly learn and then solve
+        complex problems. Tensordyne is an AI system solution company that
+        builds very high-performance, low-power generative AI inference systems.
+        Our mission, through the creation of custom silicon, hardware and
+        software, is to enable multimodal Generative AI inference acceleration
+        at scale, with safe, sustainable, high-performance systems for our
+        hyperscaler and neocloud data center customers. We are at the leading
+        edge of advancing the latest research and product improvements for
+        generative Al inference solutions that will make Al even more
+        advantageous for compelling new generative AI applications.Tensordyne is
+        a well funded, fast-paced startup company with headquarters in both
+        Sunnyvale, CA, and Munich, Germany. We also have many talented team
+        members working remotely across North America and Europe. We take care
+        of our people and their families with comprehensive benefits,
+        competitive compensation, flexible spending options, and associated
+        programs, because building category-defining technology starts with a
+        healthy, supported team. Come join us as we shape the future of
+        multimodal generative artificial intelligence! About the role In this
+        role, you'll partner with multiple engineering teams to align priorities
+        and keep key programs moving toward delivery. You bring a strong track
+        record of shipping technical work, communicating clearly, and making
+        trade-offs when needed. You spot friction early, clear obstacles for the
+        team, and keep work structured in a fast-paced environment. By building
+        alignment across groups and working closely with engineers, you help
+        solve complex technical challenges cleanly and meet target milestones.
+        Your initial focus will be our SDK and the software around it: model
+        support, framework integrations and tooling for customers.&nbsp; What
+        you will do Frame and scope the problem statement, build requirements,
+        enable resourcing, work with cross-functional stakeholders (including
+        leadership), identify dependencies, reduce risks and drive the
+        initiative progress on a weekly basis&nbsp; Develop and own the plans
+        for your software programs, from scope and milestones through to
+        release, together with engineering and product. For example, you'll run
+        our SDK release cycle end to end. Follow Agile process of scrum
+        mastering, work with engineering owners to prioritize working for
+        sprints and releases.&nbsp; Make progress, dependencies and risks
+        visible across teams, and drive conflicts between plans to a decision
+        early. Set clear completion criteria and practical ways of working with
+        the teams you support. Automate program tracking at the source. Much of
+        our tooling is based on GitHub and Jira: you'll connect pull requests,
+        issues and CI results to plans and dashboards, so status comes from the
+        work itself. What you'll need to succeed: At least 5 years of
+        professional experience in software engineering, technical program
+        management or a similar technical role, including planning, coordinating
+        or delivering engineering work. A solid understanding of how software is
+        developed and released, so you can hold your own in technical
+        discussions and spot dependencies early. The technical judgment to solve
+        problems hands-on: you work out what to build, build it with AI coding
+        tools, and check that it works. Strong communicator, interpersonal and
+        leadership skills to work with both engineering and other non-technical
+        stakeholders. Analytical, detail oriented.&nbsp; You raise gaps early,
+        ask for help when you need it, and bring teams with competing priorities
+        to a decision. You use AI models and tools every day and keep up as they
+        change, so you know first-hand why fast, affordable inference matters.
+        Experience in actual design and development of hardware/software
+        projects is a plus Experience in areas such as release management,
+        resource capacity planning, effort estimation, agile methodology and
+        scrum. Proficient in Jira, GitHub, Microsoft Office, Microsoft Project
+        tools Bachelor's degree or higher in Computer Science, a related field,
+        or equivalent practical experience is preferred. Professional working
+        proficiency in English. German is not required. What success looks like
+        Within your first 6 months, your programs have clear plans, defined
+        completion criteria and a progress view that leadership trusts. You
+        catch misalignment early, keep teams accountable to what they committed
+        to, and run your areas independently. At least one tooling or process
+        improvement you drove has made coordination noticeably easier for the
+        teams. Why join Tensordyne If you run through tokens every day, here
+        you'll help ship the hardware that makes them faster and cheaper. Few
+        companies build both AI inference silicon and the full software stack on
+        top of it, so you'll see how a chip becomes a product our customers
+        deploy. The software TPM team is still small: you'll shape how we plan
+        and deliver, and your responsibilities can grow with the company. You'll
+        have real autonomy and a team invested in your growth. Working
+        arrangements This full-time, permanent role is based in Munich. Office
+        attendance and hybrid working are agreed individually. Occasional travel
+        may be required. Tensordyne's culture was built on the following values:
+        Put people first. We only succeed when our people succeed. Ethics and
+        integrity always; Being open, honest, and respectful of everyone. Think
+        Big. Be ambitious and have audacious goals. Aim for excellence. Quality
+        and excellence count in everything we do. Own it and get it done.
+        Results matter! Make each person better together, than they would be as
+        an individual. Embrace each others' differences, and embrace that there
+        will be differences. Tensordyne is an equal opportunity employer. We
+        believe that a diverse team is better at tackling complex problems and
+        coming up with innovative solutions. All qualified applicants will
+        receive consideration for employment without regard to age, color,
+        gender identity or expression, marital status, national origin,
+        disability, protected veteran status, race, religion, pregnancy, sexual
+        orientation, or any other characteristic protected by applicable laws,
+        regulations and ordinances. A note to Recruitment Agencies: Please don't
+        reach out to Tensordyne employees or leaders about our roles -- we've
+        got it covered. We don't accept unsolicited agency resumes and we are
+        not responsible for any fees related to unsolicited resumes. Thank you
+        for your understanding. &nbsp; Find Jobs in Germany on Arbeitnow"
+      job_types: []
+      remote: false
+      score: 92
+      skill_hits: 5
+      bucket_id: scrum_agile
+      fetched_at: 2026-12-09T02:50:23.392Z
+      pulled_at: 2026-12-09T02:50:23.392Z
+      stale_days: 0
+      is_stale: false
     - source: smartrecruiters
       source_note: ""
       company: NielsenIQ
@@ -6344,7 +6985,7 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-11-27T01:05:51.979Z
       pulled_at: 2026-11-27T01:05:51.979Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: smartrecruiters
       source_note: ""
@@ -6359,7 +7000,7 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-11-26T01:05:05.615Z
       pulled_at: 2026-11-26T01:05:05.615Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: jobicy
       source_note: ""
@@ -6481,8 +7122,8 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-11-17T23:56:38.017Z
       pulled_at: 2026-11-17T23:56:38.017Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: arbeitnow
       source_note: ""
       company: wongdoody
@@ -6625,8 +7266,8 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-11-17T23:56:38.017Z
       pulled_at: 2026-11-17T23:56:38.017Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: smartrecruiters
       source_note: ""
       company: NielsenIQ
@@ -6640,8 +7281,8 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-11-17T23:56:38.017Z
       pulled_at: 2026-11-17T23:56:38.017Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
   program_management:
     - source: jobicy
       source_note: ""
@@ -6763,8 +7404,8 @@ buckets:
       bucket_id: program_management
       fetched_at: 2026-11-17T23:56:38.017Z
       pulled_at: 2026-11-17T23:56:38.017Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: arbeitnow
       source_note: ""
       company: autoscout24
@@ -6888,156 +7529,10 @@ buckets:
       bucket_id: program_management
       fetched_at: 2026-11-13T22:49:46.346Z
       pulled_at: 2026-11-13T22:49:46.346Z
-      stale_days: 24
+      stale_days: 25
       is_stale: true
 archive:
-  pm_product:
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Associate Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/associate-product-manager
-      updated_at: 2026-08-05 06:02:31 UTC
-      description: OVERVIEW TransPerfect helps organizations navigate the global
-        marketplace. It remains founder-led – and has striven to maintain the
-        ethos and drive that led them to grow organically year-on-year for the
-        past 30 years. Starting in an NYU dorm room in the early 1990s,
-        TransPerfect is today recognized as the largest translation and language
-        services company in the world with thousands of employees located in
-        100+ offices around the world – and over $1 billion in revenue in 2023.
-        &nbsp; The TransPerfect TechOps team has been a vital part of the
-        company’s success since its formation 10 years ago – delivering
-        technology and services that have drastically simplified the lives of
-        our clients and colleagues – from workflow improvements for colleagues,
-        to core services that form the basis of the company’s GlobalLink
-        platform, to creating scalable client interfaces that allow novice users
-        to navigate complex ecosystems. DESCRIPTION
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Work closely with the Product
-        Manager to align on product strategy and roadmap
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support the product roadmap that
-        meets user needs and corporate goals
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write detailed user stories and
-        acceptance criteria ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Prioritize and
-        groom the product backlog ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support
-        the product lifecycle from planning to release
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Participate in daily/weekly
-        (agile/scrum) software development process meetings
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support delivery schedules and
-        coordinate across cross-functional teams comprised of product, design,
-        development and QA, to deliver functional solutions
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Communicate daily with the
-        cross-functional team to clarify any questions and remove roadblocks
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support and evaluate product
-        progress at each stage of the software development process
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perform any other special tasks
-        that are deemed appropriate for this role as assigned by the
-        manager/supervisor
-      score: 92
-      skill_hits: 5
-      bucket_id: pm_product
-      fetched_at: 2026-11-07T21:05:28.683Z
-      pulled_at: 2026-11-07T21:05:28.683Z
-      stale_days: 30
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Associate Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/associate-product-manager-1
-      updated_at: 2026-07-30 23:25:59 UTC
-      description: OVERVIEW
-        TransPerfect&nbsp;helps&nbsp;organizations&nbsp;navigate&nbsp;the&nbsp;global&nbsp;marketplace.&nbsp;It&nbsp;remains&nbsp;founder-led&nbsp;–&nbsp;and&nbsp;has&nbsp;striven&nbsp;to&nbsp;maintain&nbsp;the&nbsp;ethos&nbsp;and&nbsp;drive&nbsp;that&nbsp;led&nbsp;them&nbsp;to&nbsp;grow&nbsp;organically&nbsp;year-on-year&nbsp;for&nbsp;the&nbsp;past&nbsp;30&nbsp;years.&nbsp;Starting&nbsp;in&nbsp;an&nbsp;NYU&nbsp;dorm&nbsp;room&nbsp;in&nbsp;the&nbsp;early&nbsp;1990s,&nbsp;TransPerfect&nbsp;is&nbsp;today&nbsp;recognized&nbsp;as&nbsp;the&nbsp;largest&nbsp;translation&nbsp;and&nbsp;language&nbsp;services&nbsp;company&nbsp;in&nbsp;the&nbsp;world&nbsp;with&nbsp;thousands&nbsp;of&nbsp;employees&nbsp;located&nbsp;in&nbsp;100+&nbsp;offices&nbsp;around&nbsp;the&nbsp;world&nbsp;–&nbsp;and&nbsp;over&nbsp;$1&nbsp;billion&nbsp;in&nbsp;revenue&nbsp;in&nbsp;2023.
-        The&nbsp;TransPerfect&nbsp;TechOps&nbsp;team&nbsp;has&nbsp;been&nbsp;a&nbsp;vital&nbsp;part&nbsp;of&nbsp;the&nbsp;company’s&nbsp;success&nbsp;since&nbsp;its&nbsp;formation&nbsp;10&nbsp;years&nbsp;ago&nbsp;–&nbsp;delivering&nbsp;technology&nbsp;and&nbsp;services&nbsp;that&nbsp;have&nbsp;drastically&nbsp;simplified&nbsp;the&nbsp;lives&nbsp;of&nbsp;our&nbsp;clients&nbsp;and&nbsp;colleagues&nbsp;–&nbsp;from&nbsp;workflow&nbsp;improvements&nbsp;for&nbsp;colleagues,&nbsp;to&nbsp;core&nbsp;services&nbsp;that&nbsp;form&nbsp;the&nbsp;basis&nbsp;of&nbsp;the&nbsp;company’s&nbsp;GlobalLink&nbsp;platform,&nbsp;to&nbsp;creating&nbsp;scalable&nbsp;client&nbsp;interfaces&nbsp;that&nbsp;allow&nbsp;novice&nbsp;users&nbsp;to&nbsp;navigate&nbsp;complex&nbsp;ecosystems.
-        DESCRIPTION
-        Work&nbsp;closely&nbsp;with&nbsp;the&nbsp;Product&nbsp;Manager&nbsp;to&nbsp;align&nbsp;on&nbsp;product&nbsp;strategy&nbsp;and&nbsp;roadmap
-        Support&nbsp;the&nbsp;product&nbsp;roadmap&nbsp;that&nbsp;meets&nbsp;user&nbsp;needs&nbsp;and&nbsp;corporate&nbsp;goals
-        Write&nbsp;detailed&nbsp;user&nbsp;stories&nbsp;and&nbsp;acceptance&nbsp;criteria
-        Prioritize&nbsp;and&nbsp;groom&nbsp;the&nbsp;product&nbsp;backlog
-        Support&nbsp;the&nbsp;product&nbsp;lifecycle&nbsp;from&nbsp;planning&nbsp;to&nbsp;release
-        Participate&nbsp;in&nbsp;daily/weekly&nbsp;(agile/scrum)&nbsp;software&nbsp;development&nbsp;process&nbsp;meetings
-        Support&nbsp;delivery&nbsp;schedules&nbsp;and&nbsp;coordinate&nbsp;across&nbsp;cross-functional&nbsp;teams&nbsp;comprised&nbsp;of&nbsp;product,&nbsp;design,&nbsp;development&nbsp;and&nbsp;QA,&nbsp;to&nbsp;deliver&nbsp;functional&nbsp;solutions
-        Communicate&nbsp;daily&nbsp;with&nbsp;the&nbsp;cross-functional&nbsp;team&nbsp;to&nbsp;clarify&nbsp;any&nbsp;questions&nbsp;and&nbsp;remove&nbsp;roadblocks
-        Support&nbsp;and&nbsp;evaluate&nbsp;product&nbsp;progress&nbsp;at&nbsp;each&nbsp;stage&nbsp;of&nbsp;the&nbsp;software&nbsp;development&nbsp;process
-        Perform&nbsp;any&nbsp;other&nbsp;special&nbsp;tasks&nbsp;that&nbsp;are&nbsp;deemed&nbsp;appropriate&nbsp;for&nbsp;this&nbsp;role&nbsp;as&nbsp;assigned&nbsp;by&nbsp;the&nbsp;manager/supervisor
-        REQUIRED&nbsp;SKILLS
-        Minimum&nbsp;Bachelor’s&nbsp;degree&nbsp;or&nbsp;its&nbsp;equivalent
-        1-2&nbsp;years&nbsp;of&nbsp;related&nbsp;experience&nbsp;in&nbsp;working&nbsp;in&nbsp;an&nbsp;agile&nbsp;development&nbsp;environment
-        A&nbsp;solid&nbsp;working&nbsp;knowledge&nbsp;of&nbsp;the&nbsp;product&nbsp;management&nbsp;lifecycle&nbsp;and&nbsp;an&nbsp;understanding&nbsp;of&nbsp;the&nbsp;tenets&nbsp;of&nbsp;software&nbsp;development&nbsp;using&nbsp;Agile&nbsp;methodologies
-        Experience&nbsp;managing&nbsp;products&nbsp;or&nbsp;projects&nbsp;using&nbsp;project&nbsp;management&nbsp;tools&nbsp;such&nbsp;as&nbsp;Jira,&nbsp;Azure&nbsp;DevOps&nbsp;Server,&nbsp;Confluence,&nbsp;Trello,&nbsp;etc.&nbsp;
-        Expert&nbsp;communication&nbsp;skills:&nbsp;ability&nbsp;to&nbsp;manage&nbsp;stakeholders’&nbsp;expectations,&nbsp;be&nbsp;prepared&nbsp;to&nbsp;justify&nbsp;delays&nbsp;or&nbsp;scope&nbsp;changes,&nbsp;and&nbsp;communicate&nbsp;technical&nbsp;information&nbsp;to&nbsp;business&nbsp;stakeholders&nbsp;in&nbsp;an&nbsp;easy&nbsp;to&nbsp;understand&nbsp;way
-      score: 90
-      skill_hits: 5
-      bucket_id: pm_product
-      fetched_at: 2026-11-07T21:05:28.683Z
-      pulled_at: 2026-11-07T21:05:28.683Z
-      stale_days: 30
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Technical Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/technical-product-manager
-      updated_at: 2026-07-30 15:08:53 UTC
-      description: "OVERVIEW TransPerfect helps the world's leading brands thrive in
-        the global marketplace by offering a full range of solutions to ensure
-        the success of digital and mobile initiatives. Working in 170+
-        languages, our services include website and software localization, QA
-        and testing, international SEO/SEM, customer service and call center
-        solutions, multicultural marketing, multimedia services, and more.
-        RESPOSIBILITES: TransPerfect is seeking a Technical Product Manager to
-        manage and own the product lifecycle for integration frameworks for CMS
-        &amp; e-commerce systems. This position will work with internal
-        development and QA teams and vendor partners to build integrations into
-        GlobalLink - our flagship cloud-based translation management platform.
-        We are looking for forward-thinking professionals who are more
-        interested in how things could become and who can thrive in an evolving
-        and fast-paced environment. Manage the entire product life cycle which
-        includes: Manage professional services engagements and prepare SOWs for
-        all existing customers Explore product functionality and recommend best
-        strategy to integrate Evaluate APIs and GraphQL endpoints and devise an
-        integration approach Individually carry out product deliveries from
-        inception to product roll out Design/create detailed technical
-        specifications for functional requirements Closely monitor development
-        and QA progress for ontime deliverables Do active review of test
-        strategy Planning continuous upgrades for new features Collaborate with
-        multiple teams in multiple time zones including product managers,
-        engineers, solutions engineers, QA and customers for product strategy
-        &amp; roadmap. Participate in UI/UX design. Review Documentation updates
-        Analyze application logs and debug technical issues to identify root
-        causes in collaboration with engineering teams Perform competitor
-        analysis and benchmarks and ensure that your product is always ahead of
-        the curve"
-      score: 80
-      skill_hits: 2
-      bucket_id: pm_product
-      fetched_at: 2026-11-07T21:05:28.683Z
-      pulled_at: 2026-11-07T21:05:28.683Z
-      stale_days: 30
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: Consultport
-      title: Product Manager (m/f/d)
-      location: Berlin, Berlin, Germany, Berlin, Germany
-      url: https://consultport.recruitee.com/o/product-manager-mfd
-      updated_at: 2026-11-05 15:35:37 UTC
-      description: Consultport is the leading digital platform that connects some of
-        the world's most iconic brands with world-class consultants. We're
-        scaling hard, and we need a PM obsessed with product-led growth (PLG).
-        This role is not about babysitting a roadmap but turning the product
-        itself into our best sales channel — removing friction, driving
-        activation, and making users fall in love before they ever talk to
-        sales.
-      score: 74
-      skill_hits: 1
-      bucket_id: pm_product
-      fetched_at: 2026-11-07T21:05:28.683Z
-      pulled_at: 2026-11-07T21:05:28.683Z
-      stale_days: 30
-      is_stale: true
+  pm_product: []
   scrum_agile: []
   program_management: []
 meta:
@@ -7051,7 +7546,7 @@ meta:
     smartrecruiters_companies: 45
     teamtailor_companies: 0
     recruitee_companies: 91
-    ashby_organizations: 593
+    ashby_organizations: 594
     stepstone_feeds: 0
     arbeitnow: 1
     remotive: 1
@@ -7065,12 +7560,12 @@ meta:
     search_queries: 20
   stale_counts:
     pm_product: 14
-    scrum_agile: 0
-    program_management: 1
+    scrum_agile: 3
+    program_management: 2
   inactive_counts:
-    pm_product: 4
+    pm_product: 0
     scrum_agile: 0
     program_management: 0
   timings_ms:
-    fetch: 21864
-    total: 45927
+    fetch: 21178
+    total: 49064
