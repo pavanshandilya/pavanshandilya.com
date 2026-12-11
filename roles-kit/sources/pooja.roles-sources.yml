@@ -1,4 +1,4 @@
-generated_at: 2026-12-10T07:02:19.706Z
+generated_at: 2026-12-11T08:37:24.072Z
 explicit:
   company_names:
     - SAP
@@ -1228,6 +1228,9 @@ discovered:
     - mercura
     - calibre
     - letly
+    - patsnap
+    - palantir
+    - upflow
   personio_xml_feeds:
     - https://parte-verwaltung-gmbh.jobs.personio.de/xml
     - https://parte-verwaltung-gmbh.jobs.personio.com/xml
@@ -2261,6 +2264,7 @@ discovered:
     - beamery
     - scaleops
     - icapitalnetwork
+    - palantir
   teamtailor_companies: []
   recruitee_companies:
     - sendcloud
@@ -2355,6 +2359,7 @@ discovered:
     - climeworks
     - swisscom
     - pexin
+    - patsnap
   ashby_organizations:
     - telus-digital
     - a-team
@@ -2960,6 +2965,7 @@ discovered:
     - mercura
     - calibre
     - letly
+    - upflow
   stepstone_feeds: []
   official_career_pages:
     - https://sap.com/careers
