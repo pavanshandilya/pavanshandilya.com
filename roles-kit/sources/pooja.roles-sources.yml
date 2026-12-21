@@ -1,4 +1,4 @@
-generated_at: 2026-12-20T20:39:14.450Z
+generated_at: 2026-12-21T23:44:04.973Z
 explicit:
   company_names:
     - SAP
@@ -1268,6 +1268,9 @@ discovered:
     - kununu
     - cognition
     - healthtech-1
+    - cce
+    - niantic-spatial
+    - gorgias
   personio_xml_feeds:
     - https://parte-verwaltung-gmbh.jobs.personio.de/xml
     - https://parte-verwaltung-gmbh.jobs.personio.com/xml
@@ -2400,6 +2403,7 @@ discovered:
     - patsnap
     - acturis
     - jeeves
+    - cce
   ashby_organizations:
     - telus-digital
     - a-team
@@ -3040,6 +3044,8 @@ discovered:
     - eh-energy
     - cognition
     - healthtech-1
+    - niantic-spatial
+    - gorgias
   stepstone_feeds: []
   official_career_pages:
     - https://sap.com/careers
