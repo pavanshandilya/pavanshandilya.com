@@ -1,4 +1,4 @@
-generated_at: 2026-12-25T22:03:09.243Z
+generated_at: 2026-12-26T21:02:57.462Z
 explicit:
   company_names:
     - SAP
@@ -1298,6 +1298,12 @@ discovered:
     - studytube
     - skynrg
     - dpd
+    - pennylane-de
+    - evervault
+    - waracle
+    - sfg20
+    - sparta-commodities
+    - aire
   personio_xml_feeds:
     - https://parte-verwaltung-gmbh.jobs.personio.de/xml
     - https://parte-verwaltung-gmbh.jobs.personio.com/xml
@@ -2436,6 +2442,7 @@ discovered:
     - cesi
     - studytube
     - dpd
+    - waracle
   ashby_organizations:
     - telus-digital
     - a-team
@@ -3100,6 +3107,11 @@ discovered:
     - agentio
     - scalera
     - skynrg
+    - pennylane-de
+    - evervault
+    - sfg20
+    - sparta-commodities
+    - aire
   stepstone_feeds: []
   official_career_pages:
     - https://sap.com/careers
