@@ -1,9 +1,408 @@
 schema_version: roles.v1
 profile_id: pooja
 profile_name: Pooja - product/scrum now, EM later
-generated_at: 2026-12-31T00:09:09.274Z
+generated_at: 2026-12-31T22:47:32.384Z
 buckets:
   pm_product:
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Associate Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/associate-product-manager
+      updated_at: 2026-08-05 06:02:31 UTC
+      description: OVERVIEW TransPerfect helps organizations navigate the global
+        marketplace. It remains founder-led – and has striven to maintain the
+        ethos and drive that led them to grow organically year-on-year for the
+        past 30 years. Starting in an NYU dorm room in the early 1990s,
+        TransPerfect is today recognized as the largest translation and language
+        services company in the world with thousands of employees located in
+        100+ offices around the world – and over $1 billion in revenue in 2023.
+        &nbsp; The TransPerfect TechOps team has been a vital part of the
+        company’s success since its formation 10 years ago – delivering
+        technology and services that have drastically simplified the lives of
+        our clients and colleagues – from workflow improvements for colleagues,
+        to core services that form the basis of the company’s GlobalLink
+        platform, to creating scalable client interfaces that allow novice users
+        to navigate complex ecosystems. DESCRIPTION
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Work closely with the Product
+        Manager to align on product strategy and roadmap
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support the product roadmap that
+        meets user needs and corporate goals
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write detailed user stories and
+        acceptance criteria ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Prioritize and
+        groom the product backlog ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support
+        the product lifecycle from planning to release
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Participate in daily/weekly
+        (agile/scrum) software development process meetings
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support delivery schedules and
+        coordinate across cross-functional teams comprised of product, design,
+        development and QA, to deliver functional solutions
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Communicate daily with the
+        cross-functional team to clarify any questions and remove roadblocks
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support and evaluate product
+        progress at each stage of the software development process
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perform any other special tasks
+        that are deemed appropriate for this role as assigned by the
+        manager/supervisor
+      score: 92
+      skill_hits: 5
+      bucket_id: pm_product
+      fetched_at: 2026-12-31T22:47:32.384Z
+      pulled_at: 2026-12-31T22:47:32.384Z
+      stale_days: 0
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Associate Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/associate-product-manager-1
+      updated_at: 2026-07-30 23:25:59 UTC
+      description: OVERVIEW
+        TransPerfect&nbsp;helps&nbsp;organizations&nbsp;navigate&nbsp;the&nbsp;global&nbsp;marketplace.&nbsp;It&nbsp;remains&nbsp;founder-led&nbsp;–&nbsp;and&nbsp;has&nbsp;striven&nbsp;to&nbsp;maintain&nbsp;the&nbsp;ethos&nbsp;and&nbsp;drive&nbsp;that&nbsp;led&nbsp;them&nbsp;to&nbsp;grow&nbsp;organically&nbsp;year-on-year&nbsp;for&nbsp;the&nbsp;past&nbsp;30&nbsp;years.&nbsp;Starting&nbsp;in&nbsp;an&nbsp;NYU&nbsp;dorm&nbsp;room&nbsp;in&nbsp;the&nbsp;early&nbsp;1990s,&nbsp;TransPerfect&nbsp;is&nbsp;today&nbsp;recognized&nbsp;as&nbsp;the&nbsp;largest&nbsp;translation&nbsp;and&nbsp;language&nbsp;services&nbsp;company&nbsp;in&nbsp;the&nbsp;world&nbsp;with&nbsp;thousands&nbsp;of&nbsp;employees&nbsp;located&nbsp;in&nbsp;100+&nbsp;offices&nbsp;around&nbsp;the&nbsp;world&nbsp;–&nbsp;and&nbsp;over&nbsp;$1&nbsp;billion&nbsp;in&nbsp;revenue&nbsp;in&nbsp;2023.
+        The&nbsp;TransPerfect&nbsp;TechOps&nbsp;team&nbsp;has&nbsp;been&nbsp;a&nbsp;vital&nbsp;part&nbsp;of&nbsp;the&nbsp;company’s&nbsp;success&nbsp;since&nbsp;its&nbsp;formation&nbsp;10&nbsp;years&nbsp;ago&nbsp;–&nbsp;delivering&nbsp;technology&nbsp;and&nbsp;services&nbsp;that&nbsp;have&nbsp;drastically&nbsp;simplified&nbsp;the&nbsp;lives&nbsp;of&nbsp;our&nbsp;clients&nbsp;and&nbsp;colleagues&nbsp;–&nbsp;from&nbsp;workflow&nbsp;improvements&nbsp;for&nbsp;colleagues,&nbsp;to&nbsp;core&nbsp;services&nbsp;that&nbsp;form&nbsp;the&nbsp;basis&nbsp;of&nbsp;the&nbsp;company’s&nbsp;GlobalLink&nbsp;platform,&nbsp;to&nbsp;creating&nbsp;scalable&nbsp;client&nbsp;interfaces&nbsp;that&nbsp;allow&nbsp;novice&nbsp;users&nbsp;to&nbsp;navigate&nbsp;complex&nbsp;ecosystems.
+        DESCRIPTION
+        Work&nbsp;closely&nbsp;with&nbsp;the&nbsp;Product&nbsp;Manager&nbsp;to&nbsp;align&nbsp;on&nbsp;product&nbsp;strategy&nbsp;and&nbsp;roadmap
+        Support&nbsp;the&nbsp;product&nbsp;roadmap&nbsp;that&nbsp;meets&nbsp;user&nbsp;needs&nbsp;and&nbsp;corporate&nbsp;goals
+        Write&nbsp;detailed&nbsp;user&nbsp;stories&nbsp;and&nbsp;acceptance&nbsp;criteria
+        Prioritize&nbsp;and&nbsp;groom&nbsp;the&nbsp;product&nbsp;backlog
+        Support&nbsp;the&nbsp;product&nbsp;lifecycle&nbsp;from&nbsp;planning&nbsp;to&nbsp;release
+        Participate&nbsp;in&nbsp;daily/weekly&nbsp;(agile/scrum)&nbsp;software&nbsp;development&nbsp;process&nbsp;meetings
+        Support&nbsp;delivery&nbsp;schedules&nbsp;and&nbsp;coordinate&nbsp;across&nbsp;cross-functional&nbsp;teams&nbsp;comprised&nbsp;of&nbsp;product,&nbsp;design,&nbsp;development&nbsp;and&nbsp;QA,&nbsp;to&nbsp;deliver&nbsp;functional&nbsp;solutions
+        Communicate&nbsp;daily&nbsp;with&nbsp;the&nbsp;cross-functional&nbsp;team&nbsp;to&nbsp;clarify&nbsp;any&nbsp;questions&nbsp;and&nbsp;remove&nbsp;roadblocks
+        Support&nbsp;and&nbsp;evaluate&nbsp;product&nbsp;progress&nbsp;at&nbsp;each&nbsp;stage&nbsp;of&nbsp;the&nbsp;software&nbsp;development&nbsp;process
+        Perform&nbsp;any&nbsp;other&nbsp;special&nbsp;tasks&nbsp;that&nbsp;are&nbsp;deemed&nbsp;appropriate&nbsp;for&nbsp;this&nbsp;role&nbsp;as&nbsp;assigned&nbsp;by&nbsp;the&nbsp;manager/supervisor
+        REQUIRED&nbsp;SKILLS
+        Minimum&nbsp;Bachelor’s&nbsp;degree&nbsp;or&nbsp;its&nbsp;equivalent
+        1-2&nbsp;years&nbsp;of&nbsp;related&nbsp;experience&nbsp;in&nbsp;working&nbsp;in&nbsp;an&nbsp;agile&nbsp;development&nbsp;environment
+        A&nbsp;solid&nbsp;working&nbsp;knowledge&nbsp;of&nbsp;the&nbsp;product&nbsp;management&nbsp;lifecycle&nbsp;and&nbsp;an&nbsp;understanding&nbsp;of&nbsp;the&nbsp;tenets&nbsp;of&nbsp;software&nbsp;development&nbsp;using&nbsp;Agile&nbsp;methodologies
+        Experience&nbsp;managing&nbsp;products&nbsp;or&nbsp;projects&nbsp;using&nbsp;project&nbsp;management&nbsp;tools&nbsp;such&nbsp;as&nbsp;Jira,&nbsp;Azure&nbsp;DevOps&nbsp;Server,&nbsp;Confluence,&nbsp;Trello,&nbsp;etc.&nbsp;
+        Expert&nbsp;communication&nbsp;skills:&nbsp;ability&nbsp;to&nbsp;manage&nbsp;stakeholders’&nbsp;expectations,&nbsp;be&nbsp;prepared&nbsp;to&nbsp;justify&nbsp;delays&nbsp;or&nbsp;scope&nbsp;changes,&nbsp;and&nbsp;communicate&nbsp;technical&nbsp;information&nbsp;to&nbsp;business&nbsp;stakeholders&nbsp;in&nbsp;an&nbsp;easy&nbsp;to&nbsp;understand&nbsp;way
+      score: 90
+      skill_hits: 5
+      bucket_id: pm_product
+      fetched_at: 2026-12-31T22:47:32.384Z
+      pulled_at: 2026-12-31T22:47:32.384Z
+      stale_days: 0
+      is_stale: false
+    - source: arbeitnow
+      source_note: ""
+      company: Everfield
+      title: Product Manager (m/w/d) – helloTESS!
+      location: Germany - Munich | Hybrid
+      url: https://www.arbeitnow.com/jobs/companies/everfield/product-manager-hellotess-munich-418725
+      updated_at: 1798720815
+      description: "Product Manager (m/w/d) – helloTESS! Wer wir sind Du gestaltest
+        als Product Owner die Zukunft unserer Kassenplattform – mit kurzen Wegen
+        und echtem Einfluss. helloTESS! entwickelt ein iPad-basiertes
+        Kassensystem für die Gastronomie. Unsere Produkte sind die Kasse
+        helloTESS! , das mobile Bestellen am Gast mit helloMINI! und unsere
+        Zahlungslösung helloTESS! Payment . Wir arbeiten für Systemgastronomen,
+        Hotels, Kantinen und kleine Einraumbetriebe – ISO-27001-zertifiziert und
+        mit einem kleinen, schnellen Team in Deutschland und Rumänien. Unser
+        Ziel: ein durchgängiges Angebot, bei dem Kasse, mobiles Bestellen und
+        Payment nahtlos zusammenspielen – für Betriebe jeder Größe. Die Rolle Du
+        bist der Product Owner für die gesamte helloTESS!-Produktfamilie. Du
+        verantwortest helloTESS!, helloMINI! und helloTESS! Payment,
+        priorisierst das Backlog und sorgst dafür, dass Kunden die Produkte als
+        ein durchgängiges System erleben. Du arbeitest eng mit Entwicklung,
+        Support, Vertrieb, dem CTO und der Geschäftsführung zusammen. Standort
+        ist München, hybrid. Deine Aufgaben Du entwickelst Produktvision und
+        Roadmap für helloTESS!, helloMINI!, helloTESS! Payment und angrenzende
+        Produkte und stimmst sie mit der Geschäftsführung ab. Du führst das
+        Backlog, priorisierst nach Kundennutzen und Aufwand und triffst klare
+        Entscheidungen – auch wenn Vertrieb, Support und Entwicklung
+        Unterschiedliches wollen. Du sorgst dafür, dass Kasse, mobiles Bestellen
+        und Payment nahtlos zusammenspielen, und treibst Schnittstellen zu
+        Partnersystemen voran. Du formulierst Ziele und Erfolgskriterien, die
+        Entwickler setzen sie End-to-End um. Du sprichst regelmäßig mit
+        Gastronomen, Hoteliers und Kantinenbetreibern und holst Feedback aus
+        Support und Vertrieb ein. Du planst Releases gemeinsam mit der
+        Entwicklung und sorgst für verständliche Release Notes für Kunden und
+        Partner. Du beobachtest Markt und Mitbewerber, bewertest Ideen nach
+        Umsatzwirkung und Aufwand (ICE, Business Case) und erarbeitet mit dem
+        Vertrieb an Positionierung, Paketen und Payment-Anteil Du behältst
+        regulatorische Anforderungen im Blick, die für Kassensysteme gelten (z.
+        B. KassenSichV/TSE, DSFinV-K, Fiskalisierung in Europa, Datenschutz,
+        Cyber Resilience Act). Du misst, ob Features wirken, und leitest daraus
+        die nächsten Schritte ab. Was du mitbringst Mindestens 3 Jahre Erfahrung
+        als Product Owner oder Product Manager für B2B-Software, idealerweise
+        SaaS. Erfahrung mit einer Produktfamilie aus mehreren Modulen oder Apps.
+        Gutes technisches Verständnis: Du verstehst APIs, Schnittstellen und
+        Datenmodelle gut genug, um mit Entwicklern auf Augenhöhe zu sprechen.
+        Sicherer Umgang mit agilen Methoden (Scrum oder Kanban) und Tools wie
+        Linear oder Jira. Die Fähigkeit, Nein zu sagen und Entscheidungen
+        nachvollziehbar zu begründen. Sehr gutes Deutsch und gutes Englisch, da
+        wir auch mit Kollegen in Rumänien arbeiten. Ein Plus: Erfahrung in
+        Gastronomie, Hotellerie, Kassensystemen oder Payment. Was wir bieten
+        Echte Gestaltungsfreiheit: Du prägst die Produktstrategie von helloTESS!
+        maßgeblich mit. Direkte Wege zur Geschäftsführung und Zugang zu
+        Fachwissen im Everfield-Netzwerk. Ein Produkt, das täglich in echten
+        Betrieben läuft – vom Kantinenbetrieb bis zur Systemgastronomie. Ein
+        modernes Entwicklungsumfeld, in dem KI-Werkzeuge selbstverständlich zum
+        Alltag gehören. Hybrides Arbeiten in München, flexible Arbeitszeiten.
+        Find Jobs in Germany on Arbeitnow"
+      job_types:
+        - Full Time
+      remote: false
+      score: 86
+      skill_hits: 4
+      bucket_id: pm_product
+      fetched_at: 2026-12-31T22:47:32.384Z
+      pulled_at: 2026-12-31T22:47:32.384Z
+      stale_days: 0
+      is_stale: false
+    - source: arbeitnow
+      source_note: ""
+      company: Quantum-Systems GmbH
+      title: Product Manager MISSION AIRCRAFT (m/f/d)
+      location: Gilching, Bayern, Germany
+      url: https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/product-manager-mission-aircraft-gilching-425894
+      updated_at: 1798741892
+      description: "About the role: As Product Manager Mission Aircraft, you will own
+        the product strategy, roadmap and lifecycle of our military
+        multi-mission aircraft. The aircraft is designed as an optionally
+        piloted platform combining manned and unmanned operations with modular
+        mission capabilities for applications such as Counter-UxS, ISR, maritime
+        and border patrol, training and manned-unmanned teaming. You will work
+        at the intersection of customer needs, operational requirements,
+        engineering feasibility and commercial viability. In close collaboration
+        with Engineering, Operations, Sales, Product Marketing and other
+        stakeholders, you will translate complex mission needs into clear
+        product priorities and an executable roadmap. This end-to-end ownership,
+        from customer discovery and product strategy through delivery and
+        lifecycle development, is consistent with Quantum Systems' current
+        Product Management model What is your Day to Day Mission: Own the
+        product strategy and roadmap for the Mission Aircraft, translating
+        market, customer and operational requirements into clear product
+        priorities and measurable outcomes. Drive customer and market discovery
+        by engaging with end users, governmental customers, Sales and Solutions
+        teams to understand operational challenges, mission scenarios and
+        capability gaps. Shape the multi-mission capability roadmap across
+        relevant applications such as Counter-UxS, ISR, maritime and border
+        patrol, training and manned-unmanned teaming. Drive payload and
+        mission-system integration such as radar, EO/IR, SIGINT, communications
+        and other mission-specific payloads. Lead product trade-off decisions
+        across performance, payload, endurance, platform constraints, cost,
+        risk, certification and time-to-market. Own product readiness and
+        lifecycle decisions, defining acceptance criteria and supporting
+        validation, release readiness, market introduction and continuous
+        product improvement. Create cross-functional alignment across
+        Engineering, Operations, Programs, Sales, Product Marketing and external
+        technology partners, clearly communicating priorities, dependencies,
+        risks and roadmap decisions. What you bring to the team: You have a
+        degree in Aerospace Engineering, Systems Engineering, Mechanical
+        Engineering, Electrical Engineering, Industrial Engineering or a
+        comparable technical field. You have several years of experience in
+        technical Product Management, Systems Engineering or product development
+        within aerospace, defence, UAS, aviation or another complex
+        hardware-software environment. You have experience taking technically
+        complex products or capabilities from customer need and concept through
+        development, validation and market or operational deployment. You have a
+        strong technical understanding and are comfortable working across
+        aircraft systems, hardware, software, sensors, communications and
+        mission-system integration. You have strong commercial judgement and can
+        balance customer value, operational utility, technical feasibility,
+        cost, schedule and product scalability. Ideally, you have experience
+        with military aviation, UAS, ISR, Counter-UAS, mission systems, payload
+        integration or manned-unmanned teaming. You are comfortable making
+        decisions in a fast-moving environment with incomplete information and
+        can bring structure and clarity to complex stakeholder discussions.
+        Communicating in English comes naturally to you; German is a plus.
+        Similar current Quantum Systems Product Manager roles require fluent
+        English and treat German as advantageous. Why Quantum-Systems: We
+        believe in the power of combined efforts: straightforward tech expertise
+        paired with a customer-centric focus. We are industry pioneers who are
+        ambitious, bold, and visionary. We push limits, think outside-the-box
+        and strive for technological excellence to shape the future of aerial
+        data. We promise to be your runway for individual and professional
+        growth. Our benefits: Company pension scheme: We support you so that you
+        can already make provisions for later. Flexible working hours: With
+        trust-based working hours, you are not only responsible for your working
+        hours, but also for your work-life balance. Mobile Work: If things get a
+        little busy in the office, you have the option to work remotely one
+        flexible day per week to create the right balance. Stay active: With
+        EGYM Wellpass, you get access to thousands of fitness and sports
+        facilities — and of course, we subsidize the membership. Bike-Leasing:
+        We support you in staying environmentally mobile and healthy. Corporate
+        Benefits: Your opportunity for attractive offers and discounts from
+        well-known suppliers and brands, e.g. Adidas, Apple, Expedia. Employee
+        events: We not only want to grow together, but also celebrate our
+        successes together. Lunch-Card: Be powerful with delicious energy, daily
+        lunch budget is sponsored. Company Shuttle: Enjoy our convenient shuttle
+        service that picks you up from Laim in Munich and brings you to our
+        location, with return trips at the end of the workday. About us: Quantum
+        Systems is a leading European deep-tech company for unmanned systems
+        across air, land and maritime domains. We develop and scale integrated
+        hardware, software and AI-powered solutions for mission-critical
+        operations. By combining autonomous platforms with intelligent software
+        and AI, Quantum Systems enables customers to operate, understand and act
+        across domains. Our commitment: We are an open-minded company that not
+        only values diversity, but actively promotes it. Regardless of gender,
+        age, ethnic origin, religion, sexual orientation or disability, we
+        firmly believe that the diversity of our employees is an essential part
+        of our success. At our company, every voice is heard and every
+        perspective is valued. We believe that our differences enrich us and
+        help us to find creative solutions and generate innovative ideas. We
+        pride ourselves on creating an inclusive work environment where all
+        employees can reach their full potential. Find more English Speaking
+        Jobs in Germany on Arbeitnow"
+      job_types:
+        - Mid
+        - fulltime permanent
+      remote: false
+      score: 84
+      skill_hits: 3
+      bucket_id: pm_product
+      fetched_at: 2026-12-31T22:47:32.384Z
+      pulled_at: 2026-12-31T22:47:32.384Z
+      stale_days: 0
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Technical Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/technical-product-manager
+      updated_at: 2026-07-30 15:08:53 UTC
+      description: "OVERVIEW TransPerfect helps the world's leading brands thrive in
+        the global marketplace by offering a full range of solutions to ensure
+        the success of digital and mobile initiatives. Working in 170+
+        languages, our services include website and software localization, QA
+        and testing, international SEO/SEM, customer service and call center
+        solutions, multicultural marketing, multimedia services, and more.
+        RESPOSIBILITES: TransPerfect is seeking a Technical Product Manager to
+        manage and own the product lifecycle for integration frameworks for CMS
+        &amp; e-commerce systems. This position will work with internal
+        development and QA teams and vendor partners to build integrations into
+        GlobalLink - our flagship cloud-based translation management platform.
+        We are looking for forward-thinking professionals who are more
+        interested in how things could become and who can thrive in an evolving
+        and fast-paced environment. Manage the entire product life cycle which
+        includes: Manage professional services engagements and prepare SOWs for
+        all existing customers Explore product functionality and recommend best
+        strategy to integrate Evaluate APIs and GraphQL endpoints and devise an
+        integration approach Individually carry out product deliveries from
+        inception to product roll out Design/create detailed technical
+        specifications for functional requirements Closely monitor development
+        and QA progress for ontime deliverables Do active review of test
+        strategy Planning continuous upgrades for new features Collaborate with
+        multiple teams in multiple time zones including product managers,
+        engineers, solutions engineers, QA and customers for product strategy
+        &amp; roadmap. Participate in UI/UX design. Review Documentation updates
+        Analyze application logs and debug technical issues to identify root
+        causes in collaboration with engineering teams Perform competitor
+        analysis and benchmarks and ensure that your product is always ahead of
+        the curve"
+      score: 80
+      skill_hits: 2
+      bucket_id: pm_product
+      fetched_at: 2026-12-31T22:47:32.384Z
+      pulled_at: 2026-12-31T22:47:32.384Z
+      stale_days: 0
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: Consultport
+      title: (Senior) Product Manager, AI-first (m/w/d), Berlin on-site
+      location: Berlin, Berlin, Germany, Berlin, Germany
+      url: https://consultport.recruitee.com/o/senior-product-manager-ai-first-mwd-berlin-on-site
+      updated_at: 2026-11-18 09:28:53 UTC
+      description: "Consultport is the leading digital platform that connects some of
+        the world’s most iconic brands with world-class consultants and digital
+        experts. We’re scaling hard, and we are looking for a PM obsessed with
+        three things: building a beloved product, product-led growth, and acting
+        AI-first . This role is not about babysitting a roadmap but turning the
+        product itself into our best sales channel: removing friction, driving
+        activation, and making users fall in love before they even talk to
+        sales."
+      score: 74
+      skill_hits: 1
+      bucket_id: pm_product
+      fetched_at: 2026-12-31T22:47:32.384Z
+      pulled_at: 2026-12-31T22:47:32.384Z
+      stale_days: 0
+      is_stale: false
+    - source: arbeitnow
+      source_note: ""
+      company: Qonto
+      title: Staff Product Manager - Accounting Europe - German speaking 🇩🇪
+      location: Berlin, Germany
+      url: https://www.arbeitnow.com/jobs/companies/qonto/staff-product-manager-accounting-europe-german-speaking-berlin-16395
+      updated_at: 1798731614
+      description: "[OUR MISSION AND CUSTOMERS] We are creating the freedom for SMEs
+        to succeed by delivering Europe's leading finance workspace with banking
+        at its core, augmented by financial tools. We are proud to be rated 4.8
+        on Trustpilot, based on 60,000 reviews. Our culture puts customer
+        satisfaction at the core of what we do (more about our culture here ).
+        [OUR JOURNEY] Founded in 2016 and launched in 2017 by Alexandre and
+        Steve , Qonto has grown to 1,700 Qontoers serving over 750,000 customers
+        across 8 European countries. We have been profitable since 2023, and we
+        are just getting started. [OUR BELIEFS] We hire for skills and
+        potential. With 80+ nationalities, 45% women, and 56% of women in our
+        leadership team, diversity isn't a program; It's who we are. We've built
+        a discrimination-free hiring process because the best teams are built on
+        merit. [AI AT QONTO] AI is deeply embedded in how we work ( here ) -
+        Every Qontoer gets unlimited access to the best AI tools. We want people
+        who experiment without waiting for permission, push AI beyond the
+        obvious, know when to trust it, and when to question it. Join us as
+        Staff Product Manager, Accounting Europe to make accounting simple for
+        SMEs and accountants, whatever their setup. You'll start with Germany,
+        then take what works to other European markets, under the guidance of
+        Paul Mourot , our Head of Product for Accounting. ➡️ What you'll do Fix
+        a broken experience: You'll build an accounting page that surfaces our
+        existing building blocks and integrations, starting with Connect. Live
+        with our customers: You'll spend your time with SMEs, accountants and
+        tax advisors to understand their habits and needs. Assemble before you
+        build: You'll combine existing building blocks to deliver value fast,
+        and shape what we build next. Define the long-term vision: You'll set
+        the product direction for accounting in Germany, using AI to prototype
+        and test ideas early. Scale across Europe: You'll adapt the offer to
+        each market and to every segment, from small businesses to SMEs and
+        accountants. ➡️ What we're looking for German fluency: You speak German
+        natively and have strong English, so you can work with local customers
+        and Qonto's European teams. Customer obsession: You learn by talking to
+        users, and you turn what you hear into product decisions. Proven scale:
+        You've taken a product from 0 to 1 or significantly scaled it, and you
+        think in outcomes, not features. Systems thinking: You can see which
+        existing pieces to reuse and which to build, then make the trade-offs.
+        AI-native workflow: You use AI to speed up research, specs and
+        prototyping, and you see it as a product lever. ➡️ What we can offer you
+        Local expertise on tap: Tax advisors who know the German market will
+        support you, so you don't need to be an accountant. A head start: You
+        start with a live tax advisor marketplace and a proven French
+        bookkeeping engine. Real scope: You own accounting for every European
+        market outside France, across segments. Autonomy and AI tools: Your
+        squad owns its roadmap and ships without red tape, with unlimited access
+        to the best AI tools. ➡️ Your future manager You'll report to Paul
+        Mourot , Head of Product for Accounting, who gives his PMs real
+        ownership. Paul was CPO and co-founder at Semana, Head of Product at BCG
+        Digital Ventures, and CPO at Tiime, an accounting-tech platform. He
+        joined Qonto in 2025 to build the accounting product line, and he hires
+        great people, gives them support, context and autonomy. [DIVERSITY] At
+        Qonto, we understand that true diversity isn’t just about ticking boxes
+        on a hiring checklist. Apply regardless of the boxes you tick - who
+        knows? You may have the missing piece of the puzzle we’ve been searching
+        for all along. [HIRING PROCESS DURATION] On average, our hiring process
+        lasts 20 working days. More information on our candidate journey here
+        [DATA RETENTION] By applying, you agree that Qonto processes your
+        personal data to assess your application. Your data is kept for up to 2
+        years in our candidate pool. Read our Privacy Notice for full details.
+        🔒 Your security matters to us Recruitment scams are on the rise. Qonto
+        will never work with third-party platforms or agencies that request
+        payment from candidates. If you receive a suspicious message claiming to
+        be from Qonto, please report it to Find Jobs in Germany on Arbeitnow"
+      job_types:
+        - Full Time
+      remote: false
+      score: 74
+      skill_hits: 1
+      bucket_id: pm_product
+      fetched_at: 2026-12-31T22:47:32.384Z
+      pulled_at: 2026-12-31T22:47:32.384Z
+      stale_days: 0
+      is_stale: false
     - source: recruitee
       source_note: ""
       company: TransPerfect
@@ -404,7 +803,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-29T01:12:38.554Z
       pulled_at: 2026-12-29T01:12:38.554Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -438,7 +837,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-29T01:12:38.554Z
       pulled_at: 2026-12-29T01:12:38.554Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -481,7 +880,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-29T01:12:38.554Z
       pulled_at: 2026-12-29T01:12:38.554Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -503,7 +902,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-29T01:12:38.554Z
       pulled_at: 2026-12-29T01:12:38.554Z
-      stale_days: 1
+      stale_days: 2
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -551,7 +950,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-27T21:33:29.382Z
       pulled_at: 2026-12-27T21:33:29.382Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -585,7 +984,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-27T21:33:29.382Z
       pulled_at: 2026-12-27T21:33:29.382Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -628,7 +1027,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-27T21:33:29.382Z
       pulled_at: 2026-12-27T21:33:29.382Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -650,7 +1049,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-27T21:33:29.382Z
       pulled_at: 2026-12-27T21:33:29.382Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -719,7 +1118,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-27T21:33:29.382Z
       pulled_at: 2026-12-27T21:33:29.382Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -767,7 +1166,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-26T21:02:57.462Z
       pulled_at: 2026-12-26T21:02:57.462Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -801,7 +1200,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-26T21:02:57.462Z
       pulled_at: 2026-12-26T21:02:57.462Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -844,7 +1243,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-26T21:02:57.462Z
       pulled_at: 2026-12-26T21:02:57.462Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: jobicy
       source_note: ""
@@ -913,7 +1312,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-26T21:02:57.462Z
       pulled_at: 2026-12-26T21:02:57.462Z
-      stale_days: 4
+      stale_days: 5
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -935,153 +1334,6 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-26T21:02:57.462Z
       pulled_at: 2026-12-26T21:02:57.462Z
-      stale_days: 4
-      is_stale: false
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Associate Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/associate-product-manager
-      updated_at: 2026-08-05 06:02:31 UTC
-      description: OVERVIEW TransPerfect helps organizations navigate the global
-        marketplace. It remains founder-led – and has striven to maintain the
-        ethos and drive that led them to grow organically year-on-year for the
-        past 30 years. Starting in an NYU dorm room in the early 1990s,
-        TransPerfect is today recognized as the largest translation and language
-        services company in the world with thousands of employees located in
-        100+ offices around the world – and over $1 billion in revenue in 2023.
-        &nbsp; The TransPerfect TechOps team has been a vital part of the
-        company’s success since its formation 10 years ago – delivering
-        technology and services that have drastically simplified the lives of
-        our clients and colleagues – from workflow improvements for colleagues,
-        to core services that form the basis of the company’s GlobalLink
-        platform, to creating scalable client interfaces that allow novice users
-        to navigate complex ecosystems. DESCRIPTION
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Work closely with the Product
-        Manager to align on product strategy and roadmap
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support the product roadmap that
-        meets user needs and corporate goals
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write detailed user stories and
-        acceptance criteria ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Prioritize and
-        groom the product backlog ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support
-        the product lifecycle from planning to release
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Participate in daily/weekly
-        (agile/scrum) software development process meetings
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support delivery schedules and
-        coordinate across cross-functional teams comprised of product, design,
-        development and QA, to deliver functional solutions
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Communicate daily with the
-        cross-functional team to clarify any questions and remove roadblocks
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support and evaluate product
-        progress at each stage of the software development process
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perform any other special tasks
-        that are deemed appropriate for this role as assigned by the
-        manager/supervisor
-      score: 92
-      skill_hits: 5
-      bucket_id: pm_product
-      fetched_at: 2026-12-25T22:03:09.243Z
-      pulled_at: 2026-12-25T22:03:09.243Z
-      stale_days: 5
-      is_stale: false
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Associate Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/associate-product-manager-1
-      updated_at: 2026-07-30 23:25:59 UTC
-      description: OVERVIEW
-        TransPerfect&nbsp;helps&nbsp;organizations&nbsp;navigate&nbsp;the&nbsp;global&nbsp;marketplace.&nbsp;It&nbsp;remains&nbsp;founder-led&nbsp;–&nbsp;and&nbsp;has&nbsp;striven&nbsp;to&nbsp;maintain&nbsp;the&nbsp;ethos&nbsp;and&nbsp;drive&nbsp;that&nbsp;led&nbsp;them&nbsp;to&nbsp;grow&nbsp;organically&nbsp;year-on-year&nbsp;for&nbsp;the&nbsp;past&nbsp;30&nbsp;years.&nbsp;Starting&nbsp;in&nbsp;an&nbsp;NYU&nbsp;dorm&nbsp;room&nbsp;in&nbsp;the&nbsp;early&nbsp;1990s,&nbsp;TransPerfect&nbsp;is&nbsp;today&nbsp;recognized&nbsp;as&nbsp;the&nbsp;largest&nbsp;translation&nbsp;and&nbsp;language&nbsp;services&nbsp;company&nbsp;in&nbsp;the&nbsp;world&nbsp;with&nbsp;thousands&nbsp;of&nbsp;employees&nbsp;located&nbsp;in&nbsp;100+&nbsp;offices&nbsp;around&nbsp;the&nbsp;world&nbsp;–&nbsp;and&nbsp;over&nbsp;$1&nbsp;billion&nbsp;in&nbsp;revenue&nbsp;in&nbsp;2023.
-        The&nbsp;TransPerfect&nbsp;TechOps&nbsp;team&nbsp;has&nbsp;been&nbsp;a&nbsp;vital&nbsp;part&nbsp;of&nbsp;the&nbsp;company’s&nbsp;success&nbsp;since&nbsp;its&nbsp;formation&nbsp;10&nbsp;years&nbsp;ago&nbsp;–&nbsp;delivering&nbsp;technology&nbsp;and&nbsp;services&nbsp;that&nbsp;have&nbsp;drastically&nbsp;simplified&nbsp;the&nbsp;lives&nbsp;of&nbsp;our&nbsp;clients&nbsp;and&nbsp;colleagues&nbsp;–&nbsp;from&nbsp;workflow&nbsp;improvements&nbsp;for&nbsp;colleagues,&nbsp;to&nbsp;core&nbsp;services&nbsp;that&nbsp;form&nbsp;the&nbsp;basis&nbsp;of&nbsp;the&nbsp;company’s&nbsp;GlobalLink&nbsp;platform,&nbsp;to&nbsp;creating&nbsp;scalable&nbsp;client&nbsp;interfaces&nbsp;that&nbsp;allow&nbsp;novice&nbsp;users&nbsp;to&nbsp;navigate&nbsp;complex&nbsp;ecosystems.
-        DESCRIPTION
-        Work&nbsp;closely&nbsp;with&nbsp;the&nbsp;Product&nbsp;Manager&nbsp;to&nbsp;align&nbsp;on&nbsp;product&nbsp;strategy&nbsp;and&nbsp;roadmap
-        Support&nbsp;the&nbsp;product&nbsp;roadmap&nbsp;that&nbsp;meets&nbsp;user&nbsp;needs&nbsp;and&nbsp;corporate&nbsp;goals
-        Write&nbsp;detailed&nbsp;user&nbsp;stories&nbsp;and&nbsp;acceptance&nbsp;criteria
-        Prioritize&nbsp;and&nbsp;groom&nbsp;the&nbsp;product&nbsp;backlog
-        Support&nbsp;the&nbsp;product&nbsp;lifecycle&nbsp;from&nbsp;planning&nbsp;to&nbsp;release
-        Participate&nbsp;in&nbsp;daily/weekly&nbsp;(agile/scrum)&nbsp;software&nbsp;development&nbsp;process&nbsp;meetings
-        Support&nbsp;delivery&nbsp;schedules&nbsp;and&nbsp;coordinate&nbsp;across&nbsp;cross-functional&nbsp;teams&nbsp;comprised&nbsp;of&nbsp;product,&nbsp;design,&nbsp;development&nbsp;and&nbsp;QA,&nbsp;to&nbsp;deliver&nbsp;functional&nbsp;solutions
-        Communicate&nbsp;daily&nbsp;with&nbsp;the&nbsp;cross-functional&nbsp;team&nbsp;to&nbsp;clarify&nbsp;any&nbsp;questions&nbsp;and&nbsp;remove&nbsp;roadblocks
-        Support&nbsp;and&nbsp;evaluate&nbsp;product&nbsp;progress&nbsp;at&nbsp;each&nbsp;stage&nbsp;of&nbsp;the&nbsp;software&nbsp;development&nbsp;process
-        Perform&nbsp;any&nbsp;other&nbsp;special&nbsp;tasks&nbsp;that&nbsp;are&nbsp;deemed&nbsp;appropriate&nbsp;for&nbsp;this&nbsp;role&nbsp;as&nbsp;assigned&nbsp;by&nbsp;the&nbsp;manager/supervisor
-        REQUIRED&nbsp;SKILLS
-        Minimum&nbsp;Bachelor’s&nbsp;degree&nbsp;or&nbsp;its&nbsp;equivalent
-        1-2&nbsp;years&nbsp;of&nbsp;related&nbsp;experience&nbsp;in&nbsp;working&nbsp;in&nbsp;an&nbsp;agile&nbsp;development&nbsp;environment
-        A&nbsp;solid&nbsp;working&nbsp;knowledge&nbsp;of&nbsp;the&nbsp;product&nbsp;management&nbsp;lifecycle&nbsp;and&nbsp;an&nbsp;understanding&nbsp;of&nbsp;the&nbsp;tenets&nbsp;of&nbsp;software&nbsp;development&nbsp;using&nbsp;Agile&nbsp;methodologies
-        Experience&nbsp;managing&nbsp;products&nbsp;or&nbsp;projects&nbsp;using&nbsp;project&nbsp;management&nbsp;tools&nbsp;such&nbsp;as&nbsp;Jira,&nbsp;Azure&nbsp;DevOps&nbsp;Server,&nbsp;Confluence,&nbsp;Trello,&nbsp;etc.&nbsp;
-        Expert&nbsp;communication&nbsp;skills:&nbsp;ability&nbsp;to&nbsp;manage&nbsp;stakeholders’&nbsp;expectations,&nbsp;be&nbsp;prepared&nbsp;to&nbsp;justify&nbsp;delays&nbsp;or&nbsp;scope&nbsp;changes,&nbsp;and&nbsp;communicate&nbsp;technical&nbsp;information&nbsp;to&nbsp;business&nbsp;stakeholders&nbsp;in&nbsp;an&nbsp;easy&nbsp;to&nbsp;understand&nbsp;way
-      score: 90
-      skill_hits: 5
-      bucket_id: pm_product
-      fetched_at: 2026-12-25T22:03:09.243Z
-      pulled_at: 2026-12-25T22:03:09.243Z
-      stale_days: 5
-      is_stale: false
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Technical Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/technical-product-manager
-      updated_at: 2026-07-30 15:08:53 UTC
-      description: "OVERVIEW TransPerfect helps the world's leading brands thrive in
-        the global marketplace by offering a full range of solutions to ensure
-        the success of digital and mobile initiatives. Working in 170+
-        languages, our services include website and software localization, QA
-        and testing, international SEO/SEM, customer service and call center
-        solutions, multicultural marketing, multimedia services, and more.
-        RESPOSIBILITES: TransPerfect is seeking a Technical Product Manager to
-        manage and own the product lifecycle for integration frameworks for CMS
-        &amp; e-commerce systems. This position will work with internal
-        development and QA teams and vendor partners to build integrations into
-        GlobalLink - our flagship cloud-based translation management platform.
-        We are looking for forward-thinking professionals who are more
-        interested in how things could become and who can thrive in an evolving
-        and fast-paced environment. Manage the entire product life cycle which
-        includes: Manage professional services engagements and prepare SOWs for
-        all existing customers Explore product functionality and recommend best
-        strategy to integrate Evaluate APIs and GraphQL endpoints and devise an
-        integration approach Individually carry out product deliveries from
-        inception to product roll out Design/create detailed technical
-        specifications for functional requirements Closely monitor development
-        and QA progress for ontime deliverables Do active review of test
-        strategy Planning continuous upgrades for new features Collaborate with
-        multiple teams in multiple time zones including product managers,
-        engineers, solutions engineers, QA and customers for product strategy
-        &amp; roadmap. Participate in UI/UX design. Review Documentation updates
-        Analyze application logs and debug technical issues to identify root
-        causes in collaboration with engineering teams Perform competitor
-        analysis and benchmarks and ensure that your product is always ahead of
-        the curve"
-      score: 80
-      skill_hits: 2
-      bucket_id: pm_product
-      fetched_at: 2026-12-25T22:03:09.243Z
-      pulled_at: 2026-12-25T22:03:09.243Z
-      stale_days: 5
-      is_stale: false
-    - source: recruitee
-      source_note: ""
-      company: Consultport
-      title: (Senior) Product Manager, AI-first (m/w/d), Berlin on-site
-      location: Berlin, Berlin, Germany, Berlin, Germany
-      url: https://consultport.recruitee.com/o/senior-product-manager-ai-first-mwd-berlin-on-site
-      updated_at: 2026-11-18 09:28:53 UTC
-      description: "Consultport is the leading digital platform that connects some of
-        the world’s most iconic brands with world-class consultants and digital
-        experts. We’re scaling hard, and we are looking for a PM obsessed with
-        three things: building a beloved product, product-led growth, and acting
-        AI-first . This role is not about babysitting a roadmap but turning the
-        product itself into our best sales channel: removing friction, driving
-        activation, and making users fall in love before they even talk to
-        sales."
-      score: 74
-      skill_hits: 1
-      bucket_id: pm_product
-      fetched_at: 2026-12-25T22:03:09.243Z
-      pulled_at: 2026-12-25T22:03:09.243Z
       stale_days: 5
       is_stale: false
     - source: recruitee
@@ -1128,9 +1380,156 @@ buckets:
       score: 92
       skill_hits: 5
       bucket_id: pm_product
+      fetched_at: 2026-12-25T22:03:09.243Z
+      pulled_at: 2026-12-25T22:03:09.243Z
+      stale_days: 6
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Associate Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/associate-product-manager-1
+      updated_at: 2026-07-30 23:25:59 UTC
+      description: OVERVIEW
+        TransPerfect&nbsp;helps&nbsp;organizations&nbsp;navigate&nbsp;the&nbsp;global&nbsp;marketplace.&nbsp;It&nbsp;remains&nbsp;founder-led&nbsp;–&nbsp;and&nbsp;has&nbsp;striven&nbsp;to&nbsp;maintain&nbsp;the&nbsp;ethos&nbsp;and&nbsp;drive&nbsp;that&nbsp;led&nbsp;them&nbsp;to&nbsp;grow&nbsp;organically&nbsp;year-on-year&nbsp;for&nbsp;the&nbsp;past&nbsp;30&nbsp;years.&nbsp;Starting&nbsp;in&nbsp;an&nbsp;NYU&nbsp;dorm&nbsp;room&nbsp;in&nbsp;the&nbsp;early&nbsp;1990s,&nbsp;TransPerfect&nbsp;is&nbsp;today&nbsp;recognized&nbsp;as&nbsp;the&nbsp;largest&nbsp;translation&nbsp;and&nbsp;language&nbsp;services&nbsp;company&nbsp;in&nbsp;the&nbsp;world&nbsp;with&nbsp;thousands&nbsp;of&nbsp;employees&nbsp;located&nbsp;in&nbsp;100+&nbsp;offices&nbsp;around&nbsp;the&nbsp;world&nbsp;–&nbsp;and&nbsp;over&nbsp;$1&nbsp;billion&nbsp;in&nbsp;revenue&nbsp;in&nbsp;2023.
+        The&nbsp;TransPerfect&nbsp;TechOps&nbsp;team&nbsp;has&nbsp;been&nbsp;a&nbsp;vital&nbsp;part&nbsp;of&nbsp;the&nbsp;company’s&nbsp;success&nbsp;since&nbsp;its&nbsp;formation&nbsp;10&nbsp;years&nbsp;ago&nbsp;–&nbsp;delivering&nbsp;technology&nbsp;and&nbsp;services&nbsp;that&nbsp;have&nbsp;drastically&nbsp;simplified&nbsp;the&nbsp;lives&nbsp;of&nbsp;our&nbsp;clients&nbsp;and&nbsp;colleagues&nbsp;–&nbsp;from&nbsp;workflow&nbsp;improvements&nbsp;for&nbsp;colleagues,&nbsp;to&nbsp;core&nbsp;services&nbsp;that&nbsp;form&nbsp;the&nbsp;basis&nbsp;of&nbsp;the&nbsp;company’s&nbsp;GlobalLink&nbsp;platform,&nbsp;to&nbsp;creating&nbsp;scalable&nbsp;client&nbsp;interfaces&nbsp;that&nbsp;allow&nbsp;novice&nbsp;users&nbsp;to&nbsp;navigate&nbsp;complex&nbsp;ecosystems.
+        DESCRIPTION
+        Work&nbsp;closely&nbsp;with&nbsp;the&nbsp;Product&nbsp;Manager&nbsp;to&nbsp;align&nbsp;on&nbsp;product&nbsp;strategy&nbsp;and&nbsp;roadmap
+        Support&nbsp;the&nbsp;product&nbsp;roadmap&nbsp;that&nbsp;meets&nbsp;user&nbsp;needs&nbsp;and&nbsp;corporate&nbsp;goals
+        Write&nbsp;detailed&nbsp;user&nbsp;stories&nbsp;and&nbsp;acceptance&nbsp;criteria
+        Prioritize&nbsp;and&nbsp;groom&nbsp;the&nbsp;product&nbsp;backlog
+        Support&nbsp;the&nbsp;product&nbsp;lifecycle&nbsp;from&nbsp;planning&nbsp;to&nbsp;release
+        Participate&nbsp;in&nbsp;daily/weekly&nbsp;(agile/scrum)&nbsp;software&nbsp;development&nbsp;process&nbsp;meetings
+        Support&nbsp;delivery&nbsp;schedules&nbsp;and&nbsp;coordinate&nbsp;across&nbsp;cross-functional&nbsp;teams&nbsp;comprised&nbsp;of&nbsp;product,&nbsp;design,&nbsp;development&nbsp;and&nbsp;QA,&nbsp;to&nbsp;deliver&nbsp;functional&nbsp;solutions
+        Communicate&nbsp;daily&nbsp;with&nbsp;the&nbsp;cross-functional&nbsp;team&nbsp;to&nbsp;clarify&nbsp;any&nbsp;questions&nbsp;and&nbsp;remove&nbsp;roadblocks
+        Support&nbsp;and&nbsp;evaluate&nbsp;product&nbsp;progress&nbsp;at&nbsp;each&nbsp;stage&nbsp;of&nbsp;the&nbsp;software&nbsp;development&nbsp;process
+        Perform&nbsp;any&nbsp;other&nbsp;special&nbsp;tasks&nbsp;that&nbsp;are&nbsp;deemed&nbsp;appropriate&nbsp;for&nbsp;this&nbsp;role&nbsp;as&nbsp;assigned&nbsp;by&nbsp;the&nbsp;manager/supervisor
+        REQUIRED&nbsp;SKILLS
+        Minimum&nbsp;Bachelor’s&nbsp;degree&nbsp;or&nbsp;its&nbsp;equivalent
+        1-2&nbsp;years&nbsp;of&nbsp;related&nbsp;experience&nbsp;in&nbsp;working&nbsp;in&nbsp;an&nbsp;agile&nbsp;development&nbsp;environment
+        A&nbsp;solid&nbsp;working&nbsp;knowledge&nbsp;of&nbsp;the&nbsp;product&nbsp;management&nbsp;lifecycle&nbsp;and&nbsp;an&nbsp;understanding&nbsp;of&nbsp;the&nbsp;tenets&nbsp;of&nbsp;software&nbsp;development&nbsp;using&nbsp;Agile&nbsp;methodologies
+        Experience&nbsp;managing&nbsp;products&nbsp;or&nbsp;projects&nbsp;using&nbsp;project&nbsp;management&nbsp;tools&nbsp;such&nbsp;as&nbsp;Jira,&nbsp;Azure&nbsp;DevOps&nbsp;Server,&nbsp;Confluence,&nbsp;Trello,&nbsp;etc.&nbsp;
+        Expert&nbsp;communication&nbsp;skills:&nbsp;ability&nbsp;to&nbsp;manage&nbsp;stakeholders’&nbsp;expectations,&nbsp;be&nbsp;prepared&nbsp;to&nbsp;justify&nbsp;delays&nbsp;or&nbsp;scope&nbsp;changes,&nbsp;and&nbsp;communicate&nbsp;technical&nbsp;information&nbsp;to&nbsp;business&nbsp;stakeholders&nbsp;in&nbsp;an&nbsp;easy&nbsp;to&nbsp;understand&nbsp;way
+      score: 90
+      skill_hits: 5
+      bucket_id: pm_product
+      fetched_at: 2026-12-25T22:03:09.243Z
+      pulled_at: 2026-12-25T22:03:09.243Z
+      stale_days: 6
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Technical Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/technical-product-manager
+      updated_at: 2026-07-30 15:08:53 UTC
+      description: "OVERVIEW TransPerfect helps the world's leading brands thrive in
+        the global marketplace by offering a full range of solutions to ensure
+        the success of digital and mobile initiatives. Working in 170+
+        languages, our services include website and software localization, QA
+        and testing, international SEO/SEM, customer service and call center
+        solutions, multicultural marketing, multimedia services, and more.
+        RESPOSIBILITES: TransPerfect is seeking a Technical Product Manager to
+        manage and own the product lifecycle for integration frameworks for CMS
+        &amp; e-commerce systems. This position will work with internal
+        development and QA teams and vendor partners to build integrations into
+        GlobalLink - our flagship cloud-based translation management platform.
+        We are looking for forward-thinking professionals who are more
+        interested in how things could become and who can thrive in an evolving
+        and fast-paced environment. Manage the entire product life cycle which
+        includes: Manage professional services engagements and prepare SOWs for
+        all existing customers Explore product functionality and recommend best
+        strategy to integrate Evaluate APIs and GraphQL endpoints and devise an
+        integration approach Individually carry out product deliveries from
+        inception to product roll out Design/create detailed technical
+        specifications for functional requirements Closely monitor development
+        and QA progress for ontime deliverables Do active review of test
+        strategy Planning continuous upgrades for new features Collaborate with
+        multiple teams in multiple time zones including product managers,
+        engineers, solutions engineers, QA and customers for product strategy
+        &amp; roadmap. Participate in UI/UX design. Review Documentation updates
+        Analyze application logs and debug technical issues to identify root
+        causes in collaboration with engineering teams Perform competitor
+        analysis and benchmarks and ensure that your product is always ahead of
+        the curve"
+      score: 80
+      skill_hits: 2
+      bucket_id: pm_product
+      fetched_at: 2026-12-25T22:03:09.243Z
+      pulled_at: 2026-12-25T22:03:09.243Z
+      stale_days: 6
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: Consultport
+      title: (Senior) Product Manager, AI-first (m/w/d), Berlin on-site
+      location: Berlin, Berlin, Germany, Berlin, Germany
+      url: https://consultport.recruitee.com/o/senior-product-manager-ai-first-mwd-berlin-on-site
+      updated_at: 2026-11-18 09:28:53 UTC
+      description: "Consultport is the leading digital platform that connects some of
+        the world’s most iconic brands with world-class consultants and digital
+        experts. We’re scaling hard, and we are looking for a PM obsessed with
+        three things: building a beloved product, product-led growth, and acting
+        AI-first . This role is not about babysitting a roadmap but turning the
+        product itself into our best sales channel: removing friction, driving
+        activation, and making users fall in love before they even talk to
+        sales."
+      score: 74
+      skill_hits: 1
+      bucket_id: pm_product
+      fetched_at: 2026-12-25T22:03:09.243Z
+      pulled_at: 2026-12-25T22:03:09.243Z
+      stale_days: 6
+      is_stale: false
+    - source: recruitee
+      source_note: ""
+      company: TransPerfect
+      title: Associate Product Manager
+      location: Pune, Mahārāshtra, India, Pune, India
+      url: https://transperfect.com/o/associate-product-manager
+      updated_at: 2026-08-05 06:02:31 UTC
+      description: OVERVIEW TransPerfect helps organizations navigate the global
+        marketplace. It remains founder-led – and has striven to maintain the
+        ethos and drive that led them to grow organically year-on-year for the
+        past 30 years. Starting in an NYU dorm room in the early 1990s,
+        TransPerfect is today recognized as the largest translation and language
+        services company in the world with thousands of employees located in
+        100+ offices around the world – and over $1 billion in revenue in 2023.
+        &nbsp; The TransPerfect TechOps team has been a vital part of the
+        company’s success since its formation 10 years ago – delivering
+        technology and services that have drastically simplified the lives of
+        our clients and colleagues – from workflow improvements for colleagues,
+        to core services that form the basis of the company’s GlobalLink
+        platform, to creating scalable client interfaces that allow novice users
+        to navigate complex ecosystems. DESCRIPTION
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Work closely with the Product
+        Manager to align on product strategy and roadmap
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support the product roadmap that
+        meets user needs and corporate goals
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write detailed user stories and
+        acceptance criteria ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Prioritize and
+        groom the product backlog ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support
+        the product lifecycle from planning to release
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Participate in daily/weekly
+        (agile/scrum) software development process meetings
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support delivery schedules and
+        coordinate across cross-functional teams comprised of product, design,
+        development and QA, to deliver functional solutions
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Communicate daily with the
+        cross-functional team to clarify any questions and remove roadblocks
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support and evaluate product
+        progress at each stage of the software development process
+        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perform any other special tasks
+        that are deemed appropriate for this role as assigned by the
+        manager/supervisor
+      score: 92
+      skill_hits: 5
+      bucket_id: pm_product
       fetched_at: 2026-12-24T22:06:36.385Z
       pulled_at: 2026-12-24T22:06:36.385Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1164,7 +1563,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-24T22:06:36.385Z
       pulled_at: 2026-12-24T22:06:36.385Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1207,7 +1606,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-24T22:06:36.385Z
       pulled_at: 2026-12-24T22:06:36.385Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1229,7 +1628,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-24T22:06:36.385Z
       pulled_at: 2026-12-24T22:06:36.385Z
-      stale_days: 6
+      stale_days: 7
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1277,7 +1676,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-23T22:03:32.511Z
       pulled_at: 2026-12-23T22:03:32.511Z
-      stale_days: 7
+      stale_days: 8
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1311,7 +1710,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-23T22:03:32.511Z
       pulled_at: 2026-12-23T22:03:32.511Z
-      stale_days: 7
+      stale_days: 8
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1354,7 +1753,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-23T22:03:32.511Z
       pulled_at: 2026-12-23T22:03:32.511Z
-      stale_days: 7
+      stale_days: 8
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1402,7 +1801,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-22T22:16:38.865Z
       pulled_at: 2026-12-22T22:16:38.865Z
-      stale_days: 8
+      stale_days: 9
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1436,7 +1835,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-22T22:16:38.865Z
       pulled_at: 2026-12-22T22:16:38.865Z
-      stale_days: 8
+      stale_days: 9
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1479,7 +1878,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-22T22:16:38.865Z
       pulled_at: 2026-12-22T22:16:38.865Z
-      stale_days: 8
+      stale_days: 9
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1501,7 +1900,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-22T22:16:38.865Z
       pulled_at: 2026-12-22T22:16:38.865Z
-      stale_days: 8
+      stale_days: 9
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1696,7 +2095,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-20T20:39:14.450Z
       pulled_at: 2026-12-20T20:39:14.450Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1730,7 +2129,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-20T20:39:14.450Z
       pulled_at: 2026-12-20T20:39:14.450Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1773,7 +2172,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-20T20:39:14.450Z
       pulled_at: 2026-12-20T20:39:14.450Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -1975,7 +2374,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-20T20:39:14.450Z
       pulled_at: 2026-12-20T20:39:14.450Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -1997,7 +2396,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-20T20:39:14.450Z
       pulled_at: 2026-12-20T20:39:14.450Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2045,7 +2444,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-19T20:26:08.005Z
       pulled_at: 2026-12-19T20:26:08.005Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2079,7 +2478,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-19T20:26:08.005Z
       pulled_at: 2026-12-19T20:26:08.005Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2122,7 +2521,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-19T20:26:08.005Z
       pulled_at: 2026-12-19T20:26:08.005Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -2247,7 +2646,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-19T20:26:08.005Z
       pulled_at: 2026-12-19T20:26:08.005Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -2331,7 +2730,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-19T20:26:08.005Z
       pulled_at: 2026-12-19T20:26:08.005Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -2428,7 +2827,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-19T20:26:08.005Z
       pulled_at: 2026-12-19T20:26:08.005Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2450,7 +2849,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-19T20:26:08.005Z
       pulled_at: 2026-12-19T20:26:08.005Z
-      stale_days: 11
+      stale_days: 12
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2498,7 +2897,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-18T21:17:08.743Z
       pulled_at: 2026-12-18T21:17:08.743Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2532,7 +2931,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-18T21:17:08.743Z
       pulled_at: 2026-12-18T21:17:08.743Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2575,7 +2974,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-18T21:17:08.743Z
       pulled_at: 2026-12-18T21:17:08.743Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2597,7 +2996,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-18T21:17:08.743Z
       pulled_at: 2026-12-18T21:17:08.743Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -2753,7 +3152,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-18T21:17:08.743Z
       pulled_at: 2026-12-18T21:17:08.743Z
-      stale_days: 12
+      stale_days: 13
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2801,7 +3200,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-17T21:25:13.147Z
       pulled_at: 2026-12-17T21:25:13.147Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2835,7 +3234,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-17T21:25:13.147Z
       pulled_at: 2026-12-17T21:25:13.147Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2878,7 +3277,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-17T21:25:13.147Z
       pulled_at: 2026-12-17T21:25:13.147Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -2900,7 +3299,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-17T21:25:13.147Z
       pulled_at: 2026-12-17T21:25:13.147Z
-      stale_days: 13
+      stale_days: 14
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3617,7 +4016,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-16T08:08:11.833Z
       pulled_at: 2026-12-16T08:08:11.833Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3651,7 +4050,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-16T08:08:11.833Z
       pulled_at: 2026-12-16T08:08:11.833Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3694,7 +4093,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-16T08:08:11.833Z
       pulled_at: 2026-12-16T08:08:11.833Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -3805,7 +4204,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-16T08:08:11.833Z
       pulled_at: 2026-12-16T08:08:11.833Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -3899,7 +4298,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-16T08:08:11.833Z
       pulled_at: 2026-12-16T08:08:11.833Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -3921,7 +4320,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-16T08:08:11.833Z
       pulled_at: 2026-12-16T08:08:11.833Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -4037,7 +4436,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-16T08:08:11.833Z
       pulled_at: 2026-12-16T08:08:11.833Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -4089,7 +4488,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-16T08:08:11.833Z
       pulled_at: 2026-12-16T08:08:11.833Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -4141,7 +4540,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-16T08:08:11.833Z
       pulled_at: 2026-12-16T08:08:11.833Z
-      stale_days: 14
+      stale_days: 15
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4189,7 +4588,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-15T13:24:14.421Z
       pulled_at: 2026-12-15T13:24:14.421Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4223,7 +4622,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-15T13:24:14.421Z
       pulled_at: 2026-12-15T13:24:14.421Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4266,7 +4665,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-15T13:24:14.421Z
       pulled_at: 2026-12-15T13:24:14.421Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4288,7 +4687,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-15T13:24:14.421Z
       pulled_at: 2026-12-15T13:24:14.421Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -4370,7 +4769,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-15T13:24:14.421Z
       pulled_at: 2026-12-15T13:24:14.421Z
-      stale_days: 15
+      stale_days: 16
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4418,7 +4817,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-14T07:08:11.774Z
       pulled_at: 2026-12-14T07:08:11.774Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -4452,7 +4851,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-14T07:08:11.774Z
       pulled_at: 2026-12-14T07:08:11.774Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: jobicy
       source_note: ""
@@ -4638,7 +5037,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-14T07:08:11.774Z
       pulled_at: 2026-12-14T07:08:11.774Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -4975,7 +5374,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-14T07:08:11.774Z
       pulled_at: 2026-12-14T07:08:11.774Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5018,7 +5417,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-14T07:08:11.774Z
       pulled_at: 2026-12-14T07:08:11.774Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5040,7 +5439,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-14T07:08:11.774Z
       pulled_at: 2026-12-14T07:08:11.774Z
-      stale_days: 16
+      stale_days: 17
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5088,7 +5487,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-13T06:59:03.965Z
       pulled_at: 2026-12-13T06:59:03.965Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5122,7 +5521,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-13T06:59:03.965Z
       pulled_at: 2026-12-13T06:59:03.965Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -5560,7 +5959,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-13T06:59:03.965Z
       pulled_at: 2026-12-13T06:59:03.965Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5603,7 +6002,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-13T06:59:03.965Z
       pulled_at: 2026-12-13T06:59:03.965Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5625,7 +6024,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-13T06:59:03.965Z
       pulled_at: 2026-12-13T06:59:03.965Z
-      stale_days: 17
+      stale_days: 18
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5673,7 +6072,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-12T08:54:25.491Z
       pulled_at: 2026-12-12T08:54:25.491Z
-      stale_days: 18
+      stale_days: 19
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5707,7 +6106,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-12T08:54:25.491Z
       pulled_at: 2026-12-12T08:54:25.491Z
-      stale_days: 18
+      stale_days: 19
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -5897,7 +6296,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-12T08:54:25.491Z
       pulled_at: 2026-12-12T08:54:25.491Z
-      stale_days: 18
+      stale_days: 19
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5940,7 +6339,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-12T08:54:25.491Z
       pulled_at: 2026-12-12T08:54:25.491Z
-      stale_days: 18
+      stale_days: 19
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -5962,7 +6361,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-12T08:54:25.491Z
       pulled_at: 2026-12-12T08:54:25.491Z
-      stale_days: 18
+      stale_days: 19
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -6084,7 +6483,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-12T08:54:25.491Z
       pulled_at: 2026-12-12T08:54:25.491Z
-      stale_days: 18
+      stale_days: 19
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -6132,7 +6531,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-11T08:37:24.072Z
       pulled_at: 2026-12-11T08:37:24.072Z
-      stale_days: 19
+      stale_days: 20
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -6166,7 +6565,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-11T08:37:24.072Z
       pulled_at: 2026-12-11T08:37:24.072Z
-      stale_days: 19
+      stale_days: 20
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -6660,7 +7059,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-11T08:37:24.072Z
       pulled_at: 2026-12-11T08:37:24.072Z
-      stale_days: 19
+      stale_days: 20
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -6703,7 +7102,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-11T08:37:24.072Z
       pulled_at: 2026-12-11T08:37:24.072Z
-      stale_days: 19
+      stale_days: 20
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -6777,7 +7176,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-11T08:37:24.072Z
       pulled_at: 2026-12-11T08:37:24.072Z
-      stale_days: 19
+      stale_days: 20
       is_stale: false
     - source: recruitee
       source_note: ""
@@ -6825,8 +7224,8 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-10T07:02:19.706Z
       pulled_at: 2026-12-10T07:02:19.706Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: recruitee
       source_note: ""
       company: TransPerfect
@@ -6859,8 +7258,8 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-10T07:02:19.706Z
       pulled_at: 2026-12-10T07:02:19.706Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: recruitee
       source_note: ""
       company: TransPerfect
@@ -6902,8 +7301,8 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-10T07:02:19.706Z
       pulled_at: 2026-12-10T07:02:19.706Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: recruitee
       source_note: ""
       company: Consultport
@@ -6924,8 +7323,8 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-10T07:02:19.706Z
       pulled_at: 2026-12-10T07:02:19.706Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: recruitee
       source_note: ""
       company: TransPerfect
@@ -6972,7 +7371,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-09T02:50:23.392Z
       pulled_at: 2026-12-09T02:50:23.392Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -7006,7 +7405,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-09T02:50:23.392Z
       pulled_at: 2026-12-09T02:50:23.392Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -7093,7 +7492,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-09T02:50:23.392Z
       pulled_at: 2026-12-09T02:50:23.392Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -7189,7 +7588,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-09T02:50:23.392Z
       pulled_at: 2026-12-09T02:50:23.392Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -7310,7 +7709,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-09T02:50:23.392Z
       pulled_at: 2026-12-09T02:50:23.392Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -7353,7 +7752,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-09T02:50:23.392Z
       pulled_at: 2026-12-09T02:50:23.392Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -7375,7 +7774,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-09T02:50:23.392Z
       pulled_at: 2026-12-09T02:50:23.392Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -7451,7 +7850,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-09T02:50:23.392Z
       pulled_at: 2026-12-09T02:50:23.392Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -7499,7 +7898,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-08T05:45:31.115Z
       pulled_at: 2026-12-08T05:45:31.115Z
-      stale_days: 22
+      stale_days: 23
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -7533,7 +7932,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-08T05:45:31.115Z
       pulled_at: 2026-12-08T05:45:31.115Z
-      stale_days: 22
+      stale_days: 23
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -7576,7 +7975,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-08T05:45:31.115Z
       pulled_at: 2026-12-08T05:45:31.115Z
-      stale_days: 22
+      stale_days: 23
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -7612,7 +8011,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-08T05:45:31.115Z
       pulled_at: 2026-12-08T05:45:31.115Z
-      stale_days: 22
+      stale_days: 23
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -7722,7 +8121,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-08T05:45:31.115Z
       pulled_at: 2026-12-08T05:45:31.115Z
-      stale_days: 22
+      stale_days: 23
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -7744,7 +8143,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-08T05:45:31.115Z
       pulled_at: 2026-12-08T05:45:31.115Z
-      stale_days: 22
+      stale_days: 23
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -8560,7 +8959,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -8594,7 +8993,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -8637,7 +9036,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -8708,7 +9107,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: jobicy
       source_note: ""
@@ -8860,7 +9259,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -8929,7 +9328,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -8951,7 +9350,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -9053,7 +9452,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-03T18:56:54.937Z
       pulled_at: 2026-12-03T18:56:54.937Z
-      stale_days: 27
+      stale_days: 28
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -9101,7 +9500,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-02T14:32:02.004Z
       pulled_at: 2026-12-02T14:32:02.004Z
-      stale_days: 28
+      stale_days: 29
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -9135,7 +9534,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-02T14:32:02.004Z
       pulled_at: 2026-12-02T14:32:02.004Z
-      stale_days: 28
+      stale_days: 29
       is_stale: true
     - source: arbeitnow
       source_note: ""
@@ -9240,7 +9639,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-02T14:32:02.004Z
       pulled_at: 2026-12-02T14:32:02.004Z
-      stale_days: 28
+      stale_days: 29
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -9283,7 +9682,7 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-02T14:32:02.004Z
       pulled_at: 2026-12-02T14:32:02.004Z
-      stale_days: 28
+      stale_days: 29
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -9305,674 +9704,6 @@ buckets:
       bucket_id: pm_product
       fetched_at: 2026-12-02T14:32:02.004Z
       pulled_at: 2026-12-02T14:32:02.004Z
-      stale_days: 28
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Associate Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/associate-product-manager
-      updated_at: 2026-08-05 06:02:31 UTC
-      description: OVERVIEW TransPerfect helps organizations navigate the global
-        marketplace. It remains founder-led – and has striven to maintain the
-        ethos and drive that led them to grow organically year-on-year for the
-        past 30 years. Starting in an NYU dorm room in the early 1990s,
-        TransPerfect is today recognized as the largest translation and language
-        services company in the world with thousands of employees located in
-        100+ offices around the world – and over $1 billion in revenue in 2023.
-        &nbsp; The TransPerfect TechOps team has been a vital part of the
-        company’s success since its formation 10 years ago – delivering
-        technology and services that have drastically simplified the lives of
-        our clients and colleagues – from workflow improvements for colleagues,
-        to core services that form the basis of the company’s GlobalLink
-        platform, to creating scalable client interfaces that allow novice users
-        to navigate complex ecosystems. DESCRIPTION
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Work closely with the Product
-        Manager to align on product strategy and roadmap
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support the product roadmap that
-        meets user needs and corporate goals
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write detailed user stories and
-        acceptance criteria ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Prioritize and
-        groom the product backlog ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support
-        the product lifecycle from planning to release
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Participate in daily/weekly
-        (agile/scrum) software development process meetings
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support delivery schedules and
-        coordinate across cross-functional teams comprised of product, design,
-        development and QA, to deliver functional solutions
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Communicate daily with the
-        cross-functional team to clarify any questions and remove roadblocks
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Support and evaluate product
-        progress at each stage of the software development process
-        ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perform any other special tasks
-        that are deemed appropriate for this role as assigned by the
-        manager/supervisor
-      score: 92
-      skill_hits: 5
-      bucket_id: pm_product
-      fetched_at: 2026-12-01T07:50:00.221Z
-      pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 29
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Associate Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/associate-product-manager-1
-      updated_at: 2026-07-30 23:25:59 UTC
-      description: OVERVIEW
-        TransPerfect&nbsp;helps&nbsp;organizations&nbsp;navigate&nbsp;the&nbsp;global&nbsp;marketplace.&nbsp;It&nbsp;remains&nbsp;founder-led&nbsp;–&nbsp;and&nbsp;has&nbsp;striven&nbsp;to&nbsp;maintain&nbsp;the&nbsp;ethos&nbsp;and&nbsp;drive&nbsp;that&nbsp;led&nbsp;them&nbsp;to&nbsp;grow&nbsp;organically&nbsp;year-on-year&nbsp;for&nbsp;the&nbsp;past&nbsp;30&nbsp;years.&nbsp;Starting&nbsp;in&nbsp;an&nbsp;NYU&nbsp;dorm&nbsp;room&nbsp;in&nbsp;the&nbsp;early&nbsp;1990s,&nbsp;TransPerfect&nbsp;is&nbsp;today&nbsp;recognized&nbsp;as&nbsp;the&nbsp;largest&nbsp;translation&nbsp;and&nbsp;language&nbsp;services&nbsp;company&nbsp;in&nbsp;the&nbsp;world&nbsp;with&nbsp;thousands&nbsp;of&nbsp;employees&nbsp;located&nbsp;in&nbsp;100+&nbsp;offices&nbsp;around&nbsp;the&nbsp;world&nbsp;–&nbsp;and&nbsp;over&nbsp;$1&nbsp;billion&nbsp;in&nbsp;revenue&nbsp;in&nbsp;2023.
-        The&nbsp;TransPerfect&nbsp;TechOps&nbsp;team&nbsp;has&nbsp;been&nbsp;a&nbsp;vital&nbsp;part&nbsp;of&nbsp;the&nbsp;company’s&nbsp;success&nbsp;since&nbsp;its&nbsp;formation&nbsp;10&nbsp;years&nbsp;ago&nbsp;–&nbsp;delivering&nbsp;technology&nbsp;and&nbsp;services&nbsp;that&nbsp;have&nbsp;drastically&nbsp;simplified&nbsp;the&nbsp;lives&nbsp;of&nbsp;our&nbsp;clients&nbsp;and&nbsp;colleagues&nbsp;–&nbsp;from&nbsp;workflow&nbsp;improvements&nbsp;for&nbsp;colleagues,&nbsp;to&nbsp;core&nbsp;services&nbsp;that&nbsp;form&nbsp;the&nbsp;basis&nbsp;of&nbsp;the&nbsp;company’s&nbsp;GlobalLink&nbsp;platform,&nbsp;to&nbsp;creating&nbsp;scalable&nbsp;client&nbsp;interfaces&nbsp;that&nbsp;allow&nbsp;novice&nbsp;users&nbsp;to&nbsp;navigate&nbsp;complex&nbsp;ecosystems.
-        DESCRIPTION
-        Work&nbsp;closely&nbsp;with&nbsp;the&nbsp;Product&nbsp;Manager&nbsp;to&nbsp;align&nbsp;on&nbsp;product&nbsp;strategy&nbsp;and&nbsp;roadmap
-        Support&nbsp;the&nbsp;product&nbsp;roadmap&nbsp;that&nbsp;meets&nbsp;user&nbsp;needs&nbsp;and&nbsp;corporate&nbsp;goals
-        Write&nbsp;detailed&nbsp;user&nbsp;stories&nbsp;and&nbsp;acceptance&nbsp;criteria
-        Prioritize&nbsp;and&nbsp;groom&nbsp;the&nbsp;product&nbsp;backlog
-        Support&nbsp;the&nbsp;product&nbsp;lifecycle&nbsp;from&nbsp;planning&nbsp;to&nbsp;release
-        Participate&nbsp;in&nbsp;daily/weekly&nbsp;(agile/scrum)&nbsp;software&nbsp;development&nbsp;process&nbsp;meetings
-        Support&nbsp;delivery&nbsp;schedules&nbsp;and&nbsp;coordinate&nbsp;across&nbsp;cross-functional&nbsp;teams&nbsp;comprised&nbsp;of&nbsp;product,&nbsp;design,&nbsp;development&nbsp;and&nbsp;QA,&nbsp;to&nbsp;deliver&nbsp;functional&nbsp;solutions
-        Communicate&nbsp;daily&nbsp;with&nbsp;the&nbsp;cross-functional&nbsp;team&nbsp;to&nbsp;clarify&nbsp;any&nbsp;questions&nbsp;and&nbsp;remove&nbsp;roadblocks
-        Support&nbsp;and&nbsp;evaluate&nbsp;product&nbsp;progress&nbsp;at&nbsp;each&nbsp;stage&nbsp;of&nbsp;the&nbsp;software&nbsp;development&nbsp;process
-        Perform&nbsp;any&nbsp;other&nbsp;special&nbsp;tasks&nbsp;that&nbsp;are&nbsp;deemed&nbsp;appropriate&nbsp;for&nbsp;this&nbsp;role&nbsp;as&nbsp;assigned&nbsp;by&nbsp;the&nbsp;manager/supervisor
-        REQUIRED&nbsp;SKILLS
-        Minimum&nbsp;Bachelor’s&nbsp;degree&nbsp;or&nbsp;its&nbsp;equivalent
-        1-2&nbsp;years&nbsp;of&nbsp;related&nbsp;experience&nbsp;in&nbsp;working&nbsp;in&nbsp;an&nbsp;agile&nbsp;development&nbsp;environment
-        A&nbsp;solid&nbsp;working&nbsp;knowledge&nbsp;of&nbsp;the&nbsp;product&nbsp;management&nbsp;lifecycle&nbsp;and&nbsp;an&nbsp;understanding&nbsp;of&nbsp;the&nbsp;tenets&nbsp;of&nbsp;software&nbsp;development&nbsp;using&nbsp;Agile&nbsp;methodologies
-        Experience&nbsp;managing&nbsp;products&nbsp;or&nbsp;projects&nbsp;using&nbsp;project&nbsp;management&nbsp;tools&nbsp;such&nbsp;as&nbsp;Jira,&nbsp;Azure&nbsp;DevOps&nbsp;Server,&nbsp;Confluence,&nbsp;Trello,&nbsp;etc.&nbsp;
-        Expert&nbsp;communication&nbsp;skills:&nbsp;ability&nbsp;to&nbsp;manage&nbsp;stakeholders’&nbsp;expectations,&nbsp;be&nbsp;prepared&nbsp;to&nbsp;justify&nbsp;delays&nbsp;or&nbsp;scope&nbsp;changes,&nbsp;and&nbsp;communicate&nbsp;technical&nbsp;information&nbsp;to&nbsp;business&nbsp;stakeholders&nbsp;in&nbsp;an&nbsp;easy&nbsp;to&nbsp;understand&nbsp;way
-      score: 90
-      skill_hits: 5
-      bucket_id: pm_product
-      fetched_at: 2026-12-01T07:50:00.221Z
-      pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 29
-      is_stale: true
-    - source: arbeitnow
-      source_note: ""
-      company: leasingmarkt
-      title: Product Manager (m/f/d)
-      location: ""
-      url: https://www.arbeitnow.com/jobs/companies/leasingmarkt/product-manager-259302
-      updated_at: 1796097321
-      description: "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;img
-        style=&quot;max-width: 100%;&quot;&gt;&lt;img style=&quot;max-width:
-        100%;&quot;&gt;&lt;img style=&quot;max-width:
-        100%;&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;a
-        href=&quot;http://leasingmarkt.de/&quot;
-        target=&quot;_blank&quot;&gt;LeasingMarkt.de&lt;/a&gt;&lt;span
-        class=&quot;Apple-converted-space&quot;&gt;&amp;nbsp;&lt;/span&gt;is
-        Germany’s largest online marketplace for car leasing deals and has been
-        part of AutoScout24 since 2020. With innovative digital solutions, we
-        help millions of people quickly and easily find the right vehicle for
-        their needs and budget. Together, we are shaping the future of modern
-        mobility—from leasing to car subscriptions.&lt;/span&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;To keep growing and
-        driving innovation in the mobility space, we’re looking for
-        a&amp;nbsp;&lt;strong&gt;Product Manager (m/f/d)&lt;/strong&gt; to join
-        our high-performing&lt;strong&gt; Dealer Tech Team&lt;/strong&gt; at our
-        &lt;strong&gt;Düsseldorf office&lt;/strong&gt;.&lt;/span&gt; The Dealer
-        Tech team builds the systems that power dealer experience. This includes
-        dealer workflows such as inventory management, listings, lead handling,
-        billing and invoicing, as well as new capabilities that help dealers
-        operate more efficiently.&lt;/p&gt; &lt;p&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
-        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;What you’ll
-        do:&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;You will
-        own the product vision, roadmap and outcomes for our Dealer Tech
-        domain.&amp;nbsp;Your goal is to make our platform the best place for
-        dealers to manage and grow their business online.&lt;/p&gt; &lt;ul&gt;
-        &lt;li&gt;Defining the product strategy and roadmap for our Dealer Tech
-        platform&lt;/li&gt; &lt;li&gt;Improving how dealers manage inventory,
-        listings, leads and account workflows&lt;/li&gt; &lt;li&gt;Owning core
-        platform capabilities such as billing and invoicing&lt;/li&gt;
-        &lt;li&gt;Driving AI initiatives for dealer tooling, identifying
-        opportunities where automation and AI can improve dealer workflows and
-        platform efficiency&lt;/li&gt; &lt;li&gt;Working closely with Sales and
-        Customer Relations to understand dealer challenges and translate them
-        into scalable product solutions&lt;/li&gt; &lt;li&gt;Prioritizing
-        initiatives based on customer impact, business value and engineering
-        effort&lt;/li&gt; &lt;li&gt;Leading product discovery through user
-        interviews, research, data analysis, prototyping and
-        experimentation&lt;/li&gt; &lt;li&gt;Working cross-functionally with
-        Engineering, Design and Analytics to bring solutions to
-        market&lt;/li&gt; &lt;li&gt;Ensuring we build solutions that scale
-        across the dealer base rather than one-off features&lt;/li&gt;
-        &lt;li&gt;Defining success metrics and measuring the impact of product
-        improvements&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;You will not just deliver
-        features — you will shape how this part of the platform
-        evolves.&lt;/p&gt; &lt;p&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
-        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;What you’ll
-        bring:&lt;/span&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559\
-        738&amp;quot;:0,&amp;quot;335559739&amp;quot;:0}&quot;&gt;&amp;nbsp;&lt\
-        ;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;We are looking
-        for a high-ownership Product Manager who combines strong product
-        thinking with a bias for action.&lt;/p&gt; &lt;ul&gt; &lt;li&gt;4+ years
-        of experience in digital product management&lt;/li&gt;
-        &lt;li&gt;Experience owning a product area from discovery through
-        delivery&lt;/li&gt; &lt;li&gt;Strong analytical skills and comfort
-        working with product data and user insights&lt;/li&gt; &lt;li&gt;The
-        ability to translate complex business and customer needs into clear
-        product direction&lt;/li&gt; &lt;li&gt;Experience working closely with
-        commercial teams or B2B customers&lt;/li&gt; &lt;li&gt;A pragmatic
-        mindset and a bias toward shipping and learning&lt;/li&gt;
-        &lt;li&gt;Conduct user interviews and dealer conversations in German;
-        professional proficiency in both German and English required.&lt;/li&gt;
-        &lt;li&gt;Confidence to challenge assumptions and propose better
-        solutions when needed&lt;/li&gt; &lt;li&gt;Use AI and modern product
-        tools to accelerate research, prototyping, and workflows; interest in
-        applying AI to improve dealer and marketplace efficiency; hands-on
-        experimentation is a plus.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
-        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;What success looks
-        like:&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;ul&gt;
-        &lt;li&gt;Build a deep understanding of dealer workflows and operational
-        needs&lt;/li&gt; &lt;li&gt;Establish strong collaboration with Sales and
-        Customer Relations&lt;/li&gt; &lt;li&gt;Identify high-impact
-        opportunities in the Dealer Tech domain&lt;/li&gt; &lt;li&gt;Define a
-        clear roadmap and begin delivering measurable improvements for dealers
-        and the business&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;Over time, you will
-        help ensure dealer-facing capabilities evolve in a way that balances
-        business needs, dealer experience and long-term platform
-        scalability.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;A culture of growth
-        &lt;/span&gt;&lt;/strong&gt;&lt;span
-        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;With over 50
-        nationalities represented, we’re proud to welcome people of all
-        backgrounds to our growing community, and we’re always finding new ways
-        to help people feel welcomed and included. Here, you’ll have the tools,
-        training and support you need to work in a way that suits you, learn new
-        skills and reach your potential.&amp;nbsp;&lt;/span&gt;&lt;span
-        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;For a
-        career where you can drive our business and shape your future, apply
-        now.&lt;/span&gt;&lt;/strong&gt;&lt;span
-        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;d\
-        iv class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;a
-        href=&quot;https://www.leasingmarkt.de/karriere&quot;
-        target=&quot;_blank&quot;&gt;https://www.leasingmarkt.de/karriere&lt;/a\
-        &gt;&lt;/p&gt;&lt;/div&gt; Find more English Speaking Jobs in Germany on
-        Arbeitnow"
-      job_types: []
-      remote: false
-      score: 84
-      skill_hits: 3
-      bucket_id: pm_product
-      fetched_at: 2026-12-01T07:50:00.221Z
-      pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 29
-      is_stale: true
-    - source: arbeitnow
-      source_note: ""
-      company: autoscout24
-      title: Product Manager (m/f/d)
-      location: ""
-      url: https://www.arbeitnow.com/jobs/companies/autoscout24/product-manager-472240
-      updated_at: 1796086518
-      description: "&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;a
-        href=&quot;http://leasingmarkt.de/&quot;
-        target=&quot;_blank&quot;&gt;LeasingMarkt.de&lt;/a&gt;&lt;span
-        class=&quot;Apple-converted-space&quot;&gt;&amp;nbsp;&lt;/span&gt;is
-        Germany’s largest online marketplace for car leasing deals and has been
-        part of AutoScout24 since 2020. With innovative digital solutions, we
-        help millions of people quickly and easily find the right vehicle for
-        their needs and budget. Together, we are shaping the future of modern
-        mobility—from leasing to car subscriptions.&lt;/span&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;To keep growing and
-        driving innovation in the mobility space, we’re looking for
-        a&amp;nbsp;&lt;strong&gt;Product Manager (m/f/d)&lt;/strong&gt; to join
-        our high-performing&lt;strong&gt; Dealer Tech Team&lt;/strong&gt; at our
-        &lt;strong&gt;Düsseldorf office&lt;/strong&gt;.&lt;/span&gt; The Dealer
-        Tech team builds the systems that power dealer experience. This includes
-        dealer workflows such as inventory management, listings, lead handling,
-        billing and invoicing, as well as new capabilities that help dealers
-        operate more efficiently.&lt;/p&gt; &lt;p&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
-        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;What you’ll
-        do:&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;You will
-        own the product vision, roadmap and outcomes for our Dealer Tech
-        domain.&amp;nbsp;Your goal is to make our platform the best place for
-        dealers to manage and grow their business online.&lt;/p&gt; &lt;ul&gt;
-        &lt;li&gt;Defining the product strategy and roadmap for our Dealer Tech
-        platform&lt;/li&gt; &lt;li&gt;Improving how dealers manage inventory,
-        listings, leads and account workflows&lt;/li&gt; &lt;li&gt;Owning core
-        platform capabilities such as billing and invoicing&lt;/li&gt;
-        &lt;li&gt;Driving AI initiatives for dealer tooling, identifying
-        opportunities where automation and AI can improve dealer workflows and
-        platform efficiency&lt;/li&gt; &lt;li&gt;Working closely with Sales and
-        Customer Relations to understand dealer challenges and translate them
-        into scalable product solutions&lt;/li&gt; &lt;li&gt;Prioritizing
-        initiatives based on customer impact, business value and engineering
-        effort&lt;/li&gt; &lt;li&gt;Leading product discovery through user
-        interviews, research, data analysis, prototyping and
-        experimentation&lt;/li&gt; &lt;li&gt;Working cross-functionally with
-        Engineering, Design and Analytics to bring solutions to
-        market&lt;/li&gt; &lt;li&gt;Ensuring we build solutions that scale
-        across the dealer base rather than one-off features&lt;/li&gt;
-        &lt;li&gt;Defining success metrics and measuring the impact of product
-        improvements&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;You will not just deliver
-        features — you will shape how this part of the platform
-        evolves.&lt;/p&gt; &lt;p&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
-        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;What you’ll
-        bring:&lt;/span&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559\
-        738&amp;quot;:0,&amp;quot;335559739&amp;quot;:0}&quot;&gt;&amp;nbsp;&lt\
-        ;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;We are looking
-        for a high-ownership Product Manager who combines strong product
-        thinking with a bias for action.&lt;/p&gt; &lt;ul&gt; &lt;li&gt;4+ years
-        of experience in digital product management&lt;/li&gt;
-        &lt;li&gt;Experience owning a product area from discovery through
-        delivery&lt;/li&gt; &lt;li&gt;Strong analytical skills and comfort
-        working with product data and user insights&lt;/li&gt; &lt;li&gt;The
-        ability to translate complex business and customer needs into clear
-        product direction&lt;/li&gt; &lt;li&gt;Experience working closely with
-        commercial teams or B2B customers&lt;/li&gt; &lt;li&gt;A pragmatic
-        mindset and a bias toward shipping and learning&lt;/li&gt;
-        &lt;li&gt;Conduct user interviews and dealer conversations in German;
-        professional proficiency in both German and English required.&lt;/li&gt;
-        &lt;li&gt;Confidence to challenge assumptions and propose better
-        solutions when needed&lt;/li&gt; &lt;li&gt;Use AI and modern product
-        tools to accelerate research, prototyping, and workflows; interest in
-        applying AI to improve dealer and marketplace efficiency; hands-on
-        experimentation is a plus.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;span
-        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
-        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
-        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;What success looks
-        like:&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;ul&gt;
-        &lt;li&gt;Build a deep understanding of dealer workflows and operational
-        needs&lt;/li&gt; &lt;li&gt;Establish strong collaboration with Sales and
-        Customer Relations&lt;/li&gt; &lt;li&gt;Identify high-impact
-        opportunities in the Dealer Tech domain&lt;/li&gt; &lt;li&gt;Define a
-        clear roadmap and begin delivering measurable improvements for dealers
-        and the business&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;Over time, you will
-        help ensure dealer-facing capabilities evolve in a way that balances
-        business needs, dealer experience and long-term platform
-        scalability.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;span
-        data-contrast=&quot;auto&quot;&gt;A culture of growth
-        &lt;/span&gt;&lt;/strong&gt;&lt;span
-        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;With over 50
-        nationalities represented, we’re proud to welcome people of all
-        backgrounds to our growing community, and we’re always finding new ways
-        to help people feel welcomed and included. Here, you’ll have the tools,
-        training and support you need to work in a way that suits you, learn new
-        skills and reach your potential.&amp;nbsp;&lt;/span&gt;&lt;span
-        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;For a
-        career where you can drive our business and shape your future, apply
-        now.&lt;/span&gt;&lt;/strong&gt;&lt;span
-        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt; Find
-        more English Speaking Jobs in Germany on Arbeitnow"
-      job_types: []
-      remote: false
-      score: 84
-      skill_hits: 3
-      bucket_id: pm_product
-      fetched_at: 2026-12-01T07:50:00.221Z
-      pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 29
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: TransPerfect
-      title: Technical Product Manager
-      location: Pune, Mahārāshtra, India, Pune, India
-      url: https://transperfect.com/o/technical-product-manager
-      updated_at: 2026-07-30 15:08:53 UTC
-      description: "OVERVIEW TransPerfect helps the world's leading brands thrive in
-        the global marketplace by offering a full range of solutions to ensure
-        the success of digital and mobile initiatives. Working in 170+
-        languages, our services include website and software localization, QA
-        and testing, international SEO/SEM, customer service and call center
-        solutions, multicultural marketing, multimedia services, and more.
-        RESPOSIBILITES: TransPerfect is seeking a Technical Product Manager to
-        manage and own the product lifecycle for integration frameworks for CMS
-        &amp; e-commerce systems. This position will work with internal
-        development and QA teams and vendor partners to build integrations into
-        GlobalLink - our flagship cloud-based translation management platform.
-        We are looking for forward-thinking professionals who are more
-        interested in how things could become and who can thrive in an evolving
-        and fast-paced environment. Manage the entire product life cycle which
-        includes: Manage professional services engagements and prepare SOWs for
-        all existing customers Explore product functionality and recommend best
-        strategy to integrate Evaluate APIs and GraphQL endpoints and devise an
-        integration approach Individually carry out product deliveries from
-        inception to product roll out Design/create detailed technical
-        specifications for functional requirements Closely monitor development
-        and QA progress for ontime deliverables Do active review of test
-        strategy Planning continuous upgrades for new features Collaborate with
-        multiple teams in multiple time zones including product managers,
-        engineers, solutions engineers, QA and customers for product strategy
-        &amp; roadmap. Participate in UI/UX design. Review Documentation updates
-        Analyze application logs and debug technical issues to identify root
-        causes in collaboration with engineering teams Perform competitor
-        analysis and benchmarks and ensure that your product is always ahead of
-        the curve"
-      score: 80
-      skill_hits: 2
-      bucket_id: pm_product
-      fetched_at: 2026-12-01T07:50:00.221Z
-      pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 29
-      is_stale: true
-    - source: arbeitnow
-      source_note: ""
-      company: wolt
-      title: Product Manager, Discovery - Germany
-      location: Berlin
-      url: https://www.arbeitnow.com/jobs/companies/wolt/product-manager-discovery-germany-berlin-127972
-      updated_at: 1796097324
-      description: "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;span
-        data-sheets-root=&quot;1&quot;&gt;About Wolt&lt;/span&gt;&lt;/h2&gt;
-        &lt;p&gt;&lt;span data-sheets-root=&quot;1&quot;&gt;At Wolt, we create
-        technology that brings joy, simplicity and earnings to the neighborhoods
-        of the world. In 2014 we started with delivery of restaurant food. Now
-        we’re building the delivery of (almost) everything and you’ll find us in
-        over 500 cities in 30 countries around the world. In 2022 we joined
-        forces with DoorDash and together we keep on dreaming big and expanding
-        across the globe.&lt;br&gt;&lt;br&gt;Working at Wolt isn’t always easy,
-        but it’s definitely exciting. Here you’ll learn more, build more, and
-        ship more than in most other companies. You’ll be challenged a lot, but
-        also have a lot of fun on the way. So, if you’re a self-starter with
-        drive and entrepreneurial spirit, this could be the ride of your
-        life.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Join us in shaping the
-        experience millions of customers worldwide land on every time they open
-        DoorDash, Wolt or Deliveroo.&lt;/p&gt; &lt;p&gt;You’ll be embedded in
-        our global Discovery team, part of the Core Consumer organisation,
-        working side by side with US product managers on a shared global tech
-        stack. Together, we own how customers search, explore and discover
-        everything we have to offer, from their favourite local spot to
-        something they didn’t know they wanted.&lt;/p&gt; &lt;p&gt;Your roadmap
-        will be a mix of consumer problems felt most in EMEA but worth solving
-        globally, global capabilities we’re accelerating into EMEA, and
-        EMEA-specific problems where speed matters.&lt;/p&gt; &lt;p&gt;We’re
-        looking for a Senior Product Manager who loves consumer products end to
-        end, from spotting the customer problem to shaping the experience,
-        shipping it and measuring the impact.&lt;/p&gt;
-        &lt;h3&gt;&lt;strong&gt;What You&#39;ll Be
-        Doing&lt;/strong&gt;&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Own
-        vision and strategy: &lt;/strong&gt;Define and drive the roadmap and
-        OKRs for your area of discovery, from early problem discovery through to
-        scaled impact.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Build end-to-end
-        experiences: &lt;/strong&gt;Shape how customers find everything on
-        DoorDash, Wolt and Deliveroo, partnering closely with Design and Ux
-        Research and holding a high bar on the details.&lt;/li&gt;
-        &lt;li&gt;&lt;strong&gt;Shape AI-powered discovery: &lt;/strong&gt;Work
-        with Engineering, Data Science and ML on ranking, personalisation and
-        recommendations, and define how GenAI and agentic experiences come to
-        life for customers.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Customer first,
-        business-aware:&lt;/strong&gt; Start with what’s right for the customer,
-        and find solutions that work for the business too, so wins don’t come at
-        the customer’s expense.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Build for
-        scale:&lt;/strong&gt; Understand customer problems across EMEA markets
-        and beyond, spot the patterns, and build solutions that scale globally
-        rather than one-off fixes.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Combine
-        data with strong judgment: &lt;/strong&gt;Lead experiment-driven
-        development, make clear ship decisions, and know when to optimise
-        incrementally versus rethink an approach entirely.&lt;/li&gt;
-        &lt;li&gt;&lt;strong&gt;Align stakeholder: &lt;/strong&gt;Communicate
-        strategy, trade-offs and learnings clearly to build conviction across
-        the wider team and senior leadership.&lt;/li&gt; &lt;/ul&gt;
-        &lt;h3&gt;What You&#39;ll Need to Thrive&lt;/h3&gt;
-        &lt;h4&gt;&lt;strong&gt;Essential Requirements&lt;/strong&gt;&lt;/h4&gt;
-        &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Customer-first thinking:
-        &lt;/strong&gt;You start with the customer, always. You seek out
-        customer insight, empathise deeply with real needs and frustrations, and
-        spot opportunities others miss.&lt;/li&gt;
-        &lt;li&gt;&lt;strong&gt;Consumer product ownership: &lt;/strong&gt;A
-        proven track record of delivering measurable outcomes on B2C,
-        consumer-facing products at scale.&lt;/li&gt;
-        &lt;li&gt;&lt;strong&gt;End-to-end generalist: &lt;/strong&gt;You care
-        as much about the UX and UI customers see as about the systems
-        underneath: the data, ML models and platform capabilities that power the
-        experience. You grasp technical concepts quickly and partner effectively
-        with Engineering and ML.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Analytical
-        and commercial rigour: &lt;/strong&gt;Strong quantitative skills,
-        comfort with experimentation, and sound business instincts to make
-        consequential calls.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;High-velocity
-        execution: &lt;/strong&gt;Demonstrated ownership of shipping at pace,
-        with a sharp eye for detail.&lt;/li&gt;
-        &lt;li&gt;&lt;strong&gt;Stakeholder leadership: &lt;/strong&gt;You build
-        trust with people whose priorities differ from yours, and align senior
-        stakeholders on difficult trade-offs: collaborative, with a clear point
-        of view.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Resilience in ambiguity:
-        &lt;/strong&gt;You thrive in a high-ownership environment where the
-        problems are big and the industry is changing fast.&lt;/li&gt;
-        &lt;/ul&gt; &lt;h4&gt;&lt;strong&gt;Nice to
-        Have&lt;/strong&gt;&lt;/h4&gt; &lt;ul&gt; &lt;li&gt;Experience with
-        discovery, homepage, feed, ranking or recommendation
-        products.&lt;/li&gt; &lt;li&gt;Hands-on experience building GenAI or
-        LLM-powered consumer experiences.&lt;/li&gt; &lt;li&gt;Experience in a
-        multi-sided marketplace or a global/regional product setup.&lt;/li&gt;
-        &lt;/ul&gt; &lt;h3&gt;&lt;strong&gt;Why Join
-        Us?&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;At Deliveroo, Wolt and DoorDash,
-        you&#39;ll do work that matters, solving real-world problems in a
-        three-sided marketplace that&#39;s constantly evolving. We&#39;re food
-        lovers, problem solvers, community builders and more, brought together
-        by a shared drive to make things better. Working here you can expect
-        to:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Solve meaningful
-        problems at real scale: &lt;/strong&gt;Work on a complex, always-on
-        marketplace that impacts millions every day.&lt;/li&gt;
-        &lt;li&gt;&lt;strong&gt;See your impact, fast: &lt;/strong&gt;Ship, test
-        and improve ideas quickly in a low-hierarchy, high-ownership
-        environment.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Grow through challenge
-        and ownership: &lt;/strong&gt;Take on big, ambiguous problems and
-        accelerate your career with strong support.&lt;/li&gt;
-        &lt;li&gt;&lt;strong&gt;A culture built for builders:
-        &lt;/strong&gt;High standards, collaboration, flexible working and
-        continuous learning.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Share in the
-        success you help create: &lt;/strong&gt;Competitive salary and equity
-        options, so you&#39;re rewarded for the impact you make.&lt;/li&gt;
-        &lt;/ul&gt; &lt;p&gt;We aim to create a fair process that lets your
-        skills shine. Our interview typically includes 3-4 stages.&lt;/p&gt;
-        &lt;h3&gt;&lt;strong&gt;Diversity, Equity and
-        Inclusion&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;At Deliveroo, Wolt and
-        DoorDash we know that a great workplace reflects the world around us and
-        that true diversity and inclusion make us stronger, more creative, and
-        better at what we do. We&#39;re committed to fostering an environment
-        where everyone can do their best work and feel they belong.&lt;/p&gt;
-        &lt;p&gt;We believe in equality of opportunity and welcome candidates
-        from all backgrounds regardless of age, gender, ethnicity, disability,
-        sexual orientation, gender identity, socio-economic background,
-        religion, or belief.&lt;/p&gt; &lt;p&gt;If you have a disability or
-        long-term health condition and need support to apply for one of our
-        roles, or require any reasonable adjustments during the recruitment
-        process, you&#39;ll have the opportunity to let us know once you&#39;ve
-        submitted your application.&amp;nbsp;&lt;/p&gt;
-        &lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div
-        class=&quot;content-conclusion&quot;&gt;&lt;h2&gt;&lt;span
-        data-sheets-root=&quot;1&quot;&gt;Our Commitment to Diversity and
-        Inclusion&lt;/span&gt;&lt;/h2&gt; &lt;p&gt;&lt;span
-        data-sheets-root=&quot;1&quot;&gt;We’re committed to growing and
-        empowering a more inclusive community within our company, industry, and
-        cities. That’s why we hire and cultivate diverse teams of people from
-        all backgrounds, experiences, and perspectives. We believe that true
-        innovation happens when everyone has room at the table and the tools,
-        resources, and opportunity to excel.&lt;/span&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;em&gt;Beware of recruitment scams: DoorDash, Deliveroo, and
-        Wolt will never ask you to pay money or share sensitive financial
-        information during hiring — learn more about our legitimate recruiting
-        process at &lt;span class=&quot;_80om1qgj _1e0c1nu9&quot;
-        data-testid=&quot;smart-link-draggable-inline&quot;&gt;&lt;span
-        class=&quot;loader-wrapper&quot;&gt;&lt;span
-        class=&quot;hover-card-trigger-wrapper&quot;
-        data-testid=&quot;hover-card-trigger-wrapper&quot;&gt;&lt;a
-        class=&quot;_1yt4x7n9 _2rko1ssi _v56415x0 _1e0c1nu9 _16d9qvcn _syaz13af
-        _1rkwglyw _4cvx1w55 _19itia51 _bfhkhp5a _1a3b18uv _4fprglyw _5goinqa1
-        _9oik18uv _1bnxglyw _jf4cnqa1 _1nrm18uv _c2waglyw _1iohnqa1 _uizt1kdv
-        _nt751r31 _49pcglyw _1hvw1o36 _1372tlke _7ehiw5lj _1j5pglyw
-        _1di615s3&quot;
-        href=&quot;https://careersatdoordash.com/recruitment-scam-awareness&quo\
-        t; data-testid=&quot;inline-card-resolved-view&quot;&gt;&lt;span
-        class=&quot;_19itglyw _vchhusvi _r06hglyw _o5721jtm _1nmz9jpi _16d9qvcn
-        _ca0qv77o _u5f31b66 _n3tdv77o _19bv1b66&quot;
-        data-testid=&quot;inline-card-icon-and-title&quot;&gt;&lt;span
-        class=&quot;_19itglyw _vchhusvi _r06hglyw&quot;&gt;Recruitment Scam
-        Awareness -
-        DoorDash&lt;/span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&\
-        lt;/span&gt; .&lt;/em&gt;&lt;/p&gt;&lt;/div&gt; Find more English
-        Speaking Jobs in Germany on Arbeitnow"
-      job_types: []
-      remote: false
-      score: 78
-      skill_hits: 2
-      bucket_id: pm_product
-      fetched_at: 2026-12-01T07:50:00.221Z
-      pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 29
-      is_stale: true
-    - source: arbeitnow
-      source_note: ""
-      company: Wolt - English
-      title: Product Manager, Discovery - Germany
-      location: Berlin, Germany
-      url: https://www.arbeitnow.com/jobs/companies/wolt-english/product-manager-discovery-germany-berlin-202934
-      updated_at: 1796075127
-      description: "About Wolt At Wolt, we create technology that brings joy,
-        simplicity and earnings to the neighborhoods of the world. In 2014 we
-        started with delivery of restaurant food. Now we're building the
-        delivery of (almost) everything and you'll find us in over 500 cities in
-        30 countries around the world. In 2022 we joined forces with DoorDash
-        and together we keep on dreaming big and expanding across the globe.
-        Working at Wolt isn't always easy, but it's definitely exciting. Here
-        you'll learn more, build more, and ship more than in most other
-        companies. You'll be challenged a lot, but also have a lot of fun on the
-        way. So, if you're a self-starter with drive and entrepreneurial spirit,
-        this could be the ride of your life. Join us in shaping the experience
-        millions of customers worldwide land on every time they open DoorDash,
-        Wolt or Deliveroo. You'll be embedded in our global Discovery team, part
-        of the Core Consumer organisation, working side by side with US product
-        managers on a shared global tech stack. Together, we own how customers
-        search, explore and discover everything we have to offer, from their
-        favourite local spot to something they didn't know they wanted. Your
-        roadmap will be a mix of consumer problems felt most in EMEA but worth
-        solving globally, global capabilities we're accelerating into EMEA, and
-        EMEA-specific problems where speed matters. We're looking for a Senior
-        Product Manager who loves consumer products end to end, from spotting
-        the customer problem to shaping the experience, shipping it and
-        measuring the impact. What You'll Be Doing Own vision and strategy:
-        Define and drive the roadmap and OKRs for your area of discovery, from
-        early problem discovery through to scaled impact. Build end-to-end
-        experiences: Shape how customers find everything on DoorDash, Wolt and
-        Deliveroo, partnering closely with Design and Ux Research and holding a
-        high bar on the details. Shape AI-powered discovery: Work with
-        Engineering, Data Science and ML on ranking, personalisation and
-        recommendations, and define how GenAI and agentic experiences come to
-        life for customers. Customer first, business-aware: Start with what's
-        right for the customer, and find solutions that work for the business
-        too, so wins don't come at the customer's expense. Build for scale:
-        Understand customer problems across EMEA markets and beyond, spot the
-        patterns, and build solutions that scale globally rather than one-off
-        fixes. Combine data with strong judgment: Lead experiment-driven
-        development, make clear ship decisions, and know when to optimise
-        incrementally versus rethink an approach entirely. Align stakeholder:
-        Communicate strategy, trade-offs and learnings clearly to build
-        conviction across the wider team and senior leadership. What You'll Need
-        to Thrive Essential Requirements Customer-first thinking: You start with
-        the customer, always. You seek out customer insight, empathise deeply
-        with real needs and frustrations, and spot opportunities others miss.
-        Consumer product ownership: A proven track record of delivering
-        measurable outcomes on B2C, consumer-facing products at scale.
-        End-to-end generalist: You care as much about the UX and UI customers
-        see as about the systems underneath: the data, ML models and platform
-        capabilities that power the experience. You grasp technical concepts
-        quickly and partner effectively with Engineering and ML. Analytical and
-        commercial rigour: Strong quantitative skills, comfort with
-        experimentation, and sound business instincts to make consequential
-        calls. High-velocity execution: Demonstrated ownership of shipping at
-        pace, with a sharp eye for detail. Stakeholder leadership: You build
-        trust with people whose priorities differ from yours, and align senior
-        stakeholders on difficult trade-offs: collaborative, with a clear point
-        of view. Resilience in ambiguity: You thrive in a high-ownership
-        environment where the problems are big and the industry is changing
-        fast. Nice to Have Experience with discovery, homepage, feed, ranking or
-        recommendation products. Hands-on experience building GenAI or
-        LLM-powered consumer experiences. Experience in a multi-sided
-        marketplace or a global/regional product setup. Why Join Us? At
-        Deliveroo, Wolt and DoorDash, you'll do work that matters, solving
-        real-world problems in a three-sided marketplace that's constantly
-        evolving. We're food lovers, problem solvers, community builders and
-        more, brought together by a shared drive to make things better. Working
-        here you can expect to: Solve meaningful problems at real scale: Work on
-        a complex, always-on marketplace that impacts millions every day. See
-        your impact, fast: Ship, test and improve ideas quickly in a
-        low-hierarchy, high-ownership environment. Grow through challenge and
-        ownership: Take on big, ambiguous problems and accelerate your career
-        with strong support. A culture built for builders: High standards,
-        collaboration, flexible working and continuous learning. Share in the
-        success you help create: Competitive salary and equity options, so
-        you're rewarded for the impact you make. We aim to create a fair process
-        that lets your skills shine. Our interview typically includes 3-4
-        stages. Diversity, Equity and Inclusion At Deliveroo, Wolt and DoorDash
-        we know that a great workplace reflects the world around us and that
-        true diversity and inclusion make us stronger, more creative, and better
-        at what we do. We're committed to fostering an environment where
-        everyone can do their best work and feel they belong. We believe in
-        equality of opportunity and welcome candidates from all backgrounds
-        regardless of age, gender, ethnicity, disability, sexual orientation,
-        gender identity, socio-economic background, religion, or belief. If you
-        have a disability or long-term health condition and need support to
-        apply for one of our roles, or require any reasonable adjustments during
-        the recruitment process, you'll have the opportunity to let us know once
-        you've submitted your application.&nbsp; &nbsp; Our Commitment to
-        Diversity and Inclusion We're committed to growing and empowering a more
-        inclusive community within our company, industry, and cities. That's why
-        we hire and cultivate diverse teams of people from all backgrounds,
-        experiences, and perspectives. We believe that true innovation happens
-        when everyone has room at the table and the tools, resources, and
-        opportunity to excel. Beware of recruitment scams: DoorDash, Deliveroo,
-        and Wolt will never ask you to pay money or share sensitive financial
-        information during hiring — learn more about our legitimate recruiting
-        process at Recruitment Scam Awareness - DoorDash . Find more English
-        Speaking Jobs in Germany on Arbeitnow"
-      job_types: []
-      remote: false
-      score: 78
-      skill_hits: 2
-      bucket_id: pm_product
-      fetched_at: 2026-12-01T07:50:00.221Z
-      pulled_at: 2026-12-01T07:50:00.221Z
-      stale_days: 29
-      is_stale: true
-    - source: recruitee
-      source_note: ""
-      company: Consultport
-      title: (Senior) Product Manager, AI-first (m/w/d), Berlin on-site
-      location: Berlin, Berlin, Germany, Berlin, Germany
-      url: https://consultport.recruitee.com/o/senior-product-manager-ai-first-mwd-berlin-on-site
-      updated_at: 2026-11-18 09:28:53 UTC
-      description: "Consultport is the leading digital platform that connects some of
-        the world’s most iconic brands with world-class consultants and digital
-        experts. We’re scaling hard, and we are looking for a PM obsessed with
-        three things: building a beloved product, product-led growth, and acting
-        AI-first . This role is not about babysitting a roadmap but turning the
-        product itself into our best sales channel: removing friction, driving
-        activation, and making users fall in love before they even talk to
-        sales."
-      score: 74
-      skill_hits: 1
-      bucket_id: pm_product
-      fetched_at: 2026-12-01T07:50:00.221Z
-      pulled_at: 2026-12-01T07:50:00.221Z
       stale_days: 29
       is_stale: true
   scrum_agile:
@@ -10053,7 +9784,7 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-12-22T22:16:38.865Z
       pulled_at: 2026-12-22T22:16:38.865Z
-      stale_days: 8
+      stale_days: 9
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -10166,7 +9897,7 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-12-20T20:39:14.450Z
       pulled_at: 2026-12-20T20:39:14.450Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -10301,8 +10032,8 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-12-10T07:02:19.706Z
       pulled_at: 2026-12-10T07:02:19.706Z
-      stale_days: 20
-      is_stale: false
+      stale_days: 21
+      is_stale: true
     - source: arbeitnow
       source_note: ""
       company: Tensordyne
@@ -10415,7 +10146,7 @@ buckets:
       bucket_id: scrum_agile
       fetched_at: 2026-12-09T02:50:23.392Z
       pulled_at: 2026-12-09T02:50:23.392Z
-      stale_days: 21
+      stale_days: 22
       is_stale: true
   program_management:
     - source: arbeitnow
@@ -10538,7 +10269,7 @@ buckets:
       bucket_id: program_management
       fetched_at: 2026-12-27T21:33:29.382Z
       pulled_at: 2026-12-27T21:33:29.382Z
-      stale_days: 3
+      stale_days: 4
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -10650,7 +10381,7 @@ buckets:
       bucket_id: program_management
       fetched_at: 2026-12-20T20:39:14.450Z
       pulled_at: 2026-12-20T20:39:14.450Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -10864,7 +10595,7 @@ buckets:
       bucket_id: program_management
       fetched_at: 2026-12-20T20:39:14.450Z
       pulled_at: 2026-12-20T20:39:14.450Z
-      stale_days: 10
+      stale_days: 11
       is_stale: false
     - source: arbeitnow
       source_note: ""
@@ -10980,7 +10711,7 @@ buckets:
       bucket_id: program_management
       fetched_at: 2026-12-12T08:54:25.491Z
       pulled_at: 2026-12-12T08:54:25.491Z
-      stale_days: 18
+      stale_days: 19
       is_stale: false
 archive:
   pm_product:
@@ -11028,9 +10759,9 @@ archive:
       score: 92
       skill_hits: 5
       bucket_id: pm_product
-      fetched_at: 2026-11-29T23:15:21.652Z
-      pulled_at: 2026-11-29T23:15:21.652Z
-      stale_days: 31
+      fetched_at: 2026-12-01T07:50:00.221Z
+      pulled_at: 2026-12-01T07:50:00.221Z
+      stale_days: 30
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -11062,9 +10793,251 @@ archive:
       score: 90
       skill_hits: 5
       bucket_id: pm_product
-      fetched_at: 2026-11-29T23:15:21.652Z
-      pulled_at: 2026-11-29T23:15:21.652Z
-      stale_days: 31
+      fetched_at: 2026-12-01T07:50:00.221Z
+      pulled_at: 2026-12-01T07:50:00.221Z
+      stale_days: 30
+      is_stale: true
+    - source: arbeitnow
+      source_note: ""
+      company: leasingmarkt
+      title: Product Manager (m/f/d)
+      location: ""
+      url: https://www.arbeitnow.com/jobs/companies/leasingmarkt/product-manager-259302
+      updated_at: 1796097321
+      description: "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;img
+        style=&quot;max-width: 100%;&quot;&gt;&lt;img style=&quot;max-width:
+        100%;&quot;&gt;&lt;img style=&quot;max-width:
+        100%;&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;a
+        href=&quot;http://leasingmarkt.de/&quot;
+        target=&quot;_blank&quot;&gt;LeasingMarkt.de&lt;/a&gt;&lt;span
+        class=&quot;Apple-converted-space&quot;&gt;&amp;nbsp;&lt;/span&gt;is
+        Germany’s largest online marketplace for car leasing deals and has been
+        part of AutoScout24 since 2020. With innovative digital solutions, we
+        help millions of people quickly and easily find the right vehicle for
+        their needs and budget. Together, we are shaping the future of modern
+        mobility—from leasing to car subscriptions.&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;To keep growing and
+        driving innovation in the mobility space, we’re looking for
+        a&amp;nbsp;&lt;strong&gt;Product Manager (m/f/d)&lt;/strong&gt; to join
+        our high-performing&lt;strong&gt; Dealer Tech Team&lt;/strong&gt; at our
+        &lt;strong&gt;Düsseldorf office&lt;/strong&gt;.&lt;/span&gt; The Dealer
+        Tech team builds the systems that power dealer experience. This includes
+        dealer workflows such as inventory management, listings, lead handling,
+        billing and invoicing, as well as new capabilities that help dealers
+        operate more efficiently.&lt;/p&gt; &lt;p&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
+        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;What you’ll
+        do:&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;You will
+        own the product vision, roadmap and outcomes for our Dealer Tech
+        domain.&amp;nbsp;Your goal is to make our platform the best place for
+        dealers to manage and grow their business online.&lt;/p&gt; &lt;ul&gt;
+        &lt;li&gt;Defining the product strategy and roadmap for our Dealer Tech
+        platform&lt;/li&gt; &lt;li&gt;Improving how dealers manage inventory,
+        listings, leads and account workflows&lt;/li&gt; &lt;li&gt;Owning core
+        platform capabilities such as billing and invoicing&lt;/li&gt;
+        &lt;li&gt;Driving AI initiatives for dealer tooling, identifying
+        opportunities where automation and AI can improve dealer workflows and
+        platform efficiency&lt;/li&gt; &lt;li&gt;Working closely with Sales and
+        Customer Relations to understand dealer challenges and translate them
+        into scalable product solutions&lt;/li&gt; &lt;li&gt;Prioritizing
+        initiatives based on customer impact, business value and engineering
+        effort&lt;/li&gt; &lt;li&gt;Leading product discovery through user
+        interviews, research, data analysis, prototyping and
+        experimentation&lt;/li&gt; &lt;li&gt;Working cross-functionally with
+        Engineering, Design and Analytics to bring solutions to
+        market&lt;/li&gt; &lt;li&gt;Ensuring we build solutions that scale
+        across the dealer base rather than one-off features&lt;/li&gt;
+        &lt;li&gt;Defining success metrics and measuring the impact of product
+        improvements&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;You will not just deliver
+        features — you will shape how this part of the platform
+        evolves.&lt;/p&gt; &lt;p&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
+        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;What you’ll
+        bring:&lt;/span&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559\
+        738&amp;quot;:0,&amp;quot;335559739&amp;quot;:0}&quot;&gt;&amp;nbsp;&lt\
+        ;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;We are looking
+        for a high-ownership Product Manager who combines strong product
+        thinking with a bias for action.&lt;/p&gt; &lt;ul&gt; &lt;li&gt;4+ years
+        of experience in digital product management&lt;/li&gt;
+        &lt;li&gt;Experience owning a product area from discovery through
+        delivery&lt;/li&gt; &lt;li&gt;Strong analytical skills and comfort
+        working with product data and user insights&lt;/li&gt; &lt;li&gt;The
+        ability to translate complex business and customer needs into clear
+        product direction&lt;/li&gt; &lt;li&gt;Experience working closely with
+        commercial teams or B2B customers&lt;/li&gt; &lt;li&gt;A pragmatic
+        mindset and a bias toward shipping and learning&lt;/li&gt;
+        &lt;li&gt;Conduct user interviews and dealer conversations in German;
+        professional proficiency in both German and English required.&lt;/li&gt;
+        &lt;li&gt;Confidence to challenge assumptions and propose better
+        solutions when needed&lt;/li&gt; &lt;li&gt;Use AI and modern product
+        tools to accelerate research, prototyping, and workflows; interest in
+        applying AI to improve dealer and marketplace efficiency; hands-on
+        experimentation is a plus.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
+        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;What success looks
+        like:&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;ul&gt;
+        &lt;li&gt;Build a deep understanding of dealer workflows and operational
+        needs&lt;/li&gt; &lt;li&gt;Establish strong collaboration with Sales and
+        Customer Relations&lt;/li&gt; &lt;li&gt;Identify high-impact
+        opportunities in the Dealer Tech domain&lt;/li&gt; &lt;li&gt;Define a
+        clear roadmap and begin delivering measurable improvements for dealers
+        and the business&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;Over time, you will
+        help ensure dealer-facing capabilities evolve in a way that balances
+        business needs, dealer experience and long-term platform
+        scalability.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;A culture of growth
+        &lt;/span&gt;&lt;/strong&gt;&lt;span
+        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;With over 50
+        nationalities represented, we’re proud to welcome people of all
+        backgrounds to our growing community, and we’re always finding new ways
+        to help people feel welcomed and included. Here, you’ll have the tools,
+        training and support you need to work in a way that suits you, learn new
+        skills and reach your potential.&amp;nbsp;&lt;/span&gt;&lt;span
+        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;For a
+        career where you can drive our business and shape your future, apply
+        now.&lt;/span&gt;&lt;/strong&gt;&lt;span
+        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;d\
+        iv class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;a
+        href=&quot;https://www.leasingmarkt.de/karriere&quot;
+        target=&quot;_blank&quot;&gt;https://www.leasingmarkt.de/karriere&lt;/a\
+        &gt;&lt;/p&gt;&lt;/div&gt; Find more English Speaking Jobs in Germany on
+        Arbeitnow"
+      job_types: []
+      remote: false
+      score: 84
+      skill_hits: 3
+      bucket_id: pm_product
+      fetched_at: 2026-12-01T07:50:00.221Z
+      pulled_at: 2026-12-01T07:50:00.221Z
+      stale_days: 30
+      is_stale: true
+    - source: arbeitnow
+      source_note: ""
+      company: autoscout24
+      title: Product Manager (m/f/d)
+      location: ""
+      url: https://www.arbeitnow.com/jobs/companies/autoscout24/product-manager-472240
+      updated_at: 1796086518
+      description: "&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;a
+        href=&quot;http://leasingmarkt.de/&quot;
+        target=&quot;_blank&quot;&gt;LeasingMarkt.de&lt;/a&gt;&lt;span
+        class=&quot;Apple-converted-space&quot;&gt;&amp;nbsp;&lt;/span&gt;is
+        Germany’s largest online marketplace for car leasing deals and has been
+        part of AutoScout24 since 2020. With innovative digital solutions, we
+        help millions of people quickly and easily find the right vehicle for
+        their needs and budget. Together, we are shaping the future of modern
+        mobility—from leasing to car subscriptions.&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;To keep growing and
+        driving innovation in the mobility space, we’re looking for
+        a&amp;nbsp;&lt;strong&gt;Product Manager (m/f/d)&lt;/strong&gt; to join
+        our high-performing&lt;strong&gt; Dealer Tech Team&lt;/strong&gt; at our
+        &lt;strong&gt;Düsseldorf office&lt;/strong&gt;.&lt;/span&gt; The Dealer
+        Tech team builds the systems that power dealer experience. This includes
+        dealer workflows such as inventory management, listings, lead handling,
+        billing and invoicing, as well as new capabilities that help dealers
+        operate more efficiently.&lt;/p&gt; &lt;p&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
+        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;What you’ll
+        do:&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;You will
+        own the product vision, roadmap and outcomes for our Dealer Tech
+        domain.&amp;nbsp;Your goal is to make our platform the best place for
+        dealers to manage and grow their business online.&lt;/p&gt; &lt;ul&gt;
+        &lt;li&gt;Defining the product strategy and roadmap for our Dealer Tech
+        platform&lt;/li&gt; &lt;li&gt;Improving how dealers manage inventory,
+        listings, leads and account workflows&lt;/li&gt; &lt;li&gt;Owning core
+        platform capabilities such as billing and invoicing&lt;/li&gt;
+        &lt;li&gt;Driving AI initiatives for dealer tooling, identifying
+        opportunities where automation and AI can improve dealer workflows and
+        platform efficiency&lt;/li&gt; &lt;li&gt;Working closely with Sales and
+        Customer Relations to understand dealer challenges and translate them
+        into scalable product solutions&lt;/li&gt; &lt;li&gt;Prioritizing
+        initiatives based on customer impact, business value and engineering
+        effort&lt;/li&gt; &lt;li&gt;Leading product discovery through user
+        interviews, research, data analysis, prototyping and
+        experimentation&lt;/li&gt; &lt;li&gt;Working cross-functionally with
+        Engineering, Design and Analytics to bring solutions to
+        market&lt;/li&gt; &lt;li&gt;Ensuring we build solutions that scale
+        across the dealer base rather than one-off features&lt;/li&gt;
+        &lt;li&gt;Defining success metrics and measuring the impact of product
+        improvements&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;You will not just deliver
+        features — you will shape how this part of the platform
+        evolves.&lt;/p&gt; &lt;p&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
+        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;What you’ll
+        bring:&lt;/span&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559\
+        738&amp;quot;:0,&amp;quot;335559739&amp;quot;:0}&quot;&gt;&amp;nbsp;&lt\
+        ;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;We are looking
+        for a high-ownership Product Manager who combines strong product
+        thinking with a bias for action.&lt;/p&gt; &lt;ul&gt; &lt;li&gt;4+ years
+        of experience in digital product management&lt;/li&gt;
+        &lt;li&gt;Experience owning a product area from discovery through
+        delivery&lt;/li&gt; &lt;li&gt;Strong analytical skills and comfort
+        working with product data and user insights&lt;/li&gt; &lt;li&gt;The
+        ability to translate complex business and customer needs into clear
+        product direction&lt;/li&gt; &lt;li&gt;Experience working closely with
+        commercial teams or B2B customers&lt;/li&gt; &lt;li&gt;A pragmatic
+        mindset and a bias toward shipping and learning&lt;/li&gt;
+        &lt;li&gt;Conduct user interviews and dealer conversations in German;
+        professional proficiency in both German and English required.&lt;/li&gt;
+        &lt;li&gt;Confidence to challenge assumptions and propose better
+        solutions when needed&lt;/li&gt; &lt;li&gt;Use AI and modern product
+        tools to accelerate research, prototyping, and workflows; interest in
+        applying AI to improve dealer and marketplace efficiency; hands-on
+        experimentation is a plus.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;span
+        data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134\
+        233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;3355\
+        59739&amp;quot;:240}&quot;&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;What success looks
+        like:&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;ul&gt;
+        &lt;li&gt;Build a deep understanding of dealer workflows and operational
+        needs&lt;/li&gt; &lt;li&gt;Establish strong collaboration with Sales and
+        Customer Relations&lt;/li&gt; &lt;li&gt;Identify high-impact
+        opportunities in the Dealer Tech domain&lt;/li&gt; &lt;li&gt;Define a
+        clear roadmap and begin delivering measurable improvements for dealers
+        and the business&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;Over time, you will
+        help ensure dealer-facing capabilities evolve in a way that balances
+        business needs, dealer experience and long-term platform
+        scalability.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;span
+        data-contrast=&quot;auto&quot;&gt;A culture of growth
+        &lt;/span&gt;&lt;/strong&gt;&lt;span
+        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;With over 50
+        nationalities represented, we’re proud to welcome people of all
+        backgrounds to our growing community, and we’re always finding new ways
+        to help people feel welcomed and included. Here, you’ll have the tools,
+        training and support you need to work in a way that suits you, learn new
+        skills and reach your potential.&amp;nbsp;&lt;/span&gt;&lt;span
+        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;For a
+        career where you can drive our business and shape your future, apply
+        now.&lt;/span&gt;&lt;/strong&gt;&lt;span
+        data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt; Find
+        more English Speaking Jobs in Germany on Arbeitnow"
+      job_types: []
+      remote: false
+      score: 84
+      skill_hits: 3
+      bucket_id: pm_product
+      fetched_at: 2026-12-01T07:50:00.221Z
+      pulled_at: 2026-12-01T07:50:00.221Z
+      stale_days: 30
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -11105,9 +11078,288 @@ archive:
       score: 80
       skill_hits: 2
       bucket_id: pm_product
-      fetched_at: 2026-11-29T23:15:21.652Z
-      pulled_at: 2026-11-29T23:15:21.652Z
-      stale_days: 31
+      fetched_at: 2026-12-01T07:50:00.221Z
+      pulled_at: 2026-12-01T07:50:00.221Z
+      stale_days: 30
+      is_stale: true
+    - source: arbeitnow
+      source_note: ""
+      company: wolt
+      title: Product Manager, Discovery - Germany
+      location: Berlin
+      url: https://www.arbeitnow.com/jobs/companies/wolt/product-manager-discovery-germany-berlin-127972
+      updated_at: 1796097324
+      description: "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;span
+        data-sheets-root=&quot;1&quot;&gt;About Wolt&lt;/span&gt;&lt;/h2&gt;
+        &lt;p&gt;&lt;span data-sheets-root=&quot;1&quot;&gt;At Wolt, we create
+        technology that brings joy, simplicity and earnings to the neighborhoods
+        of the world. In 2014 we started with delivery of restaurant food. Now
+        we’re building the delivery of (almost) everything and you’ll find us in
+        over 500 cities in 30 countries around the world. In 2022 we joined
+        forces with DoorDash and together we keep on dreaming big and expanding
+        across the globe.&lt;br&gt;&lt;br&gt;Working at Wolt isn’t always easy,
+        but it’s definitely exciting. Here you’ll learn more, build more, and
+        ship more than in most other companies. You’ll be challenged a lot, but
+        also have a lot of fun on the way. So, if you’re a self-starter with
+        drive and entrepreneurial spirit, this could be the ride of your
+        life.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Join us in shaping the
+        experience millions of customers worldwide land on every time they open
+        DoorDash, Wolt or Deliveroo.&lt;/p&gt; &lt;p&gt;You’ll be embedded in
+        our global Discovery team, part of the Core Consumer organisation,
+        working side by side with US product managers on a shared global tech
+        stack. Together, we own how customers search, explore and discover
+        everything we have to offer, from their favourite local spot to
+        something they didn’t know they wanted.&lt;/p&gt; &lt;p&gt;Your roadmap
+        will be a mix of consumer problems felt most in EMEA but worth solving
+        globally, global capabilities we’re accelerating into EMEA, and
+        EMEA-specific problems where speed matters.&lt;/p&gt; &lt;p&gt;We’re
+        looking for a Senior Product Manager who loves consumer products end to
+        end, from spotting the customer problem to shaping the experience,
+        shipping it and measuring the impact.&lt;/p&gt;
+        &lt;h3&gt;&lt;strong&gt;What You&#39;ll Be
+        Doing&lt;/strong&gt;&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Own
+        vision and strategy: &lt;/strong&gt;Define and drive the roadmap and
+        OKRs for your area of discovery, from early problem discovery through to
+        scaled impact.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Build end-to-end
+        experiences: &lt;/strong&gt;Shape how customers find everything on
+        DoorDash, Wolt and Deliveroo, partnering closely with Design and Ux
+        Research and holding a high bar on the details.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Shape AI-powered discovery: &lt;/strong&gt;Work
+        with Engineering, Data Science and ML on ranking, personalisation and
+        recommendations, and define how GenAI and agentic experiences come to
+        life for customers.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Customer first,
+        business-aware:&lt;/strong&gt; Start with what’s right for the customer,
+        and find solutions that work for the business too, so wins don’t come at
+        the customer’s expense.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Build for
+        scale:&lt;/strong&gt; Understand customer problems across EMEA markets
+        and beyond, spot the patterns, and build solutions that scale globally
+        rather than one-off fixes.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Combine
+        data with strong judgment: &lt;/strong&gt;Lead experiment-driven
+        development, make clear ship decisions, and know when to optimise
+        incrementally versus rethink an approach entirely.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Align stakeholder: &lt;/strong&gt;Communicate
+        strategy, trade-offs and learnings clearly to build conviction across
+        the wider team and senior leadership.&lt;/li&gt; &lt;/ul&gt;
+        &lt;h3&gt;What You&#39;ll Need to Thrive&lt;/h3&gt;
+        &lt;h4&gt;&lt;strong&gt;Essential Requirements&lt;/strong&gt;&lt;/h4&gt;
+        &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Customer-first thinking:
+        &lt;/strong&gt;You start with the customer, always. You seek out
+        customer insight, empathise deeply with real needs and frustrations, and
+        spot opportunities others miss.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Consumer product ownership: &lt;/strong&gt;A
+        proven track record of delivering measurable outcomes on B2C,
+        consumer-facing products at scale.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;End-to-end generalist: &lt;/strong&gt;You care
+        as much about the UX and UI customers see as about the systems
+        underneath: the data, ML models and platform capabilities that power the
+        experience. You grasp technical concepts quickly and partner effectively
+        with Engineering and ML.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Analytical
+        and commercial rigour: &lt;/strong&gt;Strong quantitative skills,
+        comfort with experimentation, and sound business instincts to make
+        consequential calls.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;High-velocity
+        execution: &lt;/strong&gt;Demonstrated ownership of shipping at pace,
+        with a sharp eye for detail.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Stakeholder leadership: &lt;/strong&gt;You build
+        trust with people whose priorities differ from yours, and align senior
+        stakeholders on difficult trade-offs: collaborative, with a clear point
+        of view.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Resilience in ambiguity:
+        &lt;/strong&gt;You thrive in a high-ownership environment where the
+        problems are big and the industry is changing fast.&lt;/li&gt;
+        &lt;/ul&gt; &lt;h4&gt;&lt;strong&gt;Nice to
+        Have&lt;/strong&gt;&lt;/h4&gt; &lt;ul&gt; &lt;li&gt;Experience with
+        discovery, homepage, feed, ranking or recommendation
+        products.&lt;/li&gt; &lt;li&gt;Hands-on experience building GenAI or
+        LLM-powered consumer experiences.&lt;/li&gt; &lt;li&gt;Experience in a
+        multi-sided marketplace or a global/regional product setup.&lt;/li&gt;
+        &lt;/ul&gt; &lt;h3&gt;&lt;strong&gt;Why Join
+        Us?&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;At Deliveroo, Wolt and DoorDash,
+        you&#39;ll do work that matters, solving real-world problems in a
+        three-sided marketplace that&#39;s constantly evolving. We&#39;re food
+        lovers, problem solvers, community builders and more, brought together
+        by a shared drive to make things better. Working here you can expect
+        to:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Solve meaningful
+        problems at real scale: &lt;/strong&gt;Work on a complex, always-on
+        marketplace that impacts millions every day.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;See your impact, fast: &lt;/strong&gt;Ship, test
+        and improve ideas quickly in a low-hierarchy, high-ownership
+        environment.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Grow through challenge
+        and ownership: &lt;/strong&gt;Take on big, ambiguous problems and
+        accelerate your career with strong support.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;A culture built for builders:
+        &lt;/strong&gt;High standards, collaboration, flexible working and
+        continuous learning.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Share in the
+        success you help create: &lt;/strong&gt;Competitive salary and equity
+        options, so you&#39;re rewarded for the impact you make.&lt;/li&gt;
+        &lt;/ul&gt; &lt;p&gt;We aim to create a fair process that lets your
+        skills shine. Our interview typically includes 3-4 stages.&lt;/p&gt;
+        &lt;h3&gt;&lt;strong&gt;Diversity, Equity and
+        Inclusion&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;At Deliveroo, Wolt and
+        DoorDash we know that a great workplace reflects the world around us and
+        that true diversity and inclusion make us stronger, more creative, and
+        better at what we do. We&#39;re committed to fostering an environment
+        where everyone can do their best work and feel they belong.&lt;/p&gt;
+        &lt;p&gt;We believe in equality of opportunity and welcome candidates
+        from all backgrounds regardless of age, gender, ethnicity, disability,
+        sexual orientation, gender identity, socio-economic background,
+        religion, or belief.&lt;/p&gt; &lt;p&gt;If you have a disability or
+        long-term health condition and need support to apply for one of our
+        roles, or require any reasonable adjustments during the recruitment
+        process, you&#39;ll have the opportunity to let us know once you&#39;ve
+        submitted your application.&amp;nbsp;&lt;/p&gt;
+        &lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div
+        class=&quot;content-conclusion&quot;&gt;&lt;h2&gt;&lt;span
+        data-sheets-root=&quot;1&quot;&gt;Our Commitment to Diversity and
+        Inclusion&lt;/span&gt;&lt;/h2&gt; &lt;p&gt;&lt;span
+        data-sheets-root=&quot;1&quot;&gt;We’re committed to growing and
+        empowering a more inclusive community within our company, industry, and
+        cities. That’s why we hire and cultivate diverse teams of people from
+        all backgrounds, experiences, and perspectives. We believe that true
+        innovation happens when everyone has room at the table and the tools,
+        resources, and opportunity to excel.&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;em&gt;Beware of recruitment scams: DoorDash, Deliveroo, and
+        Wolt will never ask you to pay money or share sensitive financial
+        information during hiring — learn more about our legitimate recruiting
+        process at &lt;span class=&quot;_80om1qgj _1e0c1nu9&quot;
+        data-testid=&quot;smart-link-draggable-inline&quot;&gt;&lt;span
+        class=&quot;loader-wrapper&quot;&gt;&lt;span
+        class=&quot;hover-card-trigger-wrapper&quot;
+        data-testid=&quot;hover-card-trigger-wrapper&quot;&gt;&lt;a
+        class=&quot;_1yt4x7n9 _2rko1ssi _v56415x0 _1e0c1nu9 _16d9qvcn _syaz13af
+        _1rkwglyw _4cvx1w55 _19itia51 _bfhkhp5a _1a3b18uv _4fprglyw _5goinqa1
+        _9oik18uv _1bnxglyw _jf4cnqa1 _1nrm18uv _c2waglyw _1iohnqa1 _uizt1kdv
+        _nt751r31 _49pcglyw _1hvw1o36 _1372tlke _7ehiw5lj _1j5pglyw
+        _1di615s3&quot;
+        href=&quot;https://careersatdoordash.com/recruitment-scam-awareness&quo\
+        t; data-testid=&quot;inline-card-resolved-view&quot;&gt;&lt;span
+        class=&quot;_19itglyw _vchhusvi _r06hglyw _o5721jtm _1nmz9jpi _16d9qvcn
+        _ca0qv77o _u5f31b66 _n3tdv77o _19bv1b66&quot;
+        data-testid=&quot;inline-card-icon-and-title&quot;&gt;&lt;span
+        class=&quot;_19itglyw _vchhusvi _r06hglyw&quot;&gt;Recruitment Scam
+        Awareness -
+        DoorDash&lt;/span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&\
+        lt;/span&gt; .&lt;/em&gt;&lt;/p&gt;&lt;/div&gt; Find more English
+        Speaking Jobs in Germany on Arbeitnow"
+      job_types: []
+      remote: false
+      score: 78
+      skill_hits: 2
+      bucket_id: pm_product
+      fetched_at: 2026-12-01T07:50:00.221Z
+      pulled_at: 2026-12-01T07:50:00.221Z
+      stale_days: 30
+      is_stale: true
+    - source: arbeitnow
+      source_note: ""
+      company: Wolt - English
+      title: Product Manager, Discovery - Germany
+      location: Berlin, Germany
+      url: https://www.arbeitnow.com/jobs/companies/wolt-english/product-manager-discovery-germany-berlin-202934
+      updated_at: 1796075127
+      description: "About Wolt At Wolt, we create technology that brings joy,
+        simplicity and earnings to the neighborhoods of the world. In 2014 we
+        started with delivery of restaurant food. Now we're building the
+        delivery of (almost) everything and you'll find us in over 500 cities in
+        30 countries around the world. In 2022 we joined forces with DoorDash
+        and together we keep on dreaming big and expanding across the globe.
+        Working at Wolt isn't always easy, but it's definitely exciting. Here
+        you'll learn more, build more, and ship more than in most other
+        companies. You'll be challenged a lot, but also have a lot of fun on the
+        way. So, if you're a self-starter with drive and entrepreneurial spirit,
+        this could be the ride of your life. Join us in shaping the experience
+        millions of customers worldwide land on every time they open DoorDash,
+        Wolt or Deliveroo. You'll be embedded in our global Discovery team, part
+        of the Core Consumer organisation, working side by side with US product
+        managers on a shared global tech stack. Together, we own how customers
+        search, explore and discover everything we have to offer, from their
+        favourite local spot to something they didn't know they wanted. Your
+        roadmap will be a mix of consumer problems felt most in EMEA but worth
+        solving globally, global capabilities we're accelerating into EMEA, and
+        EMEA-specific problems where speed matters. We're looking for a Senior
+        Product Manager who loves consumer products end to end, from spotting
+        the customer problem to shaping the experience, shipping it and
+        measuring the impact. What You'll Be Doing Own vision and strategy:
+        Define and drive the roadmap and OKRs for your area of discovery, from
+        early problem discovery through to scaled impact. Build end-to-end
+        experiences: Shape how customers find everything on DoorDash, Wolt and
+        Deliveroo, partnering closely with Design and Ux Research and holding a
+        high bar on the details. Shape AI-powered discovery: Work with
+        Engineering, Data Science and ML on ranking, personalisation and
+        recommendations, and define how GenAI and agentic experiences come to
+        life for customers. Customer first, business-aware: Start with what's
+        right for the customer, and find solutions that work for the business
+        too, so wins don't come at the customer's expense. Build for scale:
+        Understand customer problems across EMEA markets and beyond, spot the
+        patterns, and build solutions that scale globally rather than one-off
+        fixes. Combine data with strong judgment: Lead experiment-driven
+        development, make clear ship decisions, and know when to optimise
+        incrementally versus rethink an approach entirely. Align stakeholder:
+        Communicate strategy, trade-offs and learnings clearly to build
+        conviction across the wider team and senior leadership. What You'll Need
+        to Thrive Essential Requirements Customer-first thinking: You start with
+        the customer, always. You seek out customer insight, empathise deeply
+        with real needs and frustrations, and spot opportunities others miss.
+        Consumer product ownership: A proven track record of delivering
+        measurable outcomes on B2C, consumer-facing products at scale.
+        End-to-end generalist: You care as much about the UX and UI customers
+        see as about the systems underneath: the data, ML models and platform
+        capabilities that power the experience. You grasp technical concepts
+        quickly and partner effectively with Engineering and ML. Analytical and
+        commercial rigour: Strong quantitative skills, comfort with
+        experimentation, and sound business instincts to make consequential
+        calls. High-velocity execution: Demonstrated ownership of shipping at
+        pace, with a sharp eye for detail. Stakeholder leadership: You build
+        trust with people whose priorities differ from yours, and align senior
+        stakeholders on difficult trade-offs: collaborative, with a clear point
+        of view. Resilience in ambiguity: You thrive in a high-ownership
+        environment where the problems are big and the industry is changing
+        fast. Nice to Have Experience with discovery, homepage, feed, ranking or
+        recommendation products. Hands-on experience building GenAI or
+        LLM-powered consumer experiences. Experience in a multi-sided
+        marketplace or a global/regional product setup. Why Join Us? At
+        Deliveroo, Wolt and DoorDash, you'll do work that matters, solving
+        real-world problems in a three-sided marketplace that's constantly
+        evolving. We're food lovers, problem solvers, community builders and
+        more, brought together by a shared drive to make things better. Working
+        here you can expect to: Solve meaningful problems at real scale: Work on
+        a complex, always-on marketplace that impacts millions every day. See
+        your impact, fast: Ship, test and improve ideas quickly in a
+        low-hierarchy, high-ownership environment. Grow through challenge and
+        ownership: Take on big, ambiguous problems and accelerate your career
+        with strong support. A culture built for builders: High standards,
+        collaboration, flexible working and continuous learning. Share in the
+        success you help create: Competitive salary and equity options, so
+        you're rewarded for the impact you make. We aim to create a fair process
+        that lets your skills shine. Our interview typically includes 3-4
+        stages. Diversity, Equity and Inclusion At Deliveroo, Wolt and DoorDash
+        we know that a great workplace reflects the world around us and that
+        true diversity and inclusion make us stronger, more creative, and better
+        at what we do. We're committed to fostering an environment where
+        everyone can do their best work and feel they belong. We believe in
+        equality of opportunity and welcome candidates from all backgrounds
+        regardless of age, gender, ethnicity, disability, sexual orientation,
+        gender identity, socio-economic background, religion, or belief. If you
+        have a disability or long-term health condition and need support to
+        apply for one of our roles, or require any reasonable adjustments during
+        the recruitment process, you'll have the opportunity to let us know once
+        you've submitted your application.&nbsp; &nbsp; Our Commitment to
+        Diversity and Inclusion We're committed to growing and empowering a more
+        inclusive community within our company, industry, and cities. That's why
+        we hire and cultivate diverse teams of people from all backgrounds,
+        experiences, and perspectives. We believe that true innovation happens
+        when everyone has room at the table and the tools, resources, and
+        opportunity to excel. Beware of recruitment scams: DoorDash, Deliveroo,
+        and Wolt will never ask you to pay money or share sensitive financial
+        information during hiring — learn more about our legitimate recruiting
+        process at Recruitment Scam Awareness - DoorDash . Find more English
+        Speaking Jobs in Germany on Arbeitnow"
+      job_types: []
+      remote: false
+      score: 78
+      skill_hits: 2
+      bucket_id: pm_product
+      fetched_at: 2026-12-01T07:50:00.221Z
+      pulled_at: 2026-12-01T07:50:00.221Z
+      stale_days: 30
       is_stale: true
     - source: recruitee
       source_note: ""
@@ -11127,9 +11379,9 @@ archive:
       score: 74
       skill_hits: 1
       bucket_id: pm_product
-      fetched_at: 2026-11-29T23:15:21.652Z
-      pulled_at: 2026-11-29T23:15:21.652Z
-      stale_days: 31
+      fetched_at: 2026-12-01T07:50:00.221Z
+      pulled_at: 2026-12-01T07:50:00.221Z
+      stale_days: 30
       is_stale: true
   scrum_agile: []
   program_management: []
@@ -11144,7 +11396,7 @@ meta:
     smartrecruiters_companies: 49
     teamtailor_companies: 0
     recruitee_companies: 102
-    ashby_organizations: 680
+    ashby_organizations: 683
     stepstone_feeds: 0
     arbeitnow: 1
     remotive: 1
@@ -11157,13 +11409,13 @@ meta:
     official_career_pages: 20
     search_queries: 20
   stale_counts:
-    pm_product: 48
-    scrum_agile: 1
+    pm_product: 44
+    scrum_agile: 2
     program_management: 0
   inactive_counts:
-    pm_product: 4
+    pm_product: 8
     scrum_agile: 0
     program_management: 0
   timings_ms:
-    fetch: 33469
-    total: 56745
+    fetch: 53618
+    total: 89409

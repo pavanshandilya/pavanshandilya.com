@@ -1,4 +1,4 @@
-generated_at: 2026-12-31T00:08:05.823Z
+generated_at: 2026-12-31T22:46:01.157Z
 explicit:
   company_names:
     - SAP
@@ -1329,6 +1329,11 @@ discovered:
     - ferovinum
     - juro
     - causaly
+    - fossa
+    - localstack
+    - alohi
+    - centric
+    - vitestro
   personio_xml_feeds:
     - https://parte-verwaltung-gmbh.jobs.personio.de/xml
     - https://parte-verwaltung-gmbh.jobs.personio.com/xml
@@ -2477,6 +2482,8 @@ discovered:
     - studytube
     - dpd
     - foleon
+    - centric
+    - vitestro
   ashby_organizations:
     - telus-digital
     - a-team
@@ -3159,6 +3166,9 @@ discovered:
     - ferovinum
     - juro
     - causaly
+    - fossa
+    - localstack
+    - alohi
   stepstone_feeds: []
   official_career_pages:
     - https://sap.com/careers
